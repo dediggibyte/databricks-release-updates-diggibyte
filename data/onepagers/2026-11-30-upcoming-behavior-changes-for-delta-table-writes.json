@@ -1,0 +1,24 @@
+{
+  "product": "Upcoming behavior changes for Delta table writes",
+  "tagline": "Starting on or after December 10, 2026, the following behavior changes apply to Delta table writes in Databricks Runtime 19 and above and on serverless compute.",
+  "updated": "Nov 30, 2026",
+  "status_label": "Update",
+  "status": "changed",
+  "docs_url": "https://docs.databricks.com/aws/en/release-notes/whats-coming#upcoming-behavior-changes-for-delta-table-writes",
+  "source_url": "https://docs.databricks.com/aws/en/release-notes/whats-coming#upcoming-behavior-changes-for-delta-table-writes",
+  "what_it_does": "Starting on or after December 10, 2026, the following behavior changes apply to Delta table writes in Databricks Runtime 19 and above and on serverless compute. Review the preparation steps below for affected workloads. Nested field matching in Delta INSERT: After this change, INSERT ...",
+  "why_it_matters": "Reduces operational overhead and unlocks new capabilities for data teams on Databricks.",
+  "plain_summary": "Starting on or after December 10, 2026, the following behavior changes apply to Delta table writes in Databricks Runtime 19 and above and on serverless compute. Review the preparation steps below for affected workloads.",
+  "capabilities": [],
+  "prerequisites": [],
+  "use_cases": [],
+  "limitations": [],
+  "architecture": [
+    "Databricks Platform",
+    "Platform"
+  ],
+  "steps": [],
+  "key_takeaway": "Starting on or after December 10, 2026, the following behavior changes apply to Delta table writes in Databricks Runtime 19 and above and on serverless compute.",
+  "note_id": "2026-11-30-upcoming-behavior-changes-for-delta-table-writes",
+  "category": "platform"
+}

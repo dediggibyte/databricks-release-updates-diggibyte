@@ -1,0 +1,41 @@
+{
+  "product": "Change the owner of materialized metric views",
+  "tagline": "You can now transfer ownership of a metric view that has materializations to yourself or to a service principal or group that you can act as.",
+  "updated": "Nov 25, 2026",
+  "status_label": "Update",
+  "status": "changed",
+  "docs_url": "https://docs.databricks.com/aws/en/uc-semantics/metric-views/materialization#change-owner",
+  "source_url": "https://docs.databricks.com/aws/en/release-notes/product/2026/november#change-the-owner-of-materialized-metric-views",
+  "what_it_does": "You can now transfer ownership of a metric view that has materializations to yourself or to a service principal or group that you can act as. The materialization pipeline's run as identity changes with the metric view owner, so refreshes run as the new owner. Group ownership lets all members of the group edit a materialized metric view.",
+  "why_it_matters": "It also chooses which materialization to query for faster queries at lower cost.",
+  "plain_summary": "You can now transfer ownership of a metric view that has materializations to yourself or to a service principal or group that you can act as. The materialization pipeline's run as identity changes with the metric view owner, so refreshes run as the new owner.",
+  "capabilities": [
+    {
+      "title": "name: category",
+      "desc": "name: category"
+    },
+    {
+      "title": "name: color",
+      "desc": "name: color"
+    },
+    {
+      "title": "name: totalrevenue",
+      "desc": "name: totalrevenue"
+    },
+    {
+      "title": "name: numberofsuppliers",
+      "desc": "name: numberofsuppliers"
+    }
+  ],
+  "prerequisites": [],
+  "use_cases": [],
+  "limitations": [],
+  "architecture": [
+    "Databricks Platform",
+    "Platform"
+  ],
+  "steps": [],
+  "key_takeaway": "You can now transfer ownership of a metric view that has materializations to yourself or to a service principal or group that you can act as.",
+  "note_id": "2026-11-25-change-the-owner-of-materialized-metric-views",
+  "category": "platform"
+}

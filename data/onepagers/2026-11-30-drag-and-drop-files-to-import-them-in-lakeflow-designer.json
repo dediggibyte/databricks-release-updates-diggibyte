@@ -1,0 +1,24 @@
+{
+  "product": "Drag and drop files to import them in Lakeflow Designer",
+  "tagline": "Drag a .designer.ipynb file or CSV, JSON, Excel, or PDF files from your local device onto the Visual data prep page to import them in Lakeflow Designer.",
+  "updated": "Nov 30, 2026",
+  "status_label": "Update",
+  "status": "changed",
+  "docs_url": "https://docs.databricks.com/aws/en/designer/manage-files#export-import",
+  "source_url": "https://docs.databricks.com/aws/en/release-notes/product/2026/november#drag-and-drop-files-to-import-them-in-lakeflow-designer",
+  "what_it_does": "Drag a .designer.ipynb file or CSV, JSON, Excel, or PDF files from your local device onto the Visual data prep page to import them in Lakeflow Designer. Lakeflow Designer stores each visual data prep as a workspace file named <file name .designer.ipynb. You can create these files, export and import them to move them between workspaces, rename or delete them, and compare versions in a visual diff on the canvas.",
+  "why_it_matters": "Reduces operational overhead and unlocks new capabilities for data teams on Databricks.",
+  "plain_summary": "Drag a .designer.ipynb file or CSV, JSON, Excel, or PDF files from your local device onto the Visual data prep page to import them in Lakeflow Designer.",
+  "capabilities": [],
+  "prerequisites": [],
+  "use_cases": [],
+  "limitations": [],
+  "architecture": [
+    "Databricks Platform",
+    "Platform"
+  ],
+  "steps": [],
+  "key_takeaway": "Drag a .designer.ipynb file or CSV, JSON, Excel, or PDF files from your local device onto the Visual data prep page to import them in Lakeflow Designer.",
+  "note_id": "2026-11-30-drag-and-drop-files-to-import-them-in-lakeflow-designer",
+  "category": "platform"
+}

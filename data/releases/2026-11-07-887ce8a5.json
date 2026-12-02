@@ -1,0 +1,25 @@
+{
+  "id": "2026-11-07-887ce8a5",
+  "title": "JAR workloads, shared output, and identity resolution providers are on by default in clean rooms",
+  "date": "2026-11-07",
+  "url": "https://docs.databricks.com/aws/en/release-notes/product/2026/november#jar-workloads-shared-output-and-identity-resolution-providers-are-on-by-default-in-clean-rooms",
+  "cloud": "aws",
+  "category": "platform",
+  "body": "JAR analyses, JAR UDFs, shared output, and one-step clean room creation with identity resolution providers are now on by default for accounts on the Enterprise pricing tier. An account admin no longer needs to turn them on from the account console **Previews** page. See [Run JAR workloads in Databricks clean rooms](/aws/en/clean-rooms/clean-room-jar-task), [Share output with all collaborators](/aws/en/clean-rooms/output-tables#shared-output), and [Create a clean room with an identity resolution provider](/aws/en/clean-rooms/packaged-clean-rooms#identity-resolution).",
+  "ref_links": [
+    {
+      "text": "Run JAR workloads in Databricks clean rooms",
+      "url": "https://docs.databricks.com/aws/en/clean-rooms/clean-room-jar-task"
+    },
+    {
+      "text": "Share output with all collaborators",
+      "url": "https://docs.databricks.com/aws/en/clean-rooms/output-tables#shared-output"
+    },
+    {
+      "text": "Create a clean room with an identity resolution provider",
+      "url": "https://docs.databricks.com/aws/en/clean-rooms/packaged-clean-rooms#identity-resolution"
+    }
+  ],
+  "source": "rss",
+  "fetched_at": "2026-12-02T04:13:38.341812Z"
+}

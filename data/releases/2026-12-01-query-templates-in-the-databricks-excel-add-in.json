@@ -1,0 +1,17 @@
+{
+  "id": "2026-12-01-query-templates-in-the-databricks-excel-add-in",
+  "title": "Query templates in the Databricks Excel Add-in",
+  "date": "2026-12-01",
+  "url": "https://docs.databricks.com/aws/en/release-notes/product/2026/december#query-templates-in-the-databricks-excel-add-in",
+  "cloud": "aws",
+  "category": "platform",
+  "body": "The Databricks Excel Add-in now lets you save imports as a reusable template, organize templates into groups, and import a template's imports into any workbook, each with your own Unity Catalog permissions. See [Templates in Excel](/aws/en/integrations/excel/templates).",
+  "ref_links": [
+    {
+      "text": "Templates in Excel",
+      "url": "https://docs.databricks.com/aws/en/integrations/excel/templates"
+    }
+  ],
+  "source": "rss",
+  "fetched_at": "2026-12-02T04:13:38.247897Z"
+}

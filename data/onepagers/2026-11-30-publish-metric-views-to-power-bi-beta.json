@@ -1,0 +1,41 @@
+{
+  "product": "Publish metric views to Power BI (Beta)",
+  "tagline": "You can now publish Unity Catalog metric views to Power BI as semantic models.",
+  "updated": "Nov 30, 2026",
+  "status_label": "Beta",
+  "status": "beta",
+  "docs_url": "https://docs.databricks.com/aws/en/partners/bi/power-bi/publish-metric-views",
+  "source_url": "https://docs.databricks.com/aws/en/release-notes/product/2026/november#publish-metric-views-to-power-bi-beta",
+  "what_it_does": "You can now publish Unity Catalog metric views to Power BI as semantic models. The semantic model references the metric view, so Power BI queries the metric view directly, and eligible metric view measures become Data Analysis Expressions (DAX) measures. This feature is in Beta.",
+  "why_it_matters": "Unity Catalog access controls and security policies apply.",
+  "plain_summary": "You can now publish Unity Catalog metric views to Power BI as semantic models. The semantic model references the metric view, so Power BI queries the metric view directly, and eligible metric view measures become Data Analysis Expressions (DAX) measures.",
+  "capabilities": [
+    {
+      "title": "name: storesales",
+      "desc": "name: storesales"
+    },
+    {
+      "title": "name: onlinesales",
+      "desc": "name: onlinesales"
+    },
+    {
+      "title": "name: totalsales",
+      "desc": "name: totalsales"
+    },
+    {
+      "title": "name: unitprice",
+      "desc": "name: unitprice"
+    }
+  ],
+  "prerequisites": [],
+  "use_cases": [],
+  "limitations": [],
+  "architecture": [
+    "Databricks Platform",
+    "Platform"
+  ],
+  "steps": [],
+  "key_takeaway": "You can now publish Unity Catalog metric views to Power BI as semantic models.",
+  "note_id": "2026-11-30-publish-metric-views-to-power-bi-beta",
+  "category": "platform"
+}

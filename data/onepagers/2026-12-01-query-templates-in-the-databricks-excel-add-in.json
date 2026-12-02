@@ -1,0 +1,24 @@
+{
+  "product": "Query templates in the Databricks Excel Add-in",
+  "tagline": "The Databricks Excel Add in now lets you save imports as a reusable template, organize templates into groups, and import a template's imports into any workbook, each with your own Unity Catalog…",
+  "updated": "Dec 1, 2026",
+  "status_label": "Update",
+  "status": "changed",
+  "docs_url": "https://docs.databricks.com/aws/en/integrations/excel/templates",
+  "source_url": "https://docs.databricks.com/aws/en/release-notes/product/2026/december#query-templates-in-the-databricks-excel-add-in",
+  "what_it_does": "The Databricks Excel Add in now lets you save imports as a reusable template, organize templates into groups, and import a template's imports into any workbook, each with your own Unity Catalog permissions. The Databricks Excel Add in lets you save a reusable set of imports as a template in Unity Catalog. Create templates from your saved imports, organize them into groups that you share with specific users, and import a template's imports into any workbook.",
+  "why_it_matters": "Reduces operational overhead and unlocks new capabilities for data teams on Databricks.",
+  "plain_summary": "The Databricks Excel Add in now lets you save imports as a reusable template, organize templates into groups, and import a template's imports into any workbook, each with your own Unity Catalog permissions.",
+  "capabilities": [],
+  "prerequisites": [],
+  "use_cases": [],
+  "limitations": [],
+  "architecture": [
+    "Databricks Platform",
+    "Platform"
+  ],
+  "steps": [],
+  "key_takeaway": "The Databricks Excel Add in now lets you save imports as a reusable template, organize templates into groups, and import a template's imports into any workbook, each with your own Unity Catalog…",
+  "note_id": "2026-12-01-query-templates-in-the-databricks-excel-add-in",
+  "category": "platform"
+}

@@ -1,0 +1,17 @@
+{
+  "id": "2026-11-30-drag-and-drop-files-to-import-them-in-lakeflow-designer",
+  "title": "Drag and drop files to import them in Lakeflow Designer",
+  "date": "2026-11-30",
+  "url": "https://docs.databricks.com/aws/en/release-notes/product/2026/november#drag-and-drop-files-to-import-them-in-lakeflow-designer",
+  "cloud": "aws",
+  "category": "platform",
+  "body": "Drag a `.designer.ipynb` file or CSV, JSON, Excel, or PDF files from your local device onto the **Visual data prep** page to import them in Lakeflow Designer. See [Export and import a visual data prep file](/aws/en/designer/manage-files#export-import).",
+  "ref_links": [
+    {
+      "text": "Export and import a visual data prep file",
+      "url": "https://docs.databricks.com/aws/en/designer/manage-files#export-import"
+    }
+  ],
+  "source": "rss",
+  "fetched_at": "2026-12-02T04:13:38.248717Z"
+}

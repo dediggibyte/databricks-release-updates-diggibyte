@@ -1,0 +1,21 @@
+{
+  "id": "2026-11-25-change-the-owner-of-materialized-metric-views",
+  "title": "Change the owner of materialized metric views",
+  "date": "2026-11-25",
+  "url": "https://docs.databricks.com/aws/en/release-notes/product/2026/november#change-the-owner-of-materialized-metric-views",
+  "cloud": "aws",
+  "category": "platform",
+  "body": "You can now transfer ownership of a [metric view](/aws/en/uc-semantics/metric-views) that has materializations to yourself or to a service principal or group that you can act as. The materialization pipeline's run-as identity changes with the metric view owner, so refreshes run as the new owner. Group ownership lets all members of the group edit a materialized metric view. See [Change the owner of a materialized metric view](/aws/en/uc-semantics/metric-views/materialization#change-owner).",
+  "ref_links": [
+    {
+      "text": "metric view",
+      "url": "https://docs.databricks.com/aws/en/uc-semantics/metric-views"
+    },
+    {
+      "text": "Change the owner of a materialized metric view",
+      "url": "https://docs.databricks.com/aws/en/uc-semantics/metric-views/materialization#change-owner"
+    }
+  ],
+  "source": "rss",
+  "fetched_at": "2026-12-02T04:13:38.253800Z"
+}
