@@ -1,0 +1,41 @@
+{
+  "product": "Set the prefix for conflicting Join columns in Lakeflow Designer",
+  "tagline": "For a two input join in the Lakeflow Designer Join operator, set Right column prefix under Advanced options to replace the default right prefix on conflicting column names from the right input.",
+  "updated": "Nov 24, 2026",
+  "status_label": "Update",
+  "status": "changed",
+  "docs_url": "https://docs.databricks.com/aws/en/designer/built-in-operators#join",
+  "source_url": "https://docs.databricks.com/aws/en/release-notes/product/2026/november#set-the-prefix-for-conflicting-join-columns-in-lakeflow-designer",
+  "what_it_does": "For a two input join in the Lakeflow Designer Join operator, set Right column prefix under Advanced options to replace the default right prefix on conflicting column names from the right input. Lakeflow Designer includes built in operators for common data preparation and transformation tasks. Open the Operators pane on the left to browse operators by category, or use Search for an operator...",
+  "why_it_matters": "Reduce the rows upstream before sending.",
+  "plain_summary": "For a two input join in the Lakeflow Designer Join operator, set Right column prefix under Advanced options to replace the default right prefix on conflicting column names from the right input.",
+  "capabilities": [
+    {
+      "title": "Downstream execution continues",
+      "desc": "Downstream execution continues."
+    },
+    {
+      "title": "Rows that pass every enabled",
+      "desc": "Rows that pass every enabled check are sent to Passed."
+    },
+    {
+      "title": "Rows that fail at least",
+      "desc": "Rows that fail at least one enabled check are sent to Failed."
+    },
+    {
+      "title": "Errors contains one row for",
+      "desc": "Errors contains one row for each failed check, including its type, severity, and message."
+    }
+  ],
+  "prerequisites": [],
+  "use_cases": [],
+  "limitations": [],
+  "architecture": [
+    "Databricks Platform",
+    "Platform"
+  ],
+  "steps": [],
+  "key_takeaway": "For a two input join in the Lakeflow Designer Join operator, set Right column prefix under Advanced options to replace the default right prefix on conflicting column names from the right input.",
+  "note_id": "2026-11-24-set-the-prefix-for-conflicting-join-columns-in-lakeflow-designer",
+  "category": "platform"
+}

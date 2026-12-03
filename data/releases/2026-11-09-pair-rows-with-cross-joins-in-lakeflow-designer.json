@@ -1,0 +1,17 @@
+{
+  "id": "2026-11-09-pair-rows-with-cross-joins-in-lakeflow-designer",
+  "title": "Pair rows with cross joins in Lakeflow Designer",
+  "date": "2026-11-09",
+  "url": "https://docs.databricks.com/aws/en/release-notes/product/2026/november#pair-rows-with-cross-joins-in-lakeflow-designer",
+  "cloud": "aws",
+  "category": "platform",
+  "body": "The Join operator in Lakeflow Designer now supports cross joins, which pair each row of one input with each row of another. See [Join](/aws/en/designer/built-in-operators#join).",
+  "ref_links": [
+    {
+      "text": "Join",
+      "url": "https://docs.databricks.com/aws/en/designer/built-in-operators#join"
+    }
+  ],
+  "source": "rss",
+  "fetched_at": "2026-12-03T08:52:44.730430Z"
+}

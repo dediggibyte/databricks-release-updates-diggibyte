@@ -1,0 +1,24 @@
+{
+  "product": "A refreshed look for the Databricks UI is coming soon",
+  "tagline": "In an upcoming release, a refreshed look for the Databricks UI will become the default for all users.",
+  "updated": "Dec 2, 2026",
+  "status_label": "Update",
+  "status": "changed",
+  "docs_url": "https://docs.databricks.com/aws/en/release-notes/whats-coming#a-refreshed-look-for-the-databricks-ui-is-coming-soon",
+  "source_url": "https://docs.databricks.com/aws/en/release-notes/whats-coming#a-refreshed-look-for-the-databricks-ui-is-coming-soon",
+  "what_it_does": "In an upcoming release, a refreshed look for the Databricks UI will become the default for all users. The UI refresh updates colors, fonts, borders, and other visual details. It doesn't change any features, workflows, data, or permissions.",
+  "why_it_matters": "Reduces operational overhead and unlocks new capabilities for data teams on Databricks.",
+  "plain_summary": "In an upcoming release, a refreshed look for the Databricks UI will become the default for all users. The UI refresh updates colors, fonts, borders, and other visual details.",
+  "capabilities": [],
+  "prerequisites": [],
+  "use_cases": [],
+  "limitations": [],
+  "architecture": [
+    "Databricks Platform",
+    "Platform"
+  ],
+  "steps": [],
+  "key_takeaway": "In an upcoming release, a refreshed look for the Databricks UI will become the default for all users.",
+  "note_id": "2026-12-02-a-refreshed-look-for-the-databricks-ui-is-coming-soon",
+  "category": "platform"
+}

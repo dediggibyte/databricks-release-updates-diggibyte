@@ -1,0 +1,24 @@
+{
+  "product": "Filter operator output in Lakeflow Designer previews",
+  "tagline": "Preview table filters in Lakeflow Designer now include an opt in Full dataset option that filters the operator's full output beyond preview row limits.",
+  "updated": "Nov 12, 2026",
+  "status_label": "Update",
+  "status": "changed",
+  "docs_url": "https://docs.databricks.com/aws/en/designer/preview-results#results-table",
+  "source_url": "https://docs.databricks.com/aws/en/release-notes/product/2026/november#filter-operator-output-in-lakeflow-designer-previews",
+  "what_it_does": "Preview table filters in Lakeflow Designer now include an opt in Full dataset option that filters the operator's full output beyond preview row limits. The default, Truncated data, filters the loaded preview rows. As you build a visual data prep, Lakeflow Designer previews each operator's results so you can check your work without running the whole workflow.",
+  "why_it_matters": "If the selected operator's run has performance data, click Performance in the output pane to open the full query profile.",
+  "plain_summary": "Preview table filters in Lakeflow Designer now include an opt in Full dataset option that filters the operator's full output beyond preview row limits. The default, Truncated data, filters the loaded preview rows.",
+  "capabilities": [],
+  "prerequisites": [],
+  "use_cases": [],
+  "limitations": [],
+  "architecture": [
+    "Databricks Platform",
+    "Platform"
+  ],
+  "steps": [],
+  "key_takeaway": "Preview table filters in Lakeflow Designer now include an opt in Full dataset option that filters the operator's full output beyond preview row limits.",
+  "note_id": "2026-11-12-filter-operator-output-in-lakeflow-designer-previews",
+  "category": "platform"
+}

@@ -1,0 +1,17 @@
+{
+  "id": "2026-11-24-choose-where-uploaded-files-go-in-lakeflow-designer",
+  "title": "Choose where uploaded files go in Lakeflow Designer",
+  "date": "2026-11-24",
+  "url": "https://docs.databricks.com/aws/en/release-notes/product/2026/november#choose-where-uploaded-files-go-in-lakeflow-designer",
+  "cloud": "aws",
+  "category": "platform",
+  "body": "When you upload local files to Lakeflow Designer, choose a workspace folder or a Unity Catalog volume as the destination. Designer remembers the workspace folder you select for later uploads. See [Drag and drop a file](/aws/en/designer/ingest-data#drag-drop).",
+  "ref_links": [
+    {
+      "text": "Drag and drop a file",
+      "url": "https://docs.databricks.com/aws/en/designer/ingest-data#drag-drop"
+    }
+  ],
+  "source": "rss",
+  "fetched_at": "2026-12-03T08:52:44.650538Z"
+}

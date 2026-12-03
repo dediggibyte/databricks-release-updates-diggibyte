@@ -1,0 +1,17 @@
+{
+  "id": "2026-11-12-discuss-lakeflow-designer-operators-on-the-canvas",
+  "title": "Discuss Lakeflow Designer operators on the canvas",
+  "date": "2026-11-12",
+  "url": "https://docs.databricks.com/aws/en/release-notes/product/2026/november#discuss-lakeflow-designer-operators-on-the-canvas",
+  "cloud": "aws",
+  "category": "platform",
+  "body": "Lakeflow Designer now supports comments pinned to operators, with threaded replies. The table of contents also shows which operator each collaborator has selected. See [Discuss work with canvas comments](/aws/en/designer/interface#canvas-comments).",
+  "ref_links": [
+    {
+      "text": "Discuss work with canvas comments",
+      "url": "https://docs.databricks.com/aws/en/designer/interface#canvas-comments"
+    }
+  ],
+  "source": "rss",
+  "fetched_at": "2026-12-03T08:52:44.704140Z"
+}

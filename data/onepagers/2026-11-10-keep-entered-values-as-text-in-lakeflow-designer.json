@@ -1,0 +1,41 @@
+{
+  "product": "Keep entered values as text in Lakeflow Designer",
+  "tagline": "A new Treat all columns as strings option in the Enter Data operator preserves leading zeros and keeps dates and numbers as text.",
+  "updated": "Nov 10, 2026",
+  "status_label": "Update",
+  "status": "changed",
+  "docs_url": "https://docs.databricks.com/aws/en/designer/built-in-operators#enter-data",
+  "source_url": "https://docs.databricks.com/aws/en/release-notes/product/2026/november#keep-entered-values-as-text-in-lakeflow-designer",
+  "what_it_does": "A new Treat all columns as strings option in the Enter Data operator preserves leading zeros and keeps dates and numbers as text. Lakeflow Designer includes built in operators for common data preparation and transformation tasks. Open the Operators pane on the left to browse operators by category, or use Search for an operator...",
+  "why_it_matters": "Reduce the rows upstream before sending.",
+  "plain_summary": "A new Treat all columns as strings option in the Enter Data operator preserves leading zeros and keeps dates and numbers as text.",
+  "capabilities": [
+    {
+      "title": "Downstream execution continues",
+      "desc": "Downstream execution continues."
+    },
+    {
+      "title": "Rows that pass every enabled",
+      "desc": "Rows that pass every enabled check are sent to Passed."
+    },
+    {
+      "title": "Rows that fail at least",
+      "desc": "Rows that fail at least one enabled check are sent to Failed."
+    },
+    {
+      "title": "Errors contains one row for",
+      "desc": "Errors contains one row for each failed check, including its type, severity, and message."
+    }
+  ],
+  "prerequisites": [],
+  "use_cases": [],
+  "limitations": [],
+  "architecture": [
+    "Databricks Platform",
+    "Platform"
+  ],
+  "steps": [],
+  "key_takeaway": "A new Treat all columns as strings option in the Enter Data operator preserves leading zeros and keeps dates and numbers as text.",
+  "note_id": "2026-11-10-keep-entered-values-as-text-in-lakeflow-designer",
+  "category": "platform"
+}

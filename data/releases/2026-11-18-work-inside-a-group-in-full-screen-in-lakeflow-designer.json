@@ -1,0 +1,17 @@
+{
+  "id": "2026-11-18-work-inside-a-group-in-full-screen-in-lakeflow-designer",
+  "title": "Work inside a group in full screen in Lakeflow Designer",
+  "date": "2026-11-18",
+  "url": "https://docs.databricks.com/aws/en/release-notes/product/2026/november#work-inside-a-group-in-full-screen-in-lakeflow-designer",
+  "cloud": "aws",
+  "category": "platform",
+  "body": "Open a group on the Lakeflow Designer canvas in full screen to work on only its operators. Use **Switch group** to move between groups, or **Back to main flow** to return to the canvas. See [Group](/aws/en/designer/built-in-operators#group).",
+  "ref_links": [
+    {
+      "text": "Group",
+      "url": "https://docs.databricks.com/aws/en/designer/built-in-operators#group"
+    }
+  ],
+  "source": "rss",
+  "fetched_at": "2026-12-03T08:52:44.678890Z"
+}

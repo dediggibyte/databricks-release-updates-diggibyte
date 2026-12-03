@@ -1,0 +1,41 @@
+{
+  "product": "Analyze location data in Lakeflow Designer",
+  "tagline": "The new Geospatial operator in Lakeflow Designer measures distances, finds nearby records, matches points to polygons, and joins spatial data.",
+  "updated": "Nov 10, 2026",
+  "status_label": "Update",
+  "status": "changed",
+  "docs_url": "https://docs.databricks.com/aws/en/designer/built-in-operators#geospatial",
+  "source_url": "https://docs.databricks.com/aws/en/release-notes/product/2026/november#analyze-location-data-in-lakeflow-designer",
+  "what_it_does": "The new Geospatial operator in Lakeflow Designer measures distances, finds nearby records, matches points to polygons, and joins spatial data. Lakeflow Designer includes built in operators for common data preparation and transformation tasks. Open the Operators pane on the left to browse operators by category, or use Search for an operator...",
+  "why_it_matters": "Reduce the rows upstream before sending.",
+  "plain_summary": "The new Geospatial operator in Lakeflow Designer measures distances, finds nearby records, matches points to polygons, and joins spatial data.",
+  "capabilities": [
+    {
+      "title": "Downstream execution continues",
+      "desc": "Downstream execution continues."
+    },
+    {
+      "title": "Rows that pass every enabled",
+      "desc": "Rows that pass every enabled check are sent to Passed."
+    },
+    {
+      "title": "Rows that fail at least",
+      "desc": "Rows that fail at least one enabled check are sent to Failed."
+    },
+    {
+      "title": "Errors contains one row for",
+      "desc": "Errors contains one row for each failed check, including its type, severity, and message."
+    }
+  ],
+  "prerequisites": [],
+  "use_cases": [],
+  "limitations": [],
+  "architecture": [
+    "Databricks Platform",
+    "Platform"
+  ],
+  "steps": [],
+  "key_takeaway": "The new Geospatial operator in Lakeflow Designer measures distances, finds nearby records, matches points to polygons, and joins spatial data.",
+  "note_id": "2026-11-10-analyze-location-data-in-lakeflow-designer",
+  "category": "platform"
+}

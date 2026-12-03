@@ -1,0 +1,17 @@
+{
+  "id": "2026-11-20-tag-lakeflow-designer-files",
+  "title": "Tag Lakeflow Designer files",
+  "date": "2026-11-20",
+  "url": "https://docs.databricks.com/aws/en/release-notes/product/2026/november#tag-lakeflow-designer-files",
+  "cloud": "aws",
+  "category": "platform",
+  "body": "Add tags to Lakeflow Designer files to organize them by project or team, and filter workspace search results by tag to find them. See [Tag a visual data prep file](/aws/en/designer/manage-files#tags).",
+  "ref_links": [
+    {
+      "text": "Tag a visual data prep file",
+      "url": "https://docs.databricks.com/aws/en/designer/manage-files#tags"
+    }
+  ],
+  "source": "rss",
+  "fetched_at": "2026-12-03T08:52:44.666850Z"
+}

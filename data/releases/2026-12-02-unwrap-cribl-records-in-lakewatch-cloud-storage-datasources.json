@@ -1,0 +1,17 @@
+{
+  "id": "2026-12-02-unwrap-cribl-records-in-lakewatch-cloud-storage-datasources",
+  "title": "Unwrap Cribl records in Lakewatch cloud storage datasources",
+  "date": "2026-12-02",
+  "url": "https://docs.databricks.com/aws/en/release-notes/product/2026/december#unwrap-cribl-records-in-lakewatch-cloud-storage-datasources",
+  "cloud": "aws",
+  "category": "platform",
+  "body": "Lakewatch cloud storage datasources can now unwrap Cribl records, extracting the original event from each record's `_raw` field before parsers run. The inner event can be JSON, XML, or CSV. See [Unwrap Cribl records](/aws/en/lakewatch/ingest-data/ingestion-methods/cloud-storage#unwrap-cribl-records).",
+  "ref_links": [
+    {
+      "text": "Unwrap Cribl records",
+      "url": "https://docs.databricks.com/aws/en/lakewatch/ingest-data/ingestion-methods/cloud-storage#unwrap-cribl-records"
+    }
+  ],
+  "source": "rss",
+  "fetched_at": "2026-12-03T08:52:44.635035Z"
+}

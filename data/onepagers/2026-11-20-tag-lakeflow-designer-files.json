@@ -1,0 +1,24 @@
+{
+  "product": "Tag Lakeflow Designer files",
+  "tagline": "Add tags to Lakeflow Designer files to organize them by project or team, and filter workspace search results by tag to find them.",
+  "updated": "Nov 20, 2026",
+  "status_label": "Update",
+  "status": "changed",
+  "docs_url": "https://docs.databricks.com/aws/en/designer/manage-files#tags",
+  "source_url": "https://docs.databricks.com/aws/en/release-notes/product/2026/november#tag-lakeflow-designer-files",
+  "what_it_does": "Add tags to Lakeflow Designer files to organize them by project or team, and filter workspace search results by tag to find them. Lakeflow Designer stores each visual data prep as a workspace file named <file name .designer.ipynb. You can create these files, export and import them to move them between workspaces, rename or delete them, and compare versions in a visual diff on the canvas.",
+  "why_it_matters": "Reduces operational overhead and unlocks new capabilities for data teams on Databricks.",
+  "plain_summary": "Add tags to Lakeflow Designer files to organize them by project or team, and filter workspace search results by tag to find them.",
+  "capabilities": [],
+  "prerequisites": [],
+  "use_cases": [],
+  "limitations": [],
+  "architecture": [
+    "Databricks Platform",
+    "Platform"
+  ],
+  "steps": [],
+  "key_takeaway": "Add tags to Lakeflow Designer files to organize them by project or team, and filter workspace search results by tag to find them.",
+  "note_id": "2026-11-20-tag-lakeflow-designer-files",
+  "category": "platform"
+}

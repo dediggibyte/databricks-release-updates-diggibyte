@@ -1,0 +1,17 @@
+{
+  "id": "2026-11-24-4dedb94e",
+  "title": "Upcoming breaking change: Version 1.0 syntax for ai_decide will no longer be supported",
+  "date": "2026-11-24",
+  "url": "https://docs.databricks.com/aws/en/release-notes/whats-coming#upcoming-breaking-change-version-10-syntax-for-ai_decide-will-no-longer-be-supported",
+  "cloud": "aws",
+  "category": "platform",
+  "body": "The version 1.0 `ai_decide` syntax introduced during beta supporting strings, objects, and arrays directly in `state` and objects and arrays in `instructions` will no longer be supported starting February 1, 2027.\n\nTo use `ai_decide`, explicitly select version 2.0 by passing `options => map('version', '2.0')`, and pass an array of content parts to `state` and a nonblank string to `instructions`.\n\nSee [AI Decide syntax](/aws/en/sql/language-manual/functions/ai_decide#syntax).",
+  "ref_links": [
+    {
+      "text": "AI Decide syntax",
+      "url": "https://docs.databricks.com/aws/en/sql/language-manual/functions/ai_decide#syntax"
+    }
+  ],
+  "source": "rss",
+  "fetched_at": "2026-12-03T08:52:44.655640Z"
+}

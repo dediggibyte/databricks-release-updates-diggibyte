@@ -1,0 +1,17 @@
+{
+  "id": "2026-11-10-analyze-location-data-in-lakeflow-designer",
+  "title": "Analyze location data in Lakeflow Designer",
+  "date": "2026-11-10",
+  "url": "https://docs.databricks.com/aws/en/release-notes/product/2026/november#analyze-location-data-in-lakeflow-designer",
+  "cloud": "aws",
+  "category": "platform",
+  "body": "The new Geospatial operator in Lakeflow Designer measures distances, finds nearby records, matches points to polygons, and joins spatial data. See [Geospatial](/aws/en/designer/built-in-operators#geospatial).",
+  "ref_links": [
+    {
+      "text": "Geospatial",
+      "url": "https://docs.databricks.com/aws/en/designer/built-in-operators#geospatial"
+    }
+  ],
+  "source": "rss",
+  "fetched_at": "2026-12-03T08:52:44.719089Z"
+}

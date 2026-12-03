@@ -1,0 +1,12 @@
+{
+  "id": "2026-12-02-a-refreshed-look-for-the-databricks-ui-is-coming-soon",
+  "title": "A refreshed look for the Databricks UI is coming soon",
+  "date": "2026-12-02",
+  "url": "https://docs.databricks.com/aws/en/release-notes/whats-coming#a-refreshed-look-for-the-databricks-ui-is-coming-soon",
+  "cloud": "aws",
+  "category": "platform",
+  "body": "In an upcoming release, a refreshed look for the Databricks UI will become the default for all users. The UI refresh updates colors, fonts, borders, and other visual details. It doesn't change any features, workflows, data, or permissions.\n\nBefore then, you can try the UI refresh by turning it on in your settings. The setting is rolling out gradually, so you may not see it right away. Your choice doesn't affect other users.\n\nAfter the UI refresh becomes the default, you can temporarily switch back to the previous design in your settings. The previous design will be available for a limited time.",
+  "ref_links": [],
+  "source": "rss",
+  "fetched_at": "2026-12-03T08:52:44.635520Z"
+}

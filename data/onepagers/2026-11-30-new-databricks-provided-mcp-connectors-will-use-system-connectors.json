@@ -1,0 +1,27 @@
+{
+  "product": "New Databricks-provided MCP connectors will use system.connectors",
+  "tagline": "Starting the week of December 7, 2026, new Databricks provided MCP connectors for external applications will be created in the system.connectors schema.",
+  "updated": "Nov 30, 2026",
+  "status_label": "Update",
+  "status": "changed",
+  "docs_url": "https://docs.databricks.com/aws/en/database-objects/tags#catalog-explorer",
+  "source_url": "https://docs.databricks.com/aws/en/release-notes/whats-coming#new-databricks-provided-mcp-connectors-will-use-systemconnectors",
+  "what_it_does": "Starting the week of December 7, 2026, new Databricks provided MCP connectors for external applications will be created in the system.connectors schema. Existing connectors remain in system.ai for now. Databricks will also create a managed ABAC policy that grants account users EXECUTE on Databricks provided MCPs in the system catalog, including the Genie One MCP.",
+  "why_it_matters": "To exclude an MCP service from the default grant, apply a governed tag named block default mcp access to the MCP service, its schema, or the system catalog before the rollout.",
+  "plain_summary": "Starting the week of December 7, 2026, new Databricks provided MCP connectors for external applications will be created in the system.connectors schema. Existing connectors remain in system.ai for now.",
+  "capabilities": [],
+  "prerequisites": [],
+  "use_cases": [
+    "ownership",
+    "or lifecycle tracking."
+  ],
+  "limitations": [],
+  "architecture": [
+    "Databricks Platform",
+    "Platform"
+  ],
+  "steps": [],
+  "key_takeaway": "Starting the week of December 7, 2026, new Databricks provided MCP connectors for external applications will be created in the system.connectors schema.",
+  "note_id": "2026-11-30-new-databricks-provided-mcp-connectors-will-use-system-connectors",
+  "category": "platform"
+}

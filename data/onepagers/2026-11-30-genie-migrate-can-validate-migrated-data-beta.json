@@ -1,0 +1,24 @@
+{
+  "product": "Genie Migrate can validate migrated data (Beta)",
+  "tagline": "Genie Migrate can compare tables that you migrated from SQL Server or Azure Synapse with the migrated Unity Catalog tables.",
+  "updated": "Nov 30, 2026",
+  "status_label": "Beta",
+  "status": "beta",
+  "docs_url": "https://docs.databricks.com/aws/en/migration/genie-migrate/validate",
+  "source_url": "https://docs.databricks.com/aws/en/release-notes/product/2026/november#genie-migrate-can-validate-migrated-data-beta",
+  "what_it_does": "Genie Migrate can compare tables that you migrated from SQL Server or Azure Synapse with the migrated Unity Catalog tables. This feature is in Beta. In a T SQL migration project, open the Data Validation tab, connect the source foreign catalog and the target catalog, and add the tables to validate.",
+  "why_it_matters": "This is the faster check.",
+  "plain_summary": "Genie Migrate can compare tables that you migrated from SQL Server or Azure Synapse with the migrated Unity Catalog tables. This feature is in Beta.",
+  "capabilities": [],
+  "prerequisites": [],
+  "use_cases": [],
+  "limitations": [],
+  "architecture": [
+    "Databricks Platform",
+    "Platform"
+  ],
+  "steps": [],
+  "key_takeaway": "Genie Migrate can compare tables that you migrated from SQL Server or Azure Synapse with the migrated Unity Catalog tables.",
+  "note_id": "2026-11-30-genie-migrate-can-validate-migrated-data-beta",
+  "category": "platform"
+}

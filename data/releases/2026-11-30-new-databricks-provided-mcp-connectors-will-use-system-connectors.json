@@ -1,0 +1,25 @@
+{
+  "id": "2026-11-30-new-databricks-provided-mcp-connectors-will-use-system-connectors",
+  "title": "New Databricks-provided MCP connectors will use system.connectors",
+  "date": "2026-11-30",
+  "url": "https://docs.databricks.com/aws/en/release-notes/whats-coming#new-databricks-provided-mcp-connectors-will-use-systemconnectors",
+  "cloud": "aws",
+  "category": "platform",
+  "body": "Starting the week of December 7, 2026, new Databricks-provided MCP connectors for external applications will be created in the `system.connectors` schema. Existing connectors remain in `system.ai` for now.\n\nDatabricks will also create a managed ABAC policy that grants `account users` `EXECUTE` on Databricks-provided MCPs in the `system` catalog, including the Genie One MCP. Existing direct grants and customer-defined policies continue to apply.\n\nTo exclude an MCP service from the default grant, apply a governed tag named `block_default_mcp_access` to the MCP service, its schema, or the `system` catalog before the rollout.\n\nIn the future, Databricks will move the existing MCP connectors in `system.ai` to `system.connectors` while preserving existing connector credentials and scheduled workflows.\n\nSee [Databricks-provided MCPs](/aws/en/agents/mcp-tools/built-in-mcp-services), [Create and manage governed tags](/aws/en/admin/governed-tags/manage-governed-tags), and [Add and update tags](/aws/en/database-objects/tags#catalog-explorer).",
+  "ref_links": [
+    {
+      "text": "Databricks-provided MCPs",
+      "url": "https://docs.databricks.com/aws/en/agents/mcp-tools/built-in-mcp-services"
+    },
+    {
+      "text": "Create and manage governed tags",
+      "url": "https://docs.databricks.com/aws/en/admin/governed-tags/manage-governed-tags"
+    },
+    {
+      "text": "Add and update tags",
+      "url": "https://docs.databricks.com/aws/en/database-objects/tags#catalog-explorer"
+    }
+  ],
+  "source": "rss",
+  "fetched_at": "2026-12-03T08:52:44.641797Z"
+}

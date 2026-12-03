@@ -1,0 +1,17 @@
+{
+  "id": "2026-11-10-keep-entered-values-as-text-in-lakeflow-designer",
+  "title": "Keep entered values as text in Lakeflow Designer",
+  "date": "2026-11-10",
+  "url": "https://docs.databricks.com/aws/en/release-notes/product/2026/november#keep-entered-values-as-text-in-lakeflow-designer",
+  "cloud": "aws",
+  "category": "platform",
+  "body": "A new **Treat all columns as strings** option in the Enter Data operator preserves leading zeros and keeps dates and numbers as text. See [Enter Data](/aws/en/designer/built-in-operators#enter-data).",
+  "ref_links": [
+    {
+      "text": "Enter Data",
+      "url": "https://docs.databricks.com/aws/en/designer/built-in-operators#enter-data"
+    }
+  ],
+  "source": "rss",
+  "fetched_at": "2026-12-03T08:52:44.720439Z"
+}

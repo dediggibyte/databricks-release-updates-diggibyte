@@ -1,0 +1,17 @@
+{
+  "id": "2026-11-24-ai-decide-is-now-generally-available",
+  "title": "ai_decide is now generally available",
+  "date": "2026-11-24",
+  "url": "https://docs.databricks.com/aws/en/release-notes/product/2026/november#ai_decide-is-now-generally-available",
+  "cloud": "aws",
+  "category": "platform",
+  "body": "`ai_decide` is now generally available. Evaluate text or structured data to return probabilities, choices, and scores. See [AI Decide syntax](/aws/en/sql/language-manual/functions/ai_decide#syntax).",
+  "ref_links": [
+    {
+      "text": "AI Decide syntax",
+      "url": "https://docs.databricks.com/aws/en/sql/language-manual/functions/ai_decide#syntax"
+    }
+  ],
+  "source": "rss",
+  "fetched_at": "2026-12-03T08:52:44.650040Z"
+}

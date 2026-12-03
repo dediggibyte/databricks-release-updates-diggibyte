@@ -1,0 +1,24 @@
+{
+  "product": "RTX PRO 6000 GPUs are generally available on AI Runtime",
+  "tagline": "AI Runtime supports the 1xRTX6000 accelerator, a single NVIDIA RTX PRO 6000 GPU with 96 GB of GPU memory.",
+  "updated": "Dec 2, 2026",
+  "status_label": "GA",
+  "status": "ga",
+  "docs_url": "https://docs.databricks.com/aws/en/machine-learning/ai-runtime/overview#hardware-options",
+  "source_url": "https://docs.databricks.com/aws/en/release-notes/product/2026/december#rtx-pro-6000-gpus-are-generally-available-on-ai-runtime",
+  "what_it_does": "AI Runtime supports the 1xRTX6000 accelerator, a single NVIDIA RTX PRO 6000 GPU with 96 GB of GPU memory. Select 1xRTX6000 from the Serverless GPU menu in a notebook, set accelerator type: GPU 1xRTX6000 in a workload YAML file, or set hardware accelerator: GPU 1xRTX6000 for a bundle task. Notebooks on 1xRTX6000 require environment version 5 and above.",
+  "why_it_matters": "Large scale batch inference.",
+  "plain_summary": "AI Runtime supports the 1xRTX6000 accelerator, a single NVIDIA RTX PRO 6000 GPU with 96 GB of GPU memory. Select 1xRTX6000 from the Serverless GPU menu in a notebook, set accelerator type: GPU 1xRTX6000 in a workload YAML file, or set hardware accelerator…",
+  "capabilities": [],
+  "prerequisites": [],
+  "use_cases": [],
+  "limitations": [],
+  "architecture": [
+    "Databricks Platform",
+    "Platform"
+  ],
+  "steps": [],
+  "key_takeaway": "AI Runtime supports the 1xRTX6000 accelerator, a single NVIDIA RTX PRO 6000 GPU with 96 GB of GPU memory.",
+  "note_id": "2026-12-02-rtx-pro-6000-gpus-are-generally-available-on-ai-runtime",
+  "category": "platform"
+}

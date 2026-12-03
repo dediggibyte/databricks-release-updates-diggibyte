@@ -1,0 +1,24 @@
+{
+  "product": "Large task values will soon be available by default for workspaces with the…",
+  "tagline": "Starting in January 2027, large task values will be available by default for workspaces with the compliance security profile enabled.",
+  "updated": "Dec 1, 2026",
+  "status_label": "Update",
+  "status": "changed",
+  "docs_url": "https://docs.databricks.com/aws/en/jobs/task-values",
+  "source_url": "https://docs.databricks.com/aws/en/release-notes/whats-coming#large-task-values-will-soon-be-available-by-default-for-workspaces-with-the-compliance-security-profile-enabled",
+  "what_it_does": "Starting in January 2027, large task values will be available by default for workspaces with the compliance security profile enabled. Large task values let tasks in Lakeflow Jobs set task values of up to 8 MB, up from 48 KiB, on Databricks Runtime 19 and above on classic compute, or environment version 6 and above on serverless compute. Task values refer to the Databricks Utilities taskValues subutility, which lets you pass arbitrary values between tasks in a Databricks job.",
+  "why_it_matters": "Starting in January 2027, large task values will be available by default for workspaces with the compliance security profile enabled.",
+  "plain_summary": "Starting in January 2027, large task values will be available by default for workspaces with the compliance security profile enabled. Large task values let tasks in Lakeflow Jobs set task values of up to 8 MB, up from 48 KiB, on Databricks Runtime 19 and…",
+  "capabilities": [],
+  "prerequisites": [],
+  "use_cases": [],
+  "limitations": [],
+  "architecture": [
+    "Databricks Platform",
+    "Platform"
+  ],
+  "steps": [],
+  "key_takeaway": "Starting in January 2027, large task values will be available by default for workspaces with the compliance security profile enabled.",
+  "note_id": "2026-12-01-d83c2a7f",
+  "category": "platform"
+}

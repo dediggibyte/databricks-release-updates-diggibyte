@@ -1,0 +1,17 @@
+{
+  "id": "2026-11-24-set-the-prefix-for-conflicting-join-columns-in-lakeflow-designer",
+  "title": "Set the prefix for conflicting Join columns in Lakeflow Designer",
+  "date": "2026-11-24",
+  "url": "https://docs.databricks.com/aws/en/release-notes/product/2026/november#set-the-prefix-for-conflicting-join-columns-in-lakeflow-designer",
+  "cloud": "aws",
+  "category": "platform",
+  "body": "For a two-input join in the Lakeflow Designer Join operator, set **Right column prefix** under **Advanced options** to replace the default `right_` prefix on conflicting column names from the right input. See [Join](/aws/en/designer/built-in-operators#join).",
+  "ref_links": [
+    {
+      "text": "Join",
+      "url": "https://docs.databricks.com/aws/en/designer/built-in-operators#join"
+    }
+  ],
+  "source": "rss",
+  "fetched_at": "2026-12-03T08:52:44.653795Z"
+}

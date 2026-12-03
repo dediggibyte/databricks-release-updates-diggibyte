@@ -1,0 +1,41 @@
+{
+  "product": "Work inside a group in full screen in Lakeflow Designer",
+  "tagline": "Open a group on the Lakeflow Designer canvas in full screen to work on only its operators.",
+  "updated": "Nov 18, 2026",
+  "status_label": "Update",
+  "status": "changed",
+  "docs_url": "https://docs.databricks.com/aws/en/designer/built-in-operators#group",
+  "source_url": "https://docs.databricks.com/aws/en/release-notes/product/2026/november#work-inside-a-group-in-full-screen-in-lakeflow-designer",
+  "what_it_does": "Open a group on the Lakeflow Designer canvas in full screen to work on only its operators. Use Switch group to move between groups, or Back to main flow to return to the canvas. Lakeflow Designer includes built in operators for common data preparation and transformation tasks.",
+  "why_it_matters": "Reduce the rows upstream before sending.",
+  "plain_summary": "Open a group on the Lakeflow Designer canvas in full screen to work on only its operators. Use Switch group to move between groups, or Back to main flow to return to the canvas.",
+  "capabilities": [
+    {
+      "title": "Downstream execution continues",
+      "desc": "Downstream execution continues."
+    },
+    {
+      "title": "Rows that pass every enabled",
+      "desc": "Rows that pass every enabled check are sent to Passed."
+    },
+    {
+      "title": "Rows that fail at least",
+      "desc": "Rows that fail at least one enabled check are sent to Failed."
+    },
+    {
+      "title": "Errors contains one row for",
+      "desc": "Errors contains one row for each failed check, including its type, severity, and message."
+    }
+  ],
+  "prerequisites": [],
+  "use_cases": [],
+  "limitations": [],
+  "architecture": [
+    "Databricks Platform",
+    "Platform"
+  ],
+  "steps": [],
+  "key_takeaway": "Open a group on the Lakeflow Designer canvas in full screen to work on only its operators.",
+  "note_id": "2026-11-18-work-inside-a-group-in-full-screen-in-lakeflow-designer",
+  "category": "platform"
+}

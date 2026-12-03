@@ -1,0 +1,21 @@
+{
+  "id": "2026-12-01-d83c2a7f",
+  "title": "Large task values will soon be available by default for workspaces with the compliance security profile enabled",
+  "date": "2026-12-01",
+  "url": "https://docs.databricks.com/aws/en/release-notes/whats-coming#large-task-values-will-soon-be-available-by-default-for-workspaces-with-the-compliance-security-profile-enabled",
+  "cloud": "aws",
+  "category": "platform",
+  "body": "Starting in January 2027, large task values will be available by default for workspaces with the [compliance security profile](/aws/en/security/privacy/security-profile) enabled.\n\nLarge task values let tasks in Lakeflow Jobs set task values of up to 8 MB, up from 48 KiB, on Databricks Runtime 19 and above on classic compute, or environment version 6 and above on serverless compute.\n\nSee [Use task values to pass information between tasks](/aws/en/jobs/task-values).",
+  "ref_links": [
+    {
+      "text": "compliance security profile",
+      "url": "https://docs.databricks.com/aws/en/security/privacy/security-profile"
+    },
+    {
+      "text": "Use task values to pass information between tasks",
+      "url": "https://docs.databricks.com/aws/en/jobs/task-values"
+    }
+  ],
+  "source": "rss",
+  "fetched_at": "2026-12-03T08:52:44.638484Z"
+}

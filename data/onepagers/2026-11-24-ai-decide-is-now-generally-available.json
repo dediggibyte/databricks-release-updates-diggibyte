@@ -1,0 +1,33 @@
+{
+  "product": "ai_decide is now generally available",
+  "tagline": "ai decide is now generally available.",
+  "updated": "Nov 24, 2026",
+  "status_label": "GA",
+  "status": "ga",
+  "docs_url": "https://docs.databricks.com/aws/en/sql/language-manual/functions/ai_decide#syntax",
+  "source_url": "https://docs.databricks.com/aws/en/release-notes/product/2026/november#ai_decide-is-now-generally-available",
+  "what_it_does": "ai decide is now generally available. Evaluate text or structured data to return probabilities, choices, and scores. Applies to: Databricks SQL Databricks Runtime The ai decide() function evaluates one or more questions against text, structured data, or images.",
+  "why_it_matters": "For each question, it returns either a probability, a choice from named criteria, or a score on an ordered scale.",
+  "plain_summary": "ai decide is now generally available. Evaluate text or structured data to return probabilities, choices, and scores.",
+  "capabilities": [
+    {
+      "title": "See regional support for aidecide",
+      "desc": "See regional support for aidecide for the appropriate compliance standard."
+    },
+    {
+      "title": "See Manage Databricks previews for",
+      "desc": "See Manage Databricks previews for how to enable it on your workspace. This function is not available on Databricks SQL Classic.…"
+    }
+  ],
+  "prerequisites": [],
+  "use_cases": [],
+  "limitations": [],
+  "architecture": [
+    "Databricks Platform",
+    "Platform"
+  ],
+  "steps": [],
+  "key_takeaway": "ai decide is now generally available.",
+  "note_id": "2026-11-24-ai-decide-is-now-generally-available",
+  "category": "platform"
+}

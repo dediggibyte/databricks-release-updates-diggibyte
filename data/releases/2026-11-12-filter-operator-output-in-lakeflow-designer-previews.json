@@ -1,0 +1,17 @@
+{
+  "id": "2026-11-12-filter-operator-output-in-lakeflow-designer-previews",
+  "title": "Filter operator output in Lakeflow Designer previews",
+  "date": "2026-11-12",
+  "url": "https://docs.databricks.com/aws/en/release-notes/product/2026/november#filter-operator-output-in-lakeflow-designer-previews",
+  "cloud": "aws",
+  "category": "platform",
+  "body": "Preview table filters in Lakeflow Designer now include an opt-in **Full dataset** option that filters the operator's full output beyond preview row limits. The default, **Truncated data**, filters the loaded preview rows. See [Transform data directly in the results table](/aws/en/designer/preview-results#results-table).",
+  "ref_links": [
+    {
+      "text": "Transform data directly in the results table",
+      "url": "https://docs.databricks.com/aws/en/designer/preview-results#results-table"
+    }
+  ],
+  "source": "rss",
+  "fetched_at": "2026-12-03T08:52:44.704635Z"
+}

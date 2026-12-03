@@ -1,0 +1,41 @@
+{
+  "product": "Lakewatch investigations (Experimental)",
+  "tagline": "Lakewatch now supports investigations, which collect one or more alerts so that Genie can triage them together.",
+  "updated": "Dec 1, 2026",
+  "status_label": "Update",
+  "status": "changed",
+  "docs_url": "https://docs.databricks.com/aws/en/lakewatch/investigations",
+  "source_url": "https://docs.databricks.com/aws/en/release-notes/lakewatch#lakewatch-investigations-experimental",
+  "what_it_does": "Lakewatch now supports investigations, which collect one or more alerts so that Genie can triage them together. Genie plans the work as tasks, queries your security data, records findings with supporting evidence, and proposes a verdict. You can then review the work that Genie did, correct findings, and close the investigation with a final verdict.",
+  "why_it_matters": "Genie plans the work as tasks, queries your security data, records findings with supporting evidence, and proposes a verdict.",
+  "plain_summary": "Lakewatch now supports investigations, which collect one or more alerts so that Genie can triage them together. Genie plans the work as tasks, queries your security data, records findings with supporting evidence, and proposes a verdict.",
+  "capabilities": [
+    {
+      "title": "Observation: Something Genie found in",
+      "desc": "Observation: Something Genie found in the data. Each observation has a verdict, Risky or Benign, and a strength. The strength is…"
+    },
+    {
+      "title": "Gap: Something Genie couldn't check",
+      "desc": "Gap: Something Genie couldn't check, such as a missing datasource or a table it doesn't have permission to read. A gap has no…"
+    },
+    {
+      "title": "Detect: Analyze the alerts to",
+      "desc": "Detect: Analyze the alerts to determine whether the activity is a real threat. Genie triages the alerts in this phase."
+    },
+    {
+      "title": "Respond: Contain the threat and",
+      "desc": "Respond: Contain the threat and remove it, for example by revoking compromised credentials or isolating an affected host."
+    }
+  ],
+  "prerequisites": [],
+  "use_cases": [],
+  "limitations": [],
+  "architecture": [
+    "Databricks Platform",
+    "Platform"
+  ],
+  "steps": [],
+  "key_takeaway": "Lakewatch now supports investigations, which collect one or more alerts so that Genie can triage them together.",
+  "note_id": "2026-12-01-lakewatch-investigations-experimental",
+  "category": "platform"
+}

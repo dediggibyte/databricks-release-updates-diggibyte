@@ -1,0 +1,17 @@
+{
+  "id": "2026-11-11-select-sheets-and-cell-ranges-in-lakeflow-designer",
+  "title": "Select sheets and cell ranges in Lakeflow Designer",
+  "date": "2026-11-11",
+  "url": "https://docs.databricks.com/aws/en/release-notes/product/2026/november#select-sheets-and-cell-ranges-in-lakeflow-designer",
+  "cloud": "aws",
+  "category": "platform",
+  "body": "Lakeflow Designer now supports selecting a sheet and cell range when loading Google Sheets or Excel files from Google Drive, SharePoint, or OneDrive. See [Google Drive and Microsoft 365 files](/aws/en/designer/ingest-data#managed-spreadsheet-range).",
+  "ref_links": [
+    {
+      "text": "Google Drive and Microsoft 365 files",
+      "url": "https://docs.databricks.com/aws/en/designer/ingest-data#managed-spreadsheet-range"
+    }
+  ],
+  "source": "rss",
+  "fetched_at": "2026-12-03T08:52:44.713793Z"
+}

@@ -1,0 +1,33 @@
+{
+  "product": "Upcoming breaking change: Version 1.0 syntax for ai_decide will no longer be…",
+  "tagline": "The version 1.0 ai decide syntax introduced during beta supporting strings, objects, and arrays directly in state and objects and arrays in instructions will no longer be supported starting February…",
+  "updated": "Nov 24, 2026",
+  "status_label": "Beta",
+  "status": "beta",
+  "docs_url": "https://docs.databricks.com/aws/en/sql/language-manual/functions/ai_decide#syntax",
+  "source_url": "https://docs.databricks.com/aws/en/release-notes/whats-coming#upcoming-breaking-change-version-10-syntax-for-ai_decide-will-no-longer-be-supported",
+  "what_it_does": "The version 1.0 ai decide syntax introduced during beta supporting strings, objects, and arrays directly in state and objects and arrays in instructions will no longer be supported starting February 1, 2027. To use ai decide, explicitly select version 2.0 by passing options = map('version', '2.0'), and pass an array of content parts to state and a nonblank string to instructions. Applies to: Databricks SQL Databricks Runtime The ai decide() function evaluates one or more questions against text, structured data, or images.",
+  "why_it_matters": "For each question, it returns either a probability, a choice from named criteria, or a score on an ordered scale.",
+  "plain_summary": "The version 1.0 ai decide syntax introduced during beta supporting strings, objects, and arrays directly in state and objects and arrays in instructions will no longer be supported starting February 1, 2027. To use ai decide, explicitly select version 2.0 by…",
+  "capabilities": [
+    {
+      "title": "See regional support for aidecide",
+      "desc": "See regional support for aidecide for the appropriate compliance standard."
+    },
+    {
+      "title": "See Manage Databricks previews for",
+      "desc": "See Manage Databricks previews for how to enable it on your workspace. This function is not available on Databricks SQL Classic.…"
+    }
+  ],
+  "prerequisites": [],
+  "use_cases": [],
+  "limitations": [],
+  "architecture": [
+    "Databricks Platform",
+    "Platform"
+  ],
+  "steps": [],
+  "key_takeaway": "The version 1.0 ai decide syntax introduced during beta supporting strings, objects, and arrays directly in state and objects and arrays in instructions will no longer be supported starting February…",
+  "note_id": "2026-11-24-4dedb94e",
+  "category": "platform"
+}

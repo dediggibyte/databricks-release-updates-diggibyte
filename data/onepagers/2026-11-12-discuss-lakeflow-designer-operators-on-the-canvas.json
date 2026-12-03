@@ -1,0 +1,24 @@
+{
+  "product": "Discuss Lakeflow Designer operators on the canvas",
+  "tagline": "Lakeflow Designer now supports comments pinned to operators, with threaded replies.",
+  "updated": "Nov 12, 2026",
+  "status_label": "Update",
+  "status": "changed",
+  "docs_url": "https://docs.databricks.com/aws/en/designer/interface#canvas-comments",
+  "source_url": "https://docs.databricks.com/aws/en/release-notes/product/2026/november#discuss-lakeflow-designer-operators-on-the-canvas",
+  "what_it_does": "Lakeflow Designer now supports comments pinned to operators, with threaded replies. The table of contents also shows which operator each collaborator has selected. The Lakeflow Designer editor has six areas that work together.",
+  "why_it_matters": "Reduces operational overhead and unlocks new capabilities for data teams on Databricks.",
+  "plain_summary": "Lakeflow Designer now supports comments pinned to operators, with threaded replies. The table of contents also shows which operator each collaborator has selected.",
+  "capabilities": [],
+  "prerequisites": [],
+  "use_cases": [],
+  "limitations": [],
+  "architecture": [
+    "Databricks Platform",
+    "Platform"
+  ],
+  "steps": [],
+  "key_takeaway": "Lakeflow Designer now supports comments pinned to operators, with threaded replies.",
+  "note_id": "2026-11-12-discuss-lakeflow-designer-operators-on-the-canvas",
+  "category": "platform"
+}

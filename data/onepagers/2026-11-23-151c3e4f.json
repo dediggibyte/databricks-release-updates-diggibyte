@@ -1,0 +1,24 @@
+{
+  "product": "Typed tensor lists and DataFrame outputs for protobuf requests to custom…",
+  "tagline": "Protobuf requests to custom model serving endpoints can now carry tensor data in KServe v2 typed lists, such as fp32 contents, instead of raw input contents.",
+  "updated": "Nov 23, 2026",
+  "status_label": "Public Preview",
+  "status": "public-preview",
+  "docs_url": "https://docs.databricks.com/aws/en/machine-learning/model-serving/score-custom-model-endpoints#protobuf-tensor-input",
+  "source_url": "https://docs.databricks.com/aws/en/release-notes/product/2026/november#typed-tensor-lists-and-dataframe-outputs-for-protobuf-requests-to-custom-models-public-preview",
+  "what_it_does": "Protobuf requests to custom model serving endpoints can now carry tensor data in KServe v2 typed lists, such as fp32 contents, instead of raw input contents. Models can also return a pandas DataFrame with text and numeric columns. Each column becomes an output tensor.",
+  "why_it_matters": "important As a security best practice for production scenarios, Databricks recommends that you use machine to machine OAuth tokens for authentication during production.",
+  "plain_summary": "Protobuf requests to custom model serving endpoints can now carry tensor data in KServe v2 typed lists, such as fp32 contents, instead of raw input contents. Models can also return a pandas DataFrame with text and numeric columns.",
+  "capabilities": [],
+  "prerequisites": [],
+  "use_cases": [],
+  "limitations": [],
+  "architecture": [
+    "Databricks Platform",
+    "Platform"
+  ],
+  "steps": [],
+  "key_takeaway": "Protobuf requests to custom model serving endpoints can now carry tensor data in KServe v2 typed lists, such as fp32 contents, instead of raw input contents.",
+  "note_id": "2026-11-23-151c3e4f",
+  "category": "platform"
+}

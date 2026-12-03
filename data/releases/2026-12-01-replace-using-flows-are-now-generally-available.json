@@ -1,0 +1,21 @@
+{
+  "id": "2026-12-01-replace-using-flows-are-now-generally-available",
+  "title": "REPLACE USING flows are now generally available",
+  "date": "2026-12-01",
+  "url": "https://docs.databricks.com/aws/en/release-notes/product/2026/december#replace-using-flows-are-now-generally-available",
+  "cloud": "aws",
+  "category": "platform",
+  "body": "REPLACE USING flows are now generally available in Lakeflow pipelines and for standalone streaming tables defined in SQL. REPLACE USING flows require Databricks Runtime 18.2 and above.\n\nUse a REPLACE USING flow when your source is a series of partial snapshots keyed by column. On each update, the flow replaces target rows that match the specified key columns and leaves other rows unchanged. A `SEQUENCE BY` column orders the updates, so the highest sequence for a key wins, even when updates arrive out of order.\n\nSee [Partial snapshot replacement with REPLACE USING flows](/aws/en/ldp/flows-replace-using) and [Apply partial snapshot replacement with REPLACE USING flows](/aws/en/sql/mv-st/streaming#replace-using).",
+  "ref_links": [
+    {
+      "text": "Partial snapshot replacement with REPLACE USING flows",
+      "url": "https://docs.databricks.com/aws/en/ldp/flows-replace-using"
+    },
+    {
+      "text": "Apply partial snapshot replacement with REPLACE USING flows",
+      "url": "https://docs.databricks.com/aws/en/sql/mv-st/streaming#replace-using"
+    }
+  ],
+  "source": "rss",
+  "fetched_at": "2026-12-03T08:52:44.637825Z"
+}
