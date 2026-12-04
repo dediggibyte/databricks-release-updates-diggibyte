@@ -1,0 +1,24 @@
+{
+  "product": "Log in with the Databricks CLI from a machine without a browser (Beta)",
+  "tagline": "You can now log in with the Databricks CLI on a machine without a browser.",
+  "updated": "Dec 2, 2026",
+  "status_label": "Beta",
+  "status": "beta",
+  "docs_url": "https://docs.databricks.com/aws/en/dev-tools/auth/oauth-device-code#cli",
+  "source_url": "https://docs.databricks.com/aws/en/release-notes/product/2026/december#log-in-with-the-databricks-cli-from-a-machine-without-a-browser-beta",
+  "what_it_does": "You can now log in with the Databricks CLI on a machine without a browser. Run databricks auth login use device code and approve the login on another device. Requires Databricks CLI 1.29.0 or above and an admin to turn on the preview.",
+  "why_it_matters": "Reduces operational overhead and unlocks new capabilities for data teams on Databricks.",
+  "plain_summary": "You can now log in with the Databricks CLI on a machine without a browser. Run databricks auth login use device code and approve the login on another device.",
+  "capabilities": [],
+  "prerequisites": [],
+  "use_cases": [],
+  "limitations": [],
+  "architecture": [
+    "Databricks Platform",
+    "Platform"
+  ],
+  "steps": [],
+  "key_takeaway": "You can now log in with the Databricks CLI on a machine without a browser.",
+  "note_id": "2026-12-02-log-in-with-the-databricks-cli-from-a-machine-without-a-browser-beta",
+  "category": "platform"
+}

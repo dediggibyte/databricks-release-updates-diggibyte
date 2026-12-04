@@ -1,0 +1,21 @@
+{
+  "id": "2026-12-03-use-github-copilot-subscriptions-and-the-copilot-app-with-unity-gateway",
+  "title": "Use GitHub Copilot subscriptions and the Copilot app with Unity Gateway",
+  "date": "2026-12-03",
+  "url": "https://docs.databricks.com/aws/en/release-notes/product/2026/december#use-github-copilot-subscriptions-and-the-copilot-app-with-unity-gateway",
+  "cloud": "aws",
+  "category": "platform",
+  "body": "Bring your own GitHub Copilot subscription to Unity Gateway. Connect the Copilot app to governed models, Model Context Protocol (MCP) tools, and skills. See [GitHub Copilot subscription support](/aws/en/ai-gateway/github-copilot-subscription-support) and [Connect GitHub Copilot](/aws/en/ai-gateway/coding-agent-copilot).",
+  "ref_links": [
+    {
+      "text": "GitHub Copilot subscription support",
+      "url": "https://docs.databricks.com/aws/en/ai-gateway/github-copilot-subscription-support"
+    },
+    {
+      "text": "Connect GitHub Copilot",
+      "url": "https://docs.databricks.com/aws/en/ai-gateway/coding-agent-copilot"
+    }
+  ],
+  "source": "rss",
+  "fetched_at": "2026-12-04T15:48:05.104884Z"
+}

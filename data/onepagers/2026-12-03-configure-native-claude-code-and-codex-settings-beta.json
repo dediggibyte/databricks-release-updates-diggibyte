@@ -1,0 +1,24 @@
+{
+  "product": "Configure native Claude Code and Codex settings (Beta)",
+  "tagline": "Workspace admins can publish native Claude Code and Codex settings, including Codex requirements and defaults, through managed coding agent configurations.",
+  "updated": "Dec 3, 2026",
+  "status_label": "Beta",
+  "status": "beta",
+  "docs_url": "https://docs.databricks.com/aws/en/ai-gateway/coding-agent-configure-govern#agent-native-managed-configuration",
+  "source_url": "https://docs.databricks.com/aws/en/release-notes/product/2026/december#configure-native-claude-code-and-codex-settings-beta",
+  "what_it_does": "Workspace admins can publish native Claude Code and Codex settings, including Codex requirements and defaults, through managed coding agent configurations. Beta This feature is in Beta. To use it, a workspace admin must turn on Unity Gateway Managed Configuration from the Previews page.",
+  "why_it_matters": "Open Unity Gateway Govern Agent configuration.",
+  "plain_summary": "Workspace admins can publish native Claude Code and Codex settings, including Codex requirements and defaults, through managed coding agent configurations.",
+  "capabilities": [],
+  "prerequisites": [],
+  "use_cases": [],
+  "limitations": [],
+  "architecture": [
+    "Databricks Platform",
+    "Platform"
+  ],
+  "steps": [],
+  "key_takeaway": "Workspace admins can publish native Claude Code and Codex settings, including Codex requirements and defaults, through managed coding agent configurations.",
+  "note_id": "2026-12-03-configure-native-claude-code-and-codex-settings-beta",
+  "category": "platform"
+}

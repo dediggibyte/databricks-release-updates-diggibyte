@@ -1,0 +1,17 @@
+{
+  "id": "2026-12-03-configure-native-claude-code-and-codex-settings-beta",
+  "title": "Configure native Claude Code and Codex settings (Beta)",
+  "date": "2026-12-03",
+  "url": "https://docs.databricks.com/aws/en/release-notes/product/2026/december#configure-native-claude-code-and-codex-settings-beta",
+  "cloud": "aws",
+  "category": "platform",
+  "body": "Workspace admins can publish native Claude Code and Codex settings, including Codex requirements and defaults, through managed coding agent configurations. See [Agent native managed configuration](/aws/en/ai-gateway/coding-agent-configure-govern#agent-native-managed-configuration).",
+  "ref_links": [
+    {
+      "text": "Agent native managed configuration",
+      "url": "https://docs.databricks.com/aws/en/ai-gateway/coding-agent-configure-govern#agent-native-managed-configuration"
+    }
+  ],
+  "source": "rss",
+  "fetched_at": "2026-12-04T15:48:05.103629Z"
+}

@@ -1,0 +1,24 @@
+{
+  "product": "Data Storage in Governance Hub (Beta)",
+  "tagline": "The Data page in Governance Hub now includes Data Storage, which shows how much storage your Unity Catalog tables use across your account.",
+  "updated": "Dec 2, 2026",
+  "status_label": "Beta",
+  "status": "beta",
+  "docs_url": "https://docs.databricks.com/aws/en/admin/governance-hub/data#data-storage",
+  "source_url": "https://docs.databricks.com/aws/en/release-notes/product/2026/december#data-storage-in-governance-hub-beta",
+  "what_it_does": "The Data page in Governance Hub now includes Data Storage, which shows how much storage your Unity Catalog tables use across your account. Drill down from metastores to catalogs, schemas, and tables to find your largest tables, see how their storage has grown over the last 30 days, and identify tables with high storage but little usage that are candidates for cleanup. Beta This feature is in Beta.",
+  "why_it_matters": "The Data page in Governance Hub now includes Data Storage, which shows how much storage your Unity Catalog tables use across your account.",
+  "plain_summary": "The Data page in Governance Hub now includes Data Storage, which shows how much storage your Unity Catalog tables use across your account. Drill down from metastores to catalogs, schemas, and tables to find your largest tables, see how their storage has…",
+  "capabilities": [],
+  "prerequisites": [],
+  "use_cases": [],
+  "limitations": [],
+  "architecture": [
+    "Databricks Platform",
+    "Platform"
+  ],
+  "steps": [],
+  "key_takeaway": "The Data page in Governance Hub now includes Data Storage, which shows how much storage your Unity Catalog tables use across your account.",
+  "note_id": "2026-12-02-data-storage-in-governance-hub-beta",
+  "category": "platform"
+}

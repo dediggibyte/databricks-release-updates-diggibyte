@@ -1,0 +1,21 @@
+{
+  "id": "2026-12-02-data-storage-in-governance-hub-beta",
+  "title": "Data Storage in Governance Hub (Beta)",
+  "date": "2026-12-02",
+  "url": "https://docs.databricks.com/aws/en/release-notes/product/2026/december#data-storage-in-governance-hub-beta",
+  "cloud": "aws",
+  "category": "platform",
+  "body": "The **Data** page in [Governance Hub](/aws/en/admin/governance-hub) now includes **Data Storage**, which shows how much storage your Unity Catalog tables use across your account. Drill down from metastores to catalogs, schemas, and tables to find your largest tables, see how their storage has grown over the last 30 days, and identify tables with high storage but little usage that are candidates for cleanup. See [View data storage](/aws/en/admin/governance-hub/data#data-storage).",
+  "ref_links": [
+    {
+      "text": "Governance Hub",
+      "url": "https://docs.databricks.com/aws/en/admin/governance-hub"
+    },
+    {
+      "text": "View data storage",
+      "url": "https://docs.databricks.com/aws/en/admin/governance-hub/data#data-storage"
+    }
+  ],
+  "source": "rss",
+  "fetched_at": "2026-12-04T15:48:05.105883Z"
+}

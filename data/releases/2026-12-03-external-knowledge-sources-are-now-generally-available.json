@@ -1,0 +1,25 @@
+{
+  "id": "2026-12-03-external-knowledge-sources-are-now-generally-available",
+  "title": "External knowledge sources are now generally available",
+  "date": "2026-12-03",
+  "url": "https://docs.databricks.com/aws/en/release-notes/product/2026/december#external-knowledge-sources-are-now-generally-available",
+  "cloud": "aws",
+  "category": "platform",
+  "body": "[External knowledge sources](/aws/en/genie/genie-ontology/external-knowledge-sources) are now [generally available](/aws/en/release-notes/release-types). Power BI connections now support lineage, and you turn ontology and lineage on or off for each connection instead of from the **Previews** page. See [Connect Power BI as an external knowledge source](/aws/en/genie/genie-ontology/external-knowledge-sources/power-bi).",
+  "ref_links": [
+    {
+      "text": "External knowledge sources",
+      "url": "https://docs.databricks.com/aws/en/genie/genie-ontology/external-knowledge-sources"
+    },
+    {
+      "text": "generally available",
+      "url": "https://docs.databricks.com/aws/en/release-notes/release-types"
+    },
+    {
+      "text": "Connect Power BI as an external knowledge source",
+      "url": "https://docs.databricks.com/aws/en/genie/genie-ontology/external-knowledge-sources/power-bi"
+    }
+  ],
+  "source": "rss",
+  "fetched_at": "2026-12-04T15:48:05.104345Z"
+}

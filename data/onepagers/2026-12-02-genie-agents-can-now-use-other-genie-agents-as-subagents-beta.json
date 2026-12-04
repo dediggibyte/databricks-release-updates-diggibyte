@@ -1,0 +1,24 @@
+{
+  "product": "Genie Agents can now use other Genie Agents as subagents (Beta)",
+  "tagline": "You can now attach other Genie Agents to a Genie Agent as subagents, so one agent can answer questions across several data domains.",
+  "updated": "Dec 2, 2026",
+  "status_label": "Beta",
+  "status": "beta",
+  "docs_url": "https://docs.databricks.com/aws/en/genie-agents/set-up#subagents",
+  "source_url": "https://docs.databricks.com/aws/en/release-notes/product/2026/december#genie-agents-can-now-use-other-genie-agents-as-subagents-beta",
+  "what_it_does": "You can now attach other Genie Agents to a Genie Agent as subagents, so one agent can answer questions across several data domains. In Agent mode, the parent agent decides which subagents can help, asks them questions, and includes their answers, tables, and charts in its response. Workspace admins can turn on the Subagents in Genie Agents preview from the Previews page.",
+  "why_it_matters": "Before sharing the agent with users, Databricks recommends adding example SQL queries, instructions, and knowledge store configurations to improve response accuracy.",
+  "plain_summary": "You can now attach other Genie Agents to a Genie Agent as subagents, so one agent can answer questions across several data domains. In Agent mode, the parent agent decides which subagents can help, asks them questions, and includes their answers, tables, and…",
+  "capabilities": [],
+  "prerequisites": [],
+  "use_cases": [],
+  "limitations": [],
+  "architecture": [
+    "Databricks Platform",
+    "Platform"
+  ],
+  "steps": [],
+  "key_takeaway": "You can now attach other Genie Agents to a Genie Agent as subagents, so one agent can answer questions across several data domains.",
+  "note_id": "2026-12-02-genie-agents-can-now-use-other-genie-agents-as-subagents-beta",
+  "category": "platform"
+}

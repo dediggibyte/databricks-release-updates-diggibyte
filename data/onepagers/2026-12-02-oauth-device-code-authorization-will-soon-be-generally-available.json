@@ -1,0 +1,33 @@
+{
+  "product": "OAuth device code authorization will soon be generally available",
+  "tagline": "OAuth device code authorization will soon be generally available for workspace level and account level authorization.",
+  "updated": "Dec 2, 2026",
+  "status_label": "GA",
+  "status": "ga",
+  "docs_url": "https://docs.databricks.com/aws/en/dev-tools/auth/oauth-device-code",
+  "source_url": "https://docs.databricks.com/aws/en/release-notes/whats-coming#oauth-device-code-authorization-will-soon-be-generally-available",
+  "what_it_does": "OAuth device code authorization will soon be generally available for workspace level and account level authorization. Use it to get an OAuth access token on a machine that can't open a browser, such as a remote VM or container, by completing sign in in a browser on another device. Device code authorization stays off by default.",
+  "why_it_matters": "←✕ Security recommendations The user code and confirmation code grant access to your workspace.",
+  "plain_summary": "OAuth device code authorization will soon be generally available for workspace level and account level authorization. Use it to get an OAuth access token on a machine that can't open a browser, such as a remote VM or container, by completing sign in in a…",
+  "capabilities": [
+    {
+      "title": "The Databricks CLI OAuth application",
+      "desc": "The Databricks CLI OAuth application, with the client ID databricks-cli."
+    },
+    {
+      "title": "A custom OAuth application. See",
+      "desc": "A custom OAuth application. See Enable custom OAuth applications using the Databricks UI. You have the workspace URL. Device…"
+    }
+  ],
+  "prerequisites": [],
+  "use_cases": [],
+  "limitations": [],
+  "architecture": [
+    "Databricks Platform",
+    "Platform"
+  ],
+  "steps": [],
+  "key_takeaway": "OAuth device code authorization will soon be generally available for workspace level and account level authorization.",
+  "note_id": "2026-12-02-oauth-device-code-authorization-will-soon-be-generally-available",
+  "category": "platform"
+}

@@ -1,0 +1,25 @@
+{
+  "id": "2026-12-02-genie-agents-can-now-use-other-genie-agents-as-subagents-beta",
+  "title": "Genie Agents can now use other Genie Agents as subagents (Beta)",
+  "date": "2026-12-02",
+  "url": "https://docs.databricks.com/aws/en/release-notes/product/2026/december#genie-agents-can-now-use-other-genie-agents-as-subagents-beta",
+  "cloud": "aws",
+  "category": "platform",
+  "body": "You can now attach other Genie Agents to a Genie Agent as subagents, so one agent can answer questions across several data domains. In Agent mode, the parent agent decides which subagents can help, asks them questions, and includes their answers, tables, and charts in its response. Workspace admins can turn on the **Subagents in Genie Agents** preview from the [**Previews** page](/aws/en/admin/workspace-settings/manage-previews). This feature is in [Beta](/aws/en/release-notes/release-types).\n\nSee [Add Genie Agents as subagents](/aws/en/genie-agents/set-up#subagents).",
+  "ref_links": [
+    {
+      "text": "Previews page",
+      "url": "https://docs.databricks.com/aws/en/admin/workspace-settings/manage-previews"
+    },
+    {
+      "text": "Beta",
+      "url": "https://docs.databricks.com/aws/en/release-notes/release-types"
+    },
+    {
+      "text": "Add Genie Agents as subagents",
+      "url": "https://docs.databricks.com/aws/en/genie-agents/set-up#subagents"
+    }
+  ],
+  "source": "rss",
+  "fetched_at": "2026-12-04T15:48:05.106684Z"
+}

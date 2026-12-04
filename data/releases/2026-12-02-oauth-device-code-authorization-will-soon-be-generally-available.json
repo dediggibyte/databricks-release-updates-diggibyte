@@ -1,0 +1,17 @@
+{
+  "id": "2026-12-02-oauth-device-code-authorization-will-soon-be-generally-available",
+  "title": "OAuth device code authorization will soon be generally available",
+  "date": "2026-12-02",
+  "url": "https://docs.databricks.com/aws/en/release-notes/whats-coming#oauth-device-code-authorization-will-soon-be-generally-available",
+  "cloud": "aws",
+  "category": "platform",
+  "body": "OAuth device code authorization will soon be generally available for workspace-level and account-level authorization. Use it to get an OAuth access token on a machine that can't open a browser, such as a remote VM or container, by completing sign-in in a browser on another device.\n\nDevice code authorization stays off by default. A workspace admin or account admin must turn it on. Device code authorization supports only a limited set of Databricks OAuth applications, such as the Databricks CLI. To use it with another OAuth application, contact Databricks support.\n\nSee [Authorize headless access with the OAuth device code flow](/aws/en/dev-tools/auth/oauth-device-code).",
+  "ref_links": [
+    {
+      "text": "Authorize headless access with the OAuth device code flow",
+      "url": "https://docs.databricks.com/aws/en/dev-tools/auth/oauth-device-code"
+    }
+  ],
+  "source": "rss",
+  "fetched_at": "2026-12-04T15:48:05.109155Z"
+}

@@ -1,0 +1,17 @@
+{
+  "id": "2026-12-04-analyze-files-in-volumes-with-genie-agents-is-generally-available",
+  "title": "Analyze files in volumes with Genie Agents is generally available",
+  "date": "2026-12-04",
+  "url": "https://docs.databricks.com/aws/en/ai-bi/release-notes/2026#analyze-files-in-volumes-with-genie-agents-is-generally-available",
+  "cloud": "aws",
+  "category": "platform",
+  "body": "Analyzing files in Unity Catalog volumes with a Genie Agent is now generally available. Agent authors can attach volumes that contain PDFs, Word documents, slide decks, and images, and business users can ask questions across those files and the agent's structured data in Agent mode. Databricks parses and indexes the files automatically and keeps the index in sync as files change. See [Analyze files in volumes with a Genie Agent](/aws/en/genie-agents/volumes).",
+  "ref_links": [
+    {
+      "text": "Analyze files in volumes with a Genie Agent",
+      "url": "https://docs.databricks.com/aws/en/genie-agents/volumes"
+    }
+  ],
+  "source": "rss",
+  "fetched_at": "2026-12-04T15:48:05.103044Z"
+}

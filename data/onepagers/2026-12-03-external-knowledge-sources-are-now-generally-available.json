@@ -1,0 +1,24 @@
+{
+  "product": "External knowledge sources are now generally available",
+  "tagline": "External knowledge sources are now generally available.",
+  "updated": "Dec 3, 2026",
+  "status_label": "GA",
+  "status": "ga",
+  "docs_url": "https://docs.databricks.com/aws/en/genie/genie-ontology/external-knowledge-sources/power-bi",
+  "source_url": "https://docs.databricks.com/aws/en/release-notes/product/2026/december#external-knowledge-sources-are-now-generally-available",
+  "what_it_does": "External knowledge sources are now generally available. Power BI connections now support lineage, and you turn ontology and lineage on or off for each connection instead of from the Previews page. Databricks connects to your Power BI instances and pulls in metadata from your semantic models and reports.",
+  "why_it_matters": "Your workspace must not have the compliance security profile enabled.",
+  "plain_summary": "External knowledge sources are now generally available. Power BI connections now support lineage, and you turn ontology and lineage on or off for each connection instead of from the Previews page.",
+  "capabilities": [],
+  "prerequisites": [],
+  "use_cases": [],
+  "limitations": [],
+  "architecture": [
+    "Databricks Platform",
+    "Platform"
+  ],
+  "steps": [],
+  "key_takeaway": "External knowledge sources are now generally available.",
+  "note_id": "2026-12-03-external-knowledge-sources-are-now-generally-available",
+  "category": "platform"
+}
