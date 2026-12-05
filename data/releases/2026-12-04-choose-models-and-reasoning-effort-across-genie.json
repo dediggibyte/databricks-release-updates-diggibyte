@@ -1,0 +1,29 @@
+{
+  "id": "2026-12-04-choose-models-and-reasoning-effort-across-genie",
+  "title": "Choose models and reasoning effort across Genie",
+  "date": "2026-12-04",
+  "url": "https://docs.databricks.com/aws/en/release-notes/product/2026/december#choose-models-and-reasoning-effort-across-genie",
+  "cloud": "aws",
+  "category": "platform",
+  "body": "You can now choose a specific model and reasoning effort level in [Genie Code](/aws/en/genie-code/navigate-genie-code#choose-effort), [Genie One](/aws/en/genie-one/chat#choose-a-model-and-effort), and [Genie Agents](/aws/en/genie-agents/talk-to-genie#choose-model). **Auto** remains the recommended setting for the best quality and value.\n\nAn upcoming change affects how requests that use a specific model count toward the free monthly Genie allowance. See [What's coming?](/aws/en/release-notes/whats-coming#genie-model-selection-free-usage).",
+  "ref_links": [
+    {
+      "text": "Genie Code",
+      "url": "https://docs.databricks.com/aws/en/genie-code/navigate-genie-code#choose-effort"
+    },
+    {
+      "text": "Genie One",
+      "url": "https://docs.databricks.com/aws/en/genie-one/chat#choose-a-model-and-effort"
+    },
+    {
+      "text": "Genie Agents",
+      "url": "https://docs.databricks.com/aws/en/genie-agents/talk-to-genie#choose-model"
+    },
+    {
+      "text": "What's coming?",
+      "url": "https://docs.databricks.com/aws/en/release-notes/whats-coming#genie-model-selection-free-usage"
+    }
+  ],
+  "source": "rss",
+  "fetched_at": "2026-12-05T16:15:07.742809Z"
+}

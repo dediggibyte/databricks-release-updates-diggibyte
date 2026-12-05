@@ -1,0 +1,17 @@
+{
+  "id": "2026-12-03-680a6956",
+  "title": "Slack and Microsoft Teams Genie app notification destinations are generally available",
+  "date": "2026-12-03",
+  "url": "https://docs.databricks.com/aws/en/release-notes/product/2026/december#slack-and-microsoft-teams-genie-app-notification-destinations-are-generally-available",
+  "cloud": "aws",
+  "category": "platform",
+  "body": "Slack and Microsoft Teams notification destinations using the Databricks Genie app are now generally available. Workspace admins can connect the app and choose a channel. See [Slack and Microsoft Teams Genie app destinations](/aws/en/admin/workspace-settings/notification-destinations#databricks-app-destinations).",
+  "ref_links": [
+    {
+      "text": "Slack and Microsoft Teams Genie app destinations",
+      "url": "https://docs.databricks.com/aws/en/admin/workspace-settings/notification-destinations#databricks-app-destinations"
+    }
+  ],
+  "source": "rss",
+  "fetched_at": "2026-12-05T16:15:07.745995Z"
+}

@@ -1,0 +1,41 @@
+{
+  "product": "Slack and Microsoft Teams Genie app notification destinations are generally…",
+  "tagline": "Slack and Microsoft Teams notification destinations using the Databricks Genie app are now generally available.",
+  "updated": "Dec 3, 2026",
+  "status_label": "GA",
+  "status": "ga",
+  "docs_url": "https://docs.databricks.com/aws/en/admin/workspace-settings/notification-destinations#databricks-app-destinations",
+  "source_url": "https://docs.databricks.com/aws/en/release-notes/product/2026/december#slack-and-microsoft-teams-genie-app-notification-destinations-are-generally-available",
+  "what_it_does": "Slack and Microsoft Teams notification destinations using the Databricks Genie app are now generally available. Workspace admins can connect the app and choose a channel. This page teaches you how to create and configure notification destinations for your workspace.",
+  "why_it_matters": "Networking requirements For webhook based destinations, the receiving endpoint must meet the following requirements: Databricks enforces the use of HTTPS for security.",
+  "plain_summary": "Slack and Microsoft Teams notification destinations using the Databricks Genie app are now generally available. Workspace admins can connect the app and choose a channel.",
+  "capabilities": [
+    {
+      "title": "For control plane webapp IP",
+      "desc": "For control plane webapp IP addresses, see IP addresses and domains for Databricks services and assets."
+    },
+    {
+      "title": "For data plane outbound IP",
+      "desc": "For data plane outbound IP addresses, see the ip-ranges.json file that Databricks publishes. Search the file for your…"
+    },
+    {
+      "title": "The service field is Databricks",
+      "desc": "The service field is Databricks"
+    },
+    {
+      "title": "The platform field is aws",
+      "desc": "The platform field is aws"
+    }
+  ],
+  "prerequisites": [],
+  "use_cases": [],
+  "limitations": [],
+  "architecture": [
+    "Databricks Platform",
+    "Platform"
+  ],
+  "steps": [],
+  "key_takeaway": "Slack and Microsoft Teams notification destinations using the Databricks Genie app are now generally available.",
+  "note_id": "2026-12-03-680a6956",
+  "category": "platform"
+}

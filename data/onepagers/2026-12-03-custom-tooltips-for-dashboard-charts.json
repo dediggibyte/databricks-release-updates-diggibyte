@@ -1,0 +1,41 @@
+{
+  "product": "Custom tooltips for dashboard charts",
+  "tagline": "You can now write a custom tooltip for area, bar, line, and scatter charts in AI/BI dashboards.",
+  "updated": "Dec 3, 2026",
+  "status_label": "Update",
+  "status": "changed",
+  "docs_url": "https://docs.databricks.com/aws/en/dashboards/manage/visualizations#custom-tooltip",
+  "source_url": "https://docs.databricks.com/aws/en/ai-bi/release-notes/2026#custom-tooltips-for-dashboard-charts",
+  "what_it_does": "You can now write a custom tooltip for area, bar, line, and scatter charts in AI/BI dashboards. A custom tooltip replaces the default hover content with formatted text that you write, and it can include values from your data and filters. Visualization widgets render your dashboard datasets as charts.",
+  "why_it_matters": "+ Per facet: On a faceted chart, scale the axis to each subchart's own data.",
+  "plain_summary": "You can now write a custom tooltip for area, bar, line, and scatter charts in AI/BI dashboards. A custom tooltip replaces the default hover content with formatted text that you write, and it can include values from your data and filters.",
+  "capabilities": [
+    {
+      "title": "Default: Use an automatic range",
+      "desc": "Default: Use an automatic range. On a faceted chart, all subcharts share one range so they're directly comparable."
+    },
+    {
+      "title": "Per facet: On a faceted",
+      "desc": "Per facet: On a faceted chart, scale the axis to each subchart's own data. This has no effect when the chart isn't faceted. See…"
+    },
+    {
+      "title": "Custom: Set fixed Minimum and",
+      "desc": "Custom: Set fixed Minimum and Maximum values for the axis. Reverse axis: Select Reverse Axis to show the axis values in…"
+    },
+    {
+      "title": "Alphabetical: Sort category names alphabetically",
+      "desc": "Alphabetical: Sort category names alphabetically"
+    }
+  ],
+  "prerequisites": [],
+  "use_cases": [],
+  "limitations": [],
+  "architecture": [
+    "Databricks Platform",
+    "Platform"
+  ],
+  "steps": [],
+  "key_takeaway": "You can now write a custom tooltip for area, bar, line, and scatter charts in AI/BI dashboards.",
+  "note_id": "2026-12-03-custom-tooltips-for-dashboard-charts",
+  "category": "platform"
+}

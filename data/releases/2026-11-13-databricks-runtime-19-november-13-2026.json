@@ -1,0 +1,12 @@
+{
+  "id": "2026-11-13-databricks-runtime-19-november-13-2026",
+  "title": "Databricks Runtime 19: November 13, 2026",
+  "date": "2026-11-13",
+  "url": "https://docs.databricks.com/aws/en/release-notes/runtime/19#databricks-runtime-19-november-13-2026",
+  "cloud": "aws",
+  "category": "platform",
+  "body": "### Apache Spark version\n\nDatabricks Runtime 19 is now based on Apache Spark 4.3.0. It was originally based on Apache Spark 4.2.0 when it became generally available (GA) on July 23, 2026.",
+  "ref_links": [],
+  "source": "rss",
+  "fetched_at": "2026-12-05T16:15:07.806604Z"
+}

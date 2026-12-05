@@ -1,0 +1,17 @@
+{
+  "id": "2026-12-03-custom-tooltips-for-dashboard-charts",
+  "title": "Custom tooltips for dashboard charts",
+  "date": "2026-12-03",
+  "url": "https://docs.databricks.com/aws/en/ai-bi/release-notes/2026#custom-tooltips-for-dashboard-charts",
+  "cloud": "aws",
+  "category": "platform",
+  "body": "You can now write a custom tooltip for area, bar, line, and scatter charts in AI/BI dashboards. A custom tooltip replaces the default hover content with formatted text that you write, and it can include values from your data and filters. See [Custom tooltips](/aws/en/dashboards/manage/visualizations#custom-tooltip).",
+  "ref_links": [
+    {
+      "text": "Custom tooltips",
+      "url": "https://docs.databricks.com/aws/en/dashboards/manage/visualizations#custom-tooltip"
+    }
+  ],
+  "source": "rss",
+  "fetched_at": "2026-12-05T16:15:07.743267Z"
+}

@@ -1,0 +1,25 @@
+{
+  "id": "2026-12-03-76b2bce4",
+  "title": "CREATE OR REPLACE VIEW will soon preserve grants, comments, and tags by default for workspaces with the compliance security profile enabled",
+  "date": "2026-12-03",
+  "url": "https://docs.databricks.com/aws/en/release-notes/whats-coming#create-or-replace-view-will-soon-preserve-grants-comments-and-tags-by-default-for-workspaces-with-the-compliance-security-profile-enabled",
+  "cloud": "aws",
+  "category": "platform",
+  "body": "Starting January 5, 2027, `CREATE OR REPLACE VIEW` will update views in-place, instead of dropping and re-creating them, for workspaces with the [compliance security profile](/aws/en/security/privacy/security-profile) enabled. Grants, tags, and comments are preserved, with one caveat: you must first remove [governed tags](/aws/en/admin/governed-tags) on a view column before dropping the column with `CREATE OR REPLACE VIEW`. Otherwise, the statement fails with a `CANNOT_DROP_TAGGED_COLUMN` error.\n\nTo drop grants, tags, and comments explicitly, use `CREATE OR REPLACE VIEW <catalog>.<schema>.<view> NOCOPY * …` (governed tags are still retained).\n\nSee [CREATE VIEW](/aws/en/sql/language-manual/sql-ref-syntax-ddl-create-view).",
+  "ref_links": [
+    {
+      "text": "compliance security profile",
+      "url": "https://docs.databricks.com/aws/en/security/privacy/security-profile"
+    },
+    {
+      "text": "governed tags",
+      "url": "https://docs.databricks.com/aws/en/admin/governed-tags"
+    },
+    {
+      "text": "CREATE VIEW",
+      "url": "https://docs.databricks.com/aws/en/sql/language-manual/sql-ref-syntax-ddl-create-view"
+    }
+  ],
+  "source": "rss",
+  "fetched_at": "2026-12-05T16:15:07.748634Z"
+}

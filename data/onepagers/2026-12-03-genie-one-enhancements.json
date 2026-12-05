@@ -1,0 +1,37 @@
+{
+  "product": "Genie One enhancements",
+  "tagline": "Download artifacts as PDFs (Beta): You can now download an artifact as a PDF.",
+  "updated": "Dec 3, 2026",
+  "status_label": "Beta",
+  "status": "beta",
+  "docs_url": "https://docs.databricks.com/aws/en/genie-one/artifacts#share",
+  "source_url": "https://docs.databricks.com/aws/en/ai-bi/release-notes/2026#genie-one-enhancements",
+  "what_it_does": "Download artifacts as PDFs (Beta): You can now download an artifact as a PDF. Maps in artifacts (Beta): Artifacts can now include maps. Share artifacts with individual users (Beta): You can now share an artifact with individual users, in addition to groups.",
+  "why_it_matters": "The toolbar shows Saving… while a change saves and Saved when it finishes.",
+  "plain_summary": "Download artifacts as PDFs (Beta): You can now download an artifact as a PDF. Maps in artifacts (Beta): Artifacts can now include maps.",
+  "capabilities": [
+    {
+      "title": "Data: 5 MB. Genie can't",
+      "desc": "Data: 5 MB. Genie can't save a larger query result to an artifact."
+    },
+    {
+      "title": "Pages and components: 5 MB",
+      "desc": "Pages and components: 5 MB."
+    },
+    {
+      "title": "Images: 10 MB. When you",
+      "desc": "Images: 10 MB. When you print an artifact or save it as a PDF, all of its files together can be at most 50 MB. Artifacts run in…"
+    }
+  ],
+  "prerequisites": [],
+  "use_cases": [],
+  "limitations": [],
+  "architecture": [
+    "Databricks Platform",
+    "Platform"
+  ],
+  "steps": [],
+  "key_takeaway": "Download artifacts as PDFs (Beta): You can now download an artifact as a PDF.",
+  "note_id": "2026-12-03-genie-one-enhancements",
+  "category": "platform"
+}

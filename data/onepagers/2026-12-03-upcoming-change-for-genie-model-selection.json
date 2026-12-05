@@ -1,0 +1,24 @@
+{
+  "product": "Upcoming change for Genie model selection",
+  "tagline": "On or after December 15, 2026, only requests that use Auto, Cost optimized, or Flash will be covered by the free monthly Genie allowance.",
+  "updated": "Dec 3, 2026",
+  "status_label": "Update",
+  "status": "changed",
+  "docs_url": "https://docs.databricks.com/aws/en/genie-agents/concepts#flash",
+  "source_url": "https://docs.databricks.com/aws/en/release-notes/whats-coming#upcoming-change-for-genie-model-selection",
+  "what_it_does": "On or after December 15, 2026, only requests that use Auto, Cost optimized, or Flash will be covered by the free monthly Genie allowance. Requests that use a specific model will not be covered. Current Genie promotions continue to apply to all requests through January 31, 2027.",
+  "why_it_matters": "On or after December 15, 2026, only requests that use Auto, Cost optimized, or Flash will be covered by the free monthly Genie allowance.",
+  "plain_summary": "On or after December 15, 2026, only requests that use Auto, Cost optimized, or Flash will be covered by the free monthly Genie allowance. Requests that use a specific model will not be covered.",
+  "capabilities": [],
+  "prerequisites": [],
+  "use_cases": [],
+  "limitations": [],
+  "architecture": [
+    "Databricks Platform",
+    "Platform"
+  ],
+  "steps": [],
+  "key_takeaway": "On or after December 15, 2026, only requests that use Auto, Cost optimized, or Flash will be covered by the free monthly Genie allowance.",
+  "note_id": "2026-12-03-upcoming-change-for-genie-model-selection",
+  "category": "platform"
+}

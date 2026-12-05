@@ -1,0 +1,24 @@
+{
+  "product": "Dashboard enhancements",
+  "tagline": "Isolate a series from the legend: Clicking a legend item still cross filters the dashboard.",
+  "updated": "Dec 3, 2026",
+  "status_label": "Update",
+  "status": "changed",
+  "docs_url": "https://docs.databricks.com/aws/en/dashboards/share/embedding/external-embed#chart-selections",
+  "source_url": "https://docs.databricks.com/aws/en/ai-bi/release-notes/2026#dashboard-enhancements",
+  "what_it_does": "Isolate a series from the legend: Clicking a legend item still cross filters the dashboard. To show only that series on the chart instead, right click the legend item. Chart selections in embedded dashboards: Applications that embed dashboards for external users can now read the selections viewers make on charts.",
+  "why_it_matters": "This page describes how embedding for external users works, how to configure your Databricks workspace for secure sharing of embedded dashboards, and how to use sample applications to get started.",
+  "plain_summary": "Isolate a series from the legend: Clicking a legend item still cross filters the dashboard. To show only that series on the chart instead, right click the legend item.",
+  "capabilities": [],
+  "prerequisites": [],
+  "use_cases": [],
+  "limitations": [],
+  "architecture": [
+    "Databricks Platform",
+    "Platform"
+  ],
+  "steps": [],
+  "key_takeaway": "Isolate a series from the legend: Clicking a legend item still cross filters the dashboard.",
+  "note_id": "2026-12-03-dashboard-enhancements",
+  "category": "platform"
+}

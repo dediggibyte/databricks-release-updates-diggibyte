@@ -1,0 +1,21 @@
+{
+  "id": "2026-12-03-genie-one-enhancements",
+  "title": "Genie One enhancements",
+  "date": "2026-12-03",
+  "url": "https://docs.databricks.com/aws/en/ai-bi/release-notes/2026#genie-one-enhancements",
+  "cloud": "aws",
+  "category": "platform",
+  "body": "* **Download artifacts as PDFs (Beta)**: You can now download an artifact as a PDF. See [Download an artifact as a PDF](/aws/en/genie-one/artifacts#download-pdf).\n* **Maps in artifacts (Beta)**: Artifacts can now include maps.\n* **Share artifacts with individual users (Beta)**: You can now share an artifact with individual users, in addition to groups. See [Share an artifact](/aws/en/genie-one/artifacts#share).",
+  "ref_links": [
+    {
+      "text": "Download an artifact as a PDF",
+      "url": "https://docs.databricks.com/aws/en/genie-one/artifacts#download-pdf"
+    },
+    {
+      "text": "Share an artifact",
+      "url": "https://docs.databricks.com/aws/en/genie-one/artifacts#share"
+    }
+  ],
+  "source": "rss",
+  "fetched_at": "2026-12-05T16:15:07.744717Z"
+}

@@ -1,0 +1,17 @@
+{
+  "id": "2026-11-23-gemini-3-7-flash-will-be-retired-on-january-14-2027",
+  "title": "Gemini 3.7 Flash will be retired on January 14, 2027",
+  "date": "2026-11-23",
+  "url": "https://docs.databricks.com/aws/en/release-notes/product/2026/november#gemini-37-flash-will-be-retired-on-january-14-2027",
+  "cloud": "aws",
+  "category": "platform",
+  "body": "Google Gemini 3.7 Flash will be retired on January 14, 2027. Google Gemini 4 Hydrogen is the recommended replacement. See [Legacy, deprecated, and retired models](/aws/en/machine-learning/retired-models-policy#retired) for migration guidance.",
+  "ref_links": [
+    {
+      "text": "Legacy, deprecated, and retired models",
+      "url": "https://docs.databricks.com/aws/en/machine-learning/retired-models-policy#retired"
+    }
+  ],
+  "source": "rss",
+  "fetched_at": "2026-12-05T16:15:07.776678Z"
+}

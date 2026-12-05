@@ -1,0 +1,43 @@
+{
+  "product": "CREATE OR REPLACE VIEW will soon preserve grants, comments, and tags by…",
+  "tagline": "Starting January 5, 2027, CREATE OR REPLACE VIEW will update views in place, instead of dropping and re creating them, for workspaces with the compliance security profile enabled.",
+  "updated": "Dec 3, 2026",
+  "status_label": "Update",
+  "status": "changed",
+  "docs_url": "https://docs.databricks.com/aws/en/sql/language-manual/sql-ref-syntax-ddl-create-view",
+  "source_url": "https://docs.databricks.com/aws/en/release-notes/whats-coming#create-or-replace-view-will-soon-preserve-grants-comments-and-tags-by-default-for-workspaces-with-the-compliance-security-profile-enabled",
+  "what_it_does": "Starting January 5, 2027, CREATE OR REPLACE VIEW will update views in place, instead of dropping and re creating them, for workspaces with the compliance security profile enabled. Grants, tags, and comments are preserved, with one caveat: you must first remove governed tags on a view column before dropping the column with CREATE OR REPLACE VIEW. Otherwise, the statement fails with a CANNOT DROP TAGGED COLUMN error.",
+  "why_it_matters": "Starting January 5, 2027, CREATE OR REPLACE VIEW will update views in place, instead of dropping and re creating them, for workspaces with the compliance security profile enabled.",
+  "plain_summary": "Starting January 5, 2027, CREATE OR REPLACE VIEW will update views in place, instead of dropping and re creating them, for workspaces with the compliance security profile enabled. Grants, tags, and comments are preserved, with one caveat: you must first…",
+  "capabilities": [
+    {
+      "title": "Persistent view: In Databricks SQL",
+      "desc": "Persistent view: In Databricks SQL and Databricks Runtime 19 and above, the PATH is not used to choose the target schema."
+    },
+    {
+      "title": "Temporary view: In Databricks SQL",
+      "desc": "Temporary view: In Databricks SQL and Databricks Runtime 18.0 and above, you can qualify the name only with system.session or…"
+    },
+    {
+      "title": "The column-list includes a star",
+      "desc": "The column-list includes a star clause, and there are additional columns. These additional columns are ignored."
+    },
+    {
+      "title": "The type of one or",
+      "desc": "The type of one or more columns changed in a way that allows them to be safely cast to the original column types using implicit…"
+    }
+  ],
+  "prerequisites": [],
+  "use_cases": [],
+  "limitations": [
+    "SCHEMA BINDING"
+  ],
+  "architecture": [
+    "Databricks Platform",
+    "Platform"
+  ],
+  "steps": [],
+  "key_takeaway": "Starting January 5, 2027, CREATE OR REPLACE VIEW will update views in place, instead of dropping and re creating them, for workspaces with the compliance security profile enabled.",
+  "note_id": "2026-12-03-76b2bce4",
+  "category": "platform"
+}

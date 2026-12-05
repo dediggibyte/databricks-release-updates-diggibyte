@@ -1,0 +1,17 @@
+{
+  "id": "2026-12-03-undrop-catalog-and-undrop-schema-are-generally-available",
+  "title": "UNDROP CATALOG and UNDROP SCHEMA are generally available",
+  "date": "2026-12-03",
+  "url": "https://docs.databricks.com/aws/en/release-notes/product/2026/december#undrop-catalog-and-undrop-schema-are-generally-available",
+  "cloud": "aws",
+  "category": "platform",
+  "body": "Recover a dropped Unity Catalog catalog or schema with `UNDROP CATALOG` or `UNDROP SCHEMA` in Databricks SQL and Databricks Runtime 19 and above. To find dropped objects, use `SHOW CATALOGS DROPPED` or `SHOW SCHEMAS DROPPED`.\n\nSee [UNDROP CATALOG](/aws/en/sql/language-manual/sql-ref-syntax-ddl-undrop-catalog).",
+  "ref_links": [
+    {
+      "text": "UNDROP CATALOG",
+      "url": "https://docs.databricks.com/aws/en/sql/language-manual/sql-ref-syntax-ddl-undrop-catalog"
+    }
+  ],
+  "source": "rss",
+  "fetched_at": "2026-12-05T16:15:07.747039Z"
+}

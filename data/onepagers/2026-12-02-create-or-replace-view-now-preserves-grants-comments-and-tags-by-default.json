@@ -1,0 +1,43 @@
+{
+  "product": "CREATE OR REPLACE VIEW now preserves grants, comments, and tags by default",
+  "tagline": "CREATE OR REPLACE VIEW now preserves grants, tags, and comments by updating views in place, instead of dropping and re creating the view.",
+  "updated": "Dec 2, 2026",
+  "status_label": "Update",
+  "status": "changed",
+  "docs_url": "https://docs.databricks.com/aws/en/sql/language-manual/sql-ref-syntax-ddl-create-view",
+  "source_url": "https://docs.databricks.com/aws/en/release-notes/serverless#create-or-replace-view-now-preserves-grants-comments-and-tags-by-default",
+  "what_it_does": "CREATE OR REPLACE VIEW now preserves grants, tags, and comments by updating views in place, instead of dropping and re creating the view. One caveat applies: you must first remove governed tags on a view column before dropping the column via CREATE OR REPLACE VIEW. Otherwise, the statement fails with a CANNOT DROP TAGGED COLUMN error to protect the attribute based access control (ABAC) policies that depend on them (learn more).",
+  "why_it_matters": "One caveat applies: you must first remove governed tags on a view column before dropping the column via CREATE OR REPLACE VIEW.",
+  "plain_summary": "CREATE OR REPLACE VIEW now preserves grants, tags, and comments by updating views in place, instead of dropping and re creating the view. One caveat applies: you must first remove governed tags on a view column before dropping the column via CREATE OR…",
+  "capabilities": [
+    {
+      "title": "Persistent view: In Databricks SQL",
+      "desc": "Persistent view: In Databricks SQL and Databricks Runtime 19 and above, the PATH is not used to choose the target schema."
+    },
+    {
+      "title": "Temporary view: In Databricks SQL",
+      "desc": "Temporary view: In Databricks SQL and Databricks Runtime 18.0 and above, you can qualify the name only with system.session or…"
+    },
+    {
+      "title": "The column-list includes a star",
+      "desc": "The column-list includes a star clause, and there are additional columns. These additional columns are ignored."
+    },
+    {
+      "title": "The type of one or",
+      "desc": "The type of one or more columns changed in a way that allows them to be safely cast to the original column types using implicit…"
+    }
+  ],
+  "prerequisites": [],
+  "use_cases": [],
+  "limitations": [
+    "SCHEMA BINDING"
+  ],
+  "architecture": [
+    "Databricks Platform",
+    "Platform"
+  ],
+  "steps": [],
+  "key_takeaway": "CREATE OR REPLACE VIEW now preserves grants, tags, and comments by updating views in place, instead of dropping and re creating the view.",
+  "note_id": "2026-12-02-create-or-replace-view-now-preserves-grants-comments-and-tags-by-default",
+  "category": "platform"
+}

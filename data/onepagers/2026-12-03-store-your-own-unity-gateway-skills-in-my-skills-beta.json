@@ -1,0 +1,24 @@
+{
+  "product": "Store your own Unity Gateway Skills in My Skills (Beta)",
+  "tagline": "You can now create private Unity Gateway Skills in My Skills, your own location in Unity Catalog.",
+  "updated": "Dec 3, 2026",
+  "status_label": "Beta",
+  "status": "beta",
+  "docs_url": "https://docs.databricks.com/aws/en/agents/uc-skills/my-skills",
+  "source_url": "https://docs.databricks.com/aws/en/release-notes/product/2026/december#store-your-own-unity-gateway-skills-in-my-skills-beta",
+  "what_it_does": "You can now create private Unity Gateway Skills in My Skills, your own location in Unity Catalog. You don't need to set up a catalog, schema, or permissions first. Find My Skills in Catalog Explorer under My Data.",
+  "why_it_matters": "Reduces operational overhead and unlocks new capabilities for data teams on Databricks.",
+  "plain_summary": "You can now create private Unity Gateway Skills in My Skills, your own location in Unity Catalog. You don't need to set up a catalog, schema, or permissions first.",
+  "capabilities": [],
+  "prerequisites": [],
+  "use_cases": [],
+  "limitations": [],
+  "architecture": [
+    "Databricks Platform",
+    "Platform"
+  ],
+  "steps": [],
+  "key_takeaway": "You can now create private Unity Gateway Skills in My Skills, your own location in Unity Catalog.",
+  "note_id": "2026-12-03-store-your-own-unity-gateway-skills-in-my-skills-beta",
+  "category": "platform"
+}

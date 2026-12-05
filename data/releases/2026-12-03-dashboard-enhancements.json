@@ -1,0 +1,21 @@
+{
+  "id": "2026-12-03-dashboard-enhancements",
+  "title": "Dashboard enhancements",
+  "date": "2026-12-03",
+  "url": "https://docs.databricks.com/aws/en/ai-bi/release-notes/2026#dashboard-enhancements",
+  "cloud": "aws",
+  "category": "platform",
+  "body": "* **Isolate a series from the legend**: Clicking a legend item still cross-filters the dashboard. To show only that series on the chart instead, right-click the legend item. See [Apply cross-filtering](/aws/en/dashboards/manage/filters#cross-filter).\n* **Chart selections in embedded dashboards**: Applications that embed dashboards for external users can now read the selections viewers make on charts. See [Read chart selections and drill-throughs](/aws/en/dashboards/share/embedding/external-embed#chart-selections).",
+  "ref_links": [
+    {
+      "text": "Apply cross-filtering",
+      "url": "https://docs.databricks.com/aws/en/dashboards/manage/filters#cross-filter"
+    },
+    {
+      "text": "Read chart selections and drill-throughs",
+      "url": "https://docs.databricks.com/aws/en/dashboards/share/embedding/external-embed#chart-selections"
+    }
+  ],
+  "source": "rss",
+  "fetched_at": "2026-12-05T16:15:07.743930Z"
+}

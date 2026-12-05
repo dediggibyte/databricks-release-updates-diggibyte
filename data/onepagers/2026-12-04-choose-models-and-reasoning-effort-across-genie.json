@@ -1,0 +1,41 @@
+{
+  "product": "Choose models and reasoning effort across Genie",
+  "tagline": "You can now choose a specific model and reasoning effort level in Genie Code, Genie One, and Genie Agents.",
+  "updated": "Dec 4, 2026",
+  "status_label": "Update",
+  "status": "changed",
+  "docs_url": "https://docs.databricks.com/aws/en/genie-agents/talk-to-genie#choose-model",
+  "source_url": "https://docs.databricks.com/aws/en/release-notes/product/2026/december#choose-models-and-reasoning-effort-across-genie",
+  "what_it_does": "You can now choose a specific model and reasoning effort level in Genie Code, Genie One, and Genie Agents. Auto remains the recommended setting for the best quality and value. An upcoming change affects how requests that use a specific model count toward the free monthly Genie allowance.",
+  "why_it_matters": "Think of Genie as a new employee who improves with clear guidance and consistent feedback.",
+  "plain_summary": "You can now choose a specific model and reasoning effort level in Genie Code, Genie One, and Genie Agents. Auto remains the recommended setting for the best quality and value.",
+  "capabilities": [
+    {
+      "title": "About: Owner, tags, description, and",
+      "desc": "About: Owner, tags, description, and common questions."
+    },
+    {
+      "title": "Data: Tables selected for the",
+      "desc": "Data: Tables selected for the agent. Expand each table to view column names and descriptions. Click the  button to view table…"
+    },
+    {
+      "title": "Instructions: Text instructions, joins, common",
+      "desc": "Instructions: Text instructions, joins, common SQL expressions, and SQL queries and functions. Share: Get a shareable link to a…"
+    },
+    {
+      "title": "Understanding the question: Shows how",
+      "desc": "Understanding the question: Shows how Genie interpreted your question and the key terms it identified."
+    }
+  ],
+  "prerequisites": [],
+  "use_cases": [],
+  "limitations": [],
+  "architecture": [
+    "Databricks Platform",
+    "Platform"
+  ],
+  "steps": [],
+  "key_takeaway": "You can now choose a specific model and reasoning effort level in Genie Code, Genie One, and Genie Agents.",
+  "note_id": "2026-12-04-choose-models-and-reasoning-effort-across-genie",
+  "category": "platform"
+}
