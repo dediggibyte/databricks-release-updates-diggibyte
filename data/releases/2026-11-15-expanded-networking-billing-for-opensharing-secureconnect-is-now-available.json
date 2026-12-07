@@ -1,0 +1,17 @@
+{
+  "id": "2026-11-15-expanded-networking-billing-for-opensharing-secureconnect-is-now-available",
+  "title": "Expanded networking billing for OpenSharing SecureConnect is now available",
+  "date": "2026-11-15",
+  "url": "https://docs.databricks.com/aws/en/release-notes/product/2026/november#expanded-networking-billing-for-opensharing-secureconnect-is-now-available",
+  "cloud": "aws",
+  "category": "platform",
+  "body": "OpenSharing SecureConnect networking billing now covers more charge types and access scenarios, including public connectivity charges billed to recipients who access shared data across regions or clouds. See [SecureConnect billing](/aws/en/opensharing/secureconnect-provider#billing).",
+  "ref_links": [
+    {
+      "text": "SecureConnect billing",
+      "url": "https://docs.databricks.com/aws/en/opensharing/secureconnect-provider#billing"
+    }
+  ],
+  "source": "rss",
+  "fetched_at": "2026-12-07T20:40:09.446979Z"
+}

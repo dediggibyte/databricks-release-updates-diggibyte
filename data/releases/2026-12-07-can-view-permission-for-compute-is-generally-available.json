@@ -1,0 +1,17 @@
+{
+  "id": "2026-12-07-can-view-permission-for-compute-is-generally-available",
+  "title": "CAN VIEW permission for compute is generally available",
+  "date": "2026-12-07",
+  "url": "https://docs.databricks.com/aws/en/release-notes/product/2026/december#can-view-permission-for-compute-is-generally-available",
+  "cloud": "aws",
+  "category": "platform",
+  "body": "You can now grant CAN VIEW for read-only access to compute configurations, the Spark UI, and metrics. CAN VIEW does not grant permission to run code on compute. See [Compute ACLs](/aws/en/security/auth/access-control#clusters).",
+  "ref_links": [
+    {
+      "text": "Compute ACLs",
+      "url": "https://docs.databricks.com/aws/en/security/auth/access-control#clusters"
+    }
+  ],
+  "source": "rss",
+  "fetched_at": "2026-12-07T20:40:09.332792Z"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "2026-12-08-teamdesk-connector-is-available-in-beta",
+  "title": "TeamDesk connector is available in Beta",
+  "date": "2026-12-08",
+  "url": "https://docs.databricks.com/aws/en/release-notes/product/2026/december#teamdesk-connector-is-available-in-beta",
+  "cloud": "aws",
+  "category": "platform",
+  "body": "The managed [TeamDesk connector](/aws/en/ingestion/lakeflow-connect/teamdesk) is now available in Beta in Databricks Lakeflow Connect. Workspace admins can enable **Lakeflow Connect for TeamDesk** on the [**Previews** page](/aws/en/admin/workspace-settings/manage-previews).\n\nUse the connector to ingest the records of every table in a TeamDesk database, plus table and column metadata, into Databricks. The connector uses TeamDesk REST API authorization tokens and discovers database tables automatically.",
+  "ref_links": [
+    {
+      "text": "TeamDesk connector",
+      "url": "https://docs.databricks.com/aws/en/ingestion/lakeflow-connect/teamdesk"
+    },
+    {
+      "text": "Previews page",
+      "url": "https://docs.databricks.com/aws/en/admin/workspace-settings/manage-previews"
+    }
+  ],
+  "source": "rss",
+  "fetched_at": "2026-12-07T20:40:09.331269Z"
+}

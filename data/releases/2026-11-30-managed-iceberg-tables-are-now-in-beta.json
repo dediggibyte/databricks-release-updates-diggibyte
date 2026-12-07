@@ -1,0 +1,17 @@
+{
+  "id": "2026-11-30-managed-iceberg-tables-are-now-in-beta",
+  "title": "Managed Iceberg tables are now in Beta",
+  "date": "2026-11-30",
+  "url": "https://docs.databricks.com/aws/en/release-notes/product/2026/november#managed-iceberg-tables-are-now-in-beta",
+  "cloud": "aws",
+  "category": "platform",
+  "body": "You can now create Unity Catalog managed Iceberg tables as pipeline or standalone datasets by declaring `USING ICEBERG` in SQL or `format=\"iceberg\"` in Python. External Iceberg clients can read and write these tables through the Iceberg REST catalog. This feature is in Beta. See [Create managed Iceberg datasets](/aws/en/ldp/managed-iceberg).",
+  "ref_links": [
+    {
+      "text": "Create managed Iceberg datasets",
+      "url": "https://docs.databricks.com/aws/en/ldp/managed-iceberg"
+    }
+  ],
+  "source": "rss",
+  "fetched_at": "2026-12-07T20:40:09.372446Z"
+}

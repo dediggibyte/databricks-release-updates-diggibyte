@@ -1,0 +1,21 @@
+{
+  "id": "2026-12-07-auto-scoping-for-personal-access-tokens-is-now-generally-available",
+  "title": "Auto-scoping for personal access tokens is now generally available",
+  "date": "2026-12-07",
+  "url": "https://docs.databricks.com/aws/en/release-notes/product/2026/december#auto-scoping-for-personal-access-tokens-is-now-generally-available",
+  "cloud": "aws",
+  "category": "platform",
+  "body": "Auto-scoping for personal access tokens is now generally available. It narrows a token's scopes to the APIs it uses after 30 days of observation. For some workspaces, including those with the [compliance security profile](/aws/en/security/privacy/security-profile) enabled, an admin must turn it on. See [Auto-scoping for personal access tokens](/aws/en/dev-tools/auth/pat#autoscoping).",
+  "ref_links": [
+    {
+      "text": "compliance security profile",
+      "url": "https://docs.databricks.com/aws/en/security/privacy/security-profile"
+    },
+    {
+      "text": "Auto-scoping for personal access tokens",
+      "url": "https://docs.databricks.com/aws/en/dev-tools/auth/pat#autoscoping"
+    }
+  ],
+  "source": "rss",
+  "fetched_at": "2026-12-07T20:40:09.332143Z"
+}

@@ -1,0 +1,17 @@
+{
+  "id": "2026-12-07-web-search-in-genie-code-and-genie-one-is-now-generally-available",
+  "title": "Web search in Genie Code and Genie One is now generally available",
+  "date": "2026-12-07",
+  "url": "https://docs.databricks.com/aws/en/release-notes/product/2026/december#web-search-in-genie-code-and-genie-one-is-now-generally-available",
+  "cloud": "aws",
+  "category": "platform",
+  "body": "Web search in Genie Code and Genie One is now generally available and rolling out to eligible workspaces, on by default. Admins control it on the **Previews** page. With the compliance security profile, web search is off by default and supports only HIPAA. See [Search the web with Genie Code](/aws/en/genie-code/web-search).",
+  "ref_links": [
+    {
+      "text": "Search the web with Genie Code",
+      "url": "https://docs.databricks.com/aws/en/genie-code/web-search"
+    }
+  ],
+  "source": "rss",
+  "fetched_at": "2026-12-07T20:40:09.336432Z"
+}

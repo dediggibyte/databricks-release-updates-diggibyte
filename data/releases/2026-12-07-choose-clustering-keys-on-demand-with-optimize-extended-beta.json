@@ -1,0 +1,21 @@
+{
+  "id": "2026-12-07-choose-clustering-keys-on-demand-with-optimize-extended-beta",
+  "title": "Choose clustering keys on demand with OPTIMIZE EXTENDED (Beta)",
+  "date": "2026-12-07",
+  "url": "https://docs.databricks.com/aws/en/release-notes/product/2026/december#choose-clustering-keys-on-demand-with-optimize-extended-beta",
+  "cloud": "aws",
+  "category": "platform",
+  "body": "Use `OPTIMIZE EXTENDED` to select clustering columns and cluster tables with [automatic liquid clustering](/aws/en/tables/automatic-liquid-clustering) for a proof of concept or benchmark, or get recommendations for other tables. See [Optimize table layout with OPTIMIZE EXTENDED](/aws/en/tables/operations/optimize-extended).",
+  "ref_links": [
+    {
+      "text": "automatic liquid clustering",
+      "url": "https://docs.databricks.com/aws/en/tables/automatic-liquid-clustering"
+    },
+    {
+      "text": "Optimize table layout with OPTIMIZE EXTENDED",
+      "url": "https://docs.databricks.com/aws/en/tables/operations/optimize-extended"
+    }
+  ],
+  "source": "rss",
+  "fetched_at": "2026-12-07T20:40:09.333597Z"
+}

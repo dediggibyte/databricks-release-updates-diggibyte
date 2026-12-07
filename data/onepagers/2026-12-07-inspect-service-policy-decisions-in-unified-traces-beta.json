@@ -1,0 +1,24 @@
+{
+  "product": "Inspect service policy decisions in unified traces (Beta)",
+  "tagline": "Unified traces now show service policy evaluations and evaluator calls.",
+  "updated": "Dec 7, 2026",
+  "status_label": "Beta",
+  "status": "beta",
+  "docs_url": "https://docs.databricks.com/aws/en/ai-gateway/inspect-service-policy-decisions",
+  "source_url": "https://docs.databricks.com/aws/en/release-notes/product/2026/december#inspect-service-policy-decisions-in-unified-traces-beta",
+  "what_it_does": "Unified traces now show service policy evaluations and evaluator calls. Use them to find which policy blocked or changed a request, measure evaluator latency, and compare Log mode verdicts with enforced actions. Beta This feature is in Beta.",
+  "why_it_matters": "Use them to find which policy blocked or changed a request, measure evaluator latency, and compare Log mode verdicts with enforced actions.",
+  "plain_summary": "Unified traces now show service policy evaluations and evaluator calls. Use them to find which policy blocked or changed a request, measure evaluator latency, and compare Log mode verdicts with enforced actions.",
+  "capabilities": [],
+  "prerequisites": [],
+  "use_cases": [],
+  "limitations": [],
+  "architecture": [
+    "Databricks Platform",
+    "Platform"
+  ],
+  "steps": [],
+  "key_takeaway": "Unified traces now show service policy evaluations and evaluator calls.",
+  "note_id": "2026-12-07-inspect-service-policy-decisions-in-unified-traces-beta",
+  "category": "platform"
+}

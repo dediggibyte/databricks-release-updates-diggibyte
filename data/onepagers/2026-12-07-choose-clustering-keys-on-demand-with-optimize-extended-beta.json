@@ -1,0 +1,24 @@
+{
+  "product": "Choose clustering keys on demand with OPTIMIZE EXTENDED (Beta)",
+  "tagline": "Use OPTIMIZE EXTENDED to select clustering columns and cluster tables with automatic liquid clustering for a proof of concept or benchmark, or get recommendations for other tables.",
+  "updated": "Dec 7, 2026",
+  "status_label": "Beta",
+  "status": "beta",
+  "docs_url": "https://docs.databricks.com/aws/en/tables/operations/optimize-extended",
+  "source_url": "https://docs.databricks.com/aws/en/release-notes/product/2026/december#choose-clustering-keys-on-demand-with-optimize-extended-beta",
+  "what_it_does": "Use OPTIMIZE EXTENDED to select clustering columns and cluster tables with automatic liquid clustering for a proof of concept or benchmark, or get recommendations for other tables. Use OPTIMIZE table name EXTENDED to prepare your table for a proof of concept or benchmark without guessing which clustering keys to use. Run representative queries, then let the command choose a layout based on your workload.",
+  "why_it_matters": "Verify the keys before rerunning your benchmark queries: SQL DESCRIBE DETAIL main.benchmark.orders; The selected output shows the chosen key: ←✕ Compare query performance using comparable compute and cache conditions.",
+  "plain_summary": "Use OPTIMIZE EXTENDED to select clustering columns and cluster tables with automatic liquid clustering for a proof of concept or benchmark, or get recommendations for other tables.",
+  "capabilities": [],
+  "prerequisites": [],
+  "use_cases": [],
+  "limitations": [],
+  "architecture": [
+    "Databricks Platform",
+    "Platform"
+  ],
+  "steps": [],
+  "key_takeaway": "Use OPTIMIZE EXTENDED to select clustering columns and cluster tables with automatic liquid clustering for a proof of concept or benchmark, or get recommendations for other tables.",
+  "note_id": "2026-12-07-choose-clustering-keys-on-demand-with-optimize-extended-beta",
+  "category": "platform"
+}

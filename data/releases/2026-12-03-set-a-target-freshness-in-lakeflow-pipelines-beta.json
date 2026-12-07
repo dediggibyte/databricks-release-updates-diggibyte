@@ -1,0 +1,17 @@
+{
+  "id": "2026-12-03-set-a-target-freshness-in-lakeflow-pipelines-beta",
+  "title": "Set a target freshness in Lakeflow pipelines (Beta)",
+  "date": "2026-12-03",
+  "url": "https://docs.databricks.com/aws/en/release-notes/product/2026/december#set-a-target-freshness-in-lakeflow-pipelines-beta",
+  "cloud": "aws",
+  "category": "platform",
+  "body": "You can now set how far behind its sources a table in a continuous Lakeflow pipeline can fall. The pipeline refreshes each flow only as often as needed. A workspace admin turns on **SDP Target Freshness** from the **Previews** page. See [Set a target freshness in Lakeflow pipelines](/aws/en/ldp/target-freshness).",
+  "ref_links": [
+    {
+      "text": "Set a target freshness in Lakeflow pipelines",
+      "url": "https://docs.databricks.com/aws/en/ldp/target-freshness"
+    }
+  ],
+  "source": "rss",
+  "fetched_at": "2026-12-07T20:40:09.347241Z"
+}

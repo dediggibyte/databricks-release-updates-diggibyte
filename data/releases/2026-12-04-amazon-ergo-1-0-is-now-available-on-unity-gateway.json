@@ -1,0 +1,25 @@
+{
+  "id": "2026-12-04-amazon-ergo-1-0-is-now-available-on-unity-gateway",
+  "title": "Amazon Ergo 1.0 is now available on Unity Gateway",
+  "date": "2026-12-04",
+  "url": "https://docs.databricks.com/aws/en/release-notes/product/2026/december#amazon-ergo-10-is-now-available-on-unity-gateway",
+  "cloud": "aws",
+  "category": "platform",
+  "body": "Amazon [Ergo 1.0](/aws/en/machine-learning/foundation-model-apis/supported-models#amazon-ergo-1-0) is now available on Unity Gateway. Use the model service name `system.ai.amazon-ergo-1-0` in your requests. You can access this model using [Foundation Model APIs](/aws/en/machine-learning/foundation-model-apis). This launch supports pay-per-token requests. Input and output model tokens are free during the launch. Other Unity Gateway fees can apply. Batch inference and provisioned throughput are not supported.\n\nCustomers are responsible for ensuring their compliance with [applicable terms](/aws/en/machine-learning/model-serving/acceptable-use-models).",
+  "ref_links": [
+    {
+      "text": "Ergo 1.0",
+      "url": "https://docs.databricks.com/aws/en/machine-learning/foundation-model-apis/supported-models#amazon-ergo-1-0"
+    },
+    {
+      "text": "Foundation Model APIs",
+      "url": "https://docs.databricks.com/aws/en/machine-learning/foundation-model-apis"
+    },
+    {
+      "text": "applicable terms",
+      "url": "https://docs.databricks.com/aws/en/machine-learning/model-serving/acceptable-use-models"
+    }
+  ],
+  "source": "rss",
+  "fetched_at": "2026-12-07T20:40:09.339361Z"
+}

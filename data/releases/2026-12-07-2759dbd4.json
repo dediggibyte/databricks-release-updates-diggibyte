@@ -1,0 +1,17 @@
+{
+  "id": "2026-12-07-2759dbd4",
+  "title": "Replicate shared data across regions and clouds with OpenSharing Global Distribution (Beta)",
+  "date": "2026-12-07",
+  "url": "https://docs.databricks.com/aws/en/release-notes/product/2026/december#replicate-shared-data-across-regions-and-clouds-with-opensharing-global-distribution-beta",
+  "cloud": "aws",
+  "category": "platform",
+  "body": "Providers can now use Global Distribution to replicate the data in a share to each recipient's region. Recipients read from a local replica, and providers avoid cross-region and cross-cloud egress on recipient reads. See [Replicate shared data with Global Distribution](/aws/en/opensharing/global-distribution).",
+  "ref_links": [
+    {
+      "text": "Replicate shared data with Global Distribution",
+      "url": "https://docs.databricks.com/aws/en/opensharing/global-distribution"
+    }
+  ],
+  "source": "rss",
+  "fetched_at": "2026-12-07T20:40:09.334792Z"
+}

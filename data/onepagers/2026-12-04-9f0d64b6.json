@@ -1,0 +1,24 @@
+{
+  "product": "File upload in Genie One and Genie Agents is now available by default for…",
+  "tagline": "File upload in Genie One and Genie Agents is now available by default for workspaces that have the compliance security profile enabled.",
+  "updated": "Dec 4, 2026",
+  "status_label": "GA",
+  "status": "ga",
+  "docs_url": "https://docs.databricks.com/aws/en/genie-agents/file-upload",
+  "source_url": "https://docs.databricks.com/aws/en/ai-bi/release-notes/2026#file-upload-in-genie-one-and-genie-agents-is-now-available-by-default-for-workspaces-with-the-compliance-security-profile-enabled",
+  "what_it_does": "File upload in Genie One and Genie Agents is now available by default for workspaces that have the compliance security profile enabled. In all workspaces, PDF uploads in Genie Agents and PDF, Word, and PowerPoint uploads in Genie One require ai parse document availability for the workspace's region and compliance standard. Upload CSV, Excel, and PDF files directly into a Genie Agent so users can query them in natural language alongside Unity Catalog tables.",
+  "why_it_matters": "File upload in Genie One and Genie Agents is now available by default for workspaces that have the compliance security profile enabled.",
+  "plain_summary": "File upload in Genie One and Genie Agents is now available by default for workspaces that have the compliance security profile enabled. In all workspaces, PDF uploads in Genie Agents and PDF, Word, and PowerPoint uploads in Genie One require ai parse…",
+  "capabilities": [],
+  "prerequisites": [],
+  "use_cases": [],
+  "limitations": [],
+  "architecture": [
+    "Databricks Platform",
+    "Platform"
+  ],
+  "steps": [],
+  "key_takeaway": "File upload in Genie One and Genie Agents is now available by default for workspaces that have the compliance security profile enabled.",
+  "note_id": "2026-12-04-9f0d64b6",
+  "category": "platform"
+}

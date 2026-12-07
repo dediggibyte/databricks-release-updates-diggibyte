@@ -1,0 +1,24 @@
+{
+  "product": "Monitor snapshot and change data capture (CDC) status in Lakeflow Connect…",
+  "tagline": "For each CDC table in Lakeflow Connect database connector pipelines, the tables list includes Snapshot and CDC columns.",
+  "updated": "Dec 3, 2026",
+  "status_label": "Update",
+  "status": "changed",
+  "docs_url": "https://docs.databricks.com/aws/en/ingestion/lakeflow-connect/cdc-snapshot-cdc-status",
+  "source_url": "https://docs.databricks.com/aws/en/release-notes/product/2026/december#monitor-snapshot-and-change-data-capture-cdc-status-in-lakeflow-connect-database-connector-pipelines",
+  "what_it_does": "For each CDC table in Lakeflow Connect database connector pipelines, the tables list includes Snapshot and CDC columns. They show the status of loading the source snapshot and of applying source changes in the selected update, including when a table is waiting for a new snapshot during a full refresh. Snapshot and CDC statuses are available for SQL Server, PostgreSQL, MySQL, and Oracle sources.",
+  "why_it_matters": "Reduces operational overhead and unlocks new capabilities for data teams on Databricks.",
+  "plain_summary": "For each CDC table in Lakeflow Connect database connector pipelines, the tables list includes Snapshot and CDC columns. They show the status of loading the source snapshot and of applying source changes in the selected update, including when a table is…",
+  "capabilities": [],
+  "prerequisites": [],
+  "use_cases": [],
+  "limitations": [],
+  "architecture": [
+    "Databricks Platform",
+    "Platform"
+  ],
+  "steps": [],
+  "key_takeaway": "For each CDC table in Lakeflow Connect database connector pipelines, the tables list includes Snapshot and CDC columns.",
+  "note_id": "2026-12-03-038afab9",
+  "category": "platform"
+}

@@ -1,0 +1,33 @@
+{
+  "product": "CAN VIEW permission for compute is generally available",
+  "tagline": "You can now grant CAN VIEW for read only access to compute configurations, the Spark UI, and metrics.",
+  "updated": "Dec 7, 2026",
+  "status_label": "GA",
+  "status": "ga",
+  "docs_url": "https://docs.databricks.com/aws/en/security/auth/access-control#clusters",
+  "source_url": "https://docs.databricks.com/aws/en/release-notes/product/2026/december#can-view-permission-for-compute-is-generally-available",
+  "what_it_does": "You can now grant CAN VIEW for read only access to compute configurations, the Spark UI, and metrics. CAN VIEW does not grant permission to run code on compute. This page describes details about the permissions available for the different workspace objects.",
+  "why_it_matters": "Reduces operational overhead and unlocks new capabilities for data teams on Databricks.",
+  "plain_summary": "You can now grant CAN VIEW for read only access to compute configurations, the Spark UI, and metrics. CAN VIEW does not grant permission to run code on compute.",
+  "capabilities": [
+    {
+      "title": "Create Unity Catalog database catalog",
+      "desc": "Create Unity Catalog database catalog: Requires the CREATE CATALOG privilege on the Unity Catalog metastore."
+    },
+    {
+      "title": "Create synced table: Requires Unity",
+      "desc": "Create synced table: Requires Unity Catalog permissions to read the source table, write to the destination schema, and write to…"
+    }
+  ],
+  "prerequisites": [],
+  "use_cases": [],
+  "limitations": [],
+  "architecture": [
+    "Databricks Platform",
+    "Platform"
+  ],
+  "steps": [],
+  "key_takeaway": "You can now grant CAN VIEW for read only access to compute configurations, the Spark UI, and metrics.",
+  "note_id": "2026-12-07-can-view-permission-for-compute-is-generally-available",
+  "category": "platform"
+}

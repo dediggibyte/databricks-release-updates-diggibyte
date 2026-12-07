@@ -1,0 +1,24 @@
+{
+  "product": "Replicate shared data across regions and clouds with OpenSharing Global…",
+  "tagline": "Providers can now use Global Distribution to replicate the data in a share to each recipient's region.",
+  "updated": "Dec 7, 2026",
+  "status_label": "Beta",
+  "status": "beta",
+  "docs_url": "https://docs.databricks.com/aws/en/opensharing/global-distribution",
+  "source_url": "https://docs.databricks.com/aws/en/release-notes/product/2026/december#replicate-shared-data-across-regions-and-clouds-with-opensharing-global-distribution-beta",
+  "what_it_does": "Providers can now use Global Distribution to replicate the data in a share to each recipient's region. Recipients read from a local replica, and providers avoid cross region and cross cloud egress on recipient reads. Beta This feature is in Beta.",
+  "why_it_matters": "Global Distribution uses SecureConnect to reach your storage.",
+  "plain_summary": "Providers can now use Global Distribution to replicate the data in a share to each recipient's region. Recipients read from a local replica, and providers avoid cross region and cross cloud egress on recipient reads.",
+  "capabilities": [],
+  "prerequisites": [],
+  "use_cases": [],
+  "limitations": [],
+  "architecture": [
+    "Databricks Platform",
+    "Platform"
+  ],
+  "steps": [],
+  "key_takeaway": "Providers can now use Global Distribution to replicate the data in a share to each recipient's region.",
+  "note_id": "2026-12-07-2759dbd4",
+  "category": "platform"
+}

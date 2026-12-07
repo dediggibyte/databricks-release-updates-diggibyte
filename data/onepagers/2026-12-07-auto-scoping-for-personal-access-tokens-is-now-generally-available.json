@@ -1,0 +1,24 @@
+{
+  "product": "Auto-scoping for personal access tokens is now generally available",
+  "tagline": "Auto scoping for personal access tokens is now generally available.",
+  "updated": "Dec 7, 2026",
+  "status_label": "GA",
+  "status": "ga",
+  "docs_url": "https://docs.databricks.com/aws/en/dev-tools/auth/pat#autoscoping",
+  "source_url": "https://docs.databricks.com/aws/en/release-notes/product/2026/december#auto-scoping-for-personal-access-tokens-is-now-generally-available",
+  "what_it_does": "Auto scoping for personal access tokens is now generally available. It narrows a token's scopes to the APIs it uses after 30 days of observation. For some workspaces, including those with the compliance security profile enabled, an admin must turn it on.",
+  "why_it_matters": "For some workspaces, including those with the compliance security profile enabled, an admin must turn it on.",
+  "plain_summary": "Auto scoping for personal access tokens is now generally available. It narrows a token's scopes to the APIs it uses after 30 days of observation.",
+  "capabilities": [],
+  "prerequisites": [],
+  "use_cases": [],
+  "limitations": [],
+  "architecture": [
+    "Databricks Platform",
+    "Platform"
+  ],
+  "steps": [],
+  "key_takeaway": "Auto scoping for personal access tokens is now generally available.",
+  "note_id": "2026-12-07-auto-scoping-for-personal-access-tokens-is-now-generally-available",
+  "category": "platform"
+}

@@ -1,0 +1,33 @@
+{
+  "product": "Run per-micro-batch operations with streaming_batch_id() (GA)",
+  "tagline": "streaming batch id() is generally available.",
+  "updated": "Dec 7, 2026",
+  "status_label": "GA",
+  "status": "ga",
+  "docs_url": "https://docs.databricks.com/aws/en/structured-streaming/streaming-batch-id",
+  "source_url": "https://docs.databricks.com/aws/en/release-notes/product/2026/december#run-per-micro-batch-operations-with-streaming_batch_id-ga",
+  "what_it_does": "streaming batch id() is generally available. Use it to run aggregation, deduplication, sorting, and window functions statelessly on each micro batch, without foreachBatch or cross batch state. streaming batch id() returns the current micro batch ID for a streaming query.",
+  "why_it_matters": "Reduces operational overhead and unlocks new capabilities for data teams on Databricks.",
+  "plain_summary": "streaming batch id() is generally available. Use it to run aggregation, deduplication, sorting, and window functions statelessly on each micro batch, without foreachBatch or cross batch state.",
+  "capabilities": [
+    {
+      "title": "For per-micro-batch aggregations, exact count(DISTINCT",
+      "desc": "For per-micro-batch aggregations, exact count(DISTINCT ...) is supported. Grouping sets such as ROLLUP and CUBE are supported…"
+    },
+    {
+      "title": "For per-micro-batch deduplication, use dropDuplicates",
+      "desc": "For per-micro-batch deduplication, use dropDuplicates with the batch ID column in the DataFrame APIs. In SQL, use SELECT…"
+    }
+  ],
+  "prerequisites": [],
+  "use_cases": [],
+  "limitations": [],
+  "architecture": [
+    "Databricks Platform",
+    "Platform"
+  ],
+  "steps": [],
+  "key_takeaway": "streaming batch id() is generally available.",
+  "note_id": "2026-12-07-run-per-micro-batch-operations-with-streaming-batch-id-ga",
+  "category": "platform"
+}

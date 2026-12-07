@@ -1,0 +1,24 @@
+{
+  "product": "Expanded networking billing for OpenSharing SecureConnect is now available",
+  "tagline": "OpenSharing SecureConnect networking billing now covers more charge types and access scenarios, including public connectivity charges billed to recipients who access shared data across regions or…",
+  "updated": "Nov 15, 2026",
+  "status_label": "GA",
+  "status": "ga",
+  "docs_url": "https://docs.databricks.com/aws/en/opensharing/secureconnect-provider#billing",
+  "source_url": "https://docs.databricks.com/aws/en/release-notes/product/2026/november#expanded-networking-billing-for-opensharing-secureconnect-is-now-available",
+  "what_it_does": "OpenSharing SecureConnect networking billing now covers more charge types and access scenarios, including public connectivity charges billed to recipients who access shared data across regions or clouds. SecureConnect simplifies networking for data sharing, allowing data providers to share to different recipients without allowlisting each recipient in their storage networking rules. Additionally, SecureConnect allows providers to share from cloud storage behind a private endpoint.",
+  "why_it_matters": "OpenSharing SecureConnect networking billing now covers more charge types and access scenarios, including public connectivity charges billed to recipients who access shared data across regions or clouds.",
+  "plain_summary": "OpenSharing SecureConnect networking billing now covers more charge types and access scenarios, including public connectivity charges billed to recipients who access shared data across regions or clouds.",
+  "capabilities": [],
+  "prerequisites": [],
+  "use_cases": [],
+  "limitations": [],
+  "architecture": [
+    "Databricks Platform",
+    "Platform"
+  ],
+  "steps": [],
+  "key_takeaway": "OpenSharing SecureConnect networking billing now covers more charge types and access scenarios, including public connectivity charges billed to recipients who access shared data across regions or…",
+  "note_id": "2026-11-15-expanded-networking-billing-for-opensharing-secureconnect-is-now-available",
+  "category": "platform"
+}

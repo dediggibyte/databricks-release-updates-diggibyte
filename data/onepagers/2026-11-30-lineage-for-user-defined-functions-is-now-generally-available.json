@@ -1,0 +1,24 @@
+{
+  "product": "Lineage for user-defined functions is now generally available",
+  "tagline": "Unity Catalog lineage now captures SQL, Python, and Scala user defined functions (UDFs).",
+  "updated": "Nov 30, 2026",
+  "status_label": "GA",
+  "status": "ga",
+  "docs_url": "https://docs.databricks.com/aws/en/data-governance/unity-catalog/data-lineage#view-udf-lineage",
+  "source_url": "https://docs.databricks.com/aws/en/release-notes/product/2026/november#lineage-for-user-defined-functions-is-now-generally-available",
+  "what_it_does": "Unity Catalog lineage now captures SQL, Python, and Scala user defined functions (UDFs). The Lineage tab for a UDF in Catalog Explorer lists the jobs, pipelines, notebooks, queries, and data assets that use it, so you can assess the impact before you change a shared UDF. The lineage graph also shows the UDFs that transform data between tables and views.",
+  "why_it_matters": "Track sensitive data flow: For compliance audits, see where regulated data originates, how it is transformed, and which downstream assets consume it.",
+  "plain_summary": "Unity Catalog lineage now captures SQL, Python, and Scala user defined functions (UDFs). The Lineage tab for a UDF in Catalog Explorer lists the jobs, pipelines, notebooks, queries, and data assets that use it, so you can assess the impact before you change…",
+  "capabilities": [],
+  "prerequisites": [],
+  "use_cases": [],
+  "limitations": [],
+  "architecture": [
+    "Databricks Platform",
+    "Platform"
+  ],
+  "steps": [],
+  "key_takeaway": "Unity Catalog lineage now captures SQL, Python, and Scala user defined functions (UDFs).",
+  "note_id": "2026-11-30-lineage-for-user-defined-functions-is-now-generally-available",
+  "category": "platform"
+}

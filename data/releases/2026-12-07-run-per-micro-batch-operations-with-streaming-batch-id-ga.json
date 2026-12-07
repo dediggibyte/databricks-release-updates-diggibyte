@@ -1,0 +1,17 @@
+{
+  "id": "2026-12-07-run-per-micro-batch-operations-with-streaming-batch-id-ga",
+  "title": "Run per-micro-batch operations with streaming_batch_id() (GA)",
+  "date": "2026-12-07",
+  "url": "https://docs.databricks.com/aws/en/release-notes/product/2026/december#run-per-micro-batch-operations-with-streaming_batch_id-ga",
+  "cloud": "aws",
+  "category": "platform",
+  "body": "`streaming_batch_id()` is generally available. Use it to run aggregation, deduplication, sorting, and window functions statelessly on each micro-batch, without `foreachBatch` or cross-batch state. See [Run per-micro-batch operations with `streaming_batch_id()`](/aws/en/structured-streaming/streaming-batch-id).",
+  "ref_links": [
+    {
+      "text": "Run per-micro-batch operations with streaming_batch_id()",
+      "url": "https://docs.databricks.com/aws/en/structured-streaming/streaming-batch-id"
+    }
+  ],
+  "source": "rss",
+  "fetched_at": "2026-12-07T20:40:09.335745Z"
+}

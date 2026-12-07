@@ -1,0 +1,24 @@
+{
+  "product": "Amazon Ergo 1.0 is now available on Unity Gateway",
+  "tagline": "Amazon Ergo 1.0 is now available on Unity Gateway.",
+  "updated": "Dec 4, 2026",
+  "status_label": "GA",
+  "status": "ga",
+  "docs_url": "https://docs.databricks.com/aws/en/machine-learning/model-serving/acceptable-use-models",
+  "source_url": "https://docs.databricks.com/aws/en/release-notes/product/2026/december#amazon-ergo-10-is-now-available-on-unity-gateway",
+  "what_it_does": "Amazon Ergo 1.0 is now available on Unity Gateway. Use the model service name system.ai.amazon ergo 1 0 in your requests. You can access this model using Foundation Model APIs.",
+  "why_it_matters": "Customers are responsible for ensuring their compliance with applicable terms.",
+  "plain_summary": "Amazon Ergo 1.0 is now available on Unity Gateway. Use the model service name system.ai.amazon ergo 1 0 in your requests.",
+  "capabilities": [],
+  "prerequisites": [],
+  "use_cases": [],
+  "limitations": [],
+  "architecture": [
+    "Databricks Platform",
+    "Platform"
+  ],
+  "steps": [],
+  "key_takeaway": "Amazon Ergo 1.0 is now available on Unity Gateway.",
+  "note_id": "2026-12-04-amazon-ergo-1-0-is-now-available-on-unity-gateway",
+  "category": "platform"
+}
