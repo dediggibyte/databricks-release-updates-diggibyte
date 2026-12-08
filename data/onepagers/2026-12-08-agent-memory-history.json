@@ -1,0 +1,33 @@
+{
+  "product": "Agent Memory History",
+  "tagline": "You can trace a change to an agent memory entry back to the agent session, API request, or memory pipeline run that made it, and compare the entry's recorded versions.",
+  "updated": "Dec 8, 2026",
+  "status_label": "Update",
+  "status": "changed",
+  "docs_url": "https://docs.databricks.com/aws/en/agents/agent-memory/memory-history",
+  "source_url": "https://docs.databricks.com/aws/en/release-notes/product/2026/december#agent-memory-history",
+  "what_it_does": "You can trace a change to an agent memory entry back to the agent session, API request, or memory pipeline run that made it, and compare the entry's recorded versions. Use the REST API or the Agent Bricks CLI to list and inspect changes. Memory history records new memories written to managed memory stores created after December 8, 2026.",
+  "why_it_matters": "Reduces operational overhead and unlocks new capabilities for data teams on Databricks.",
+  "plain_summary": "You can trace a change to an agent memory entry back to the agent session, API request, or memory pipeline run that made it, and compare the entry's recorded versions. Use the REST API or the Agent Bricks CLI to list and inspect changes.",
+  "capabilities": [
+    {
+      "title": "Send order updates by email",
+      "desc": "Send order updates by email."
+    },
+    {
+      "title": "Send order updates by text",
+      "desc": "Send order updates by text message."
+    }
+  ],
+  "prerequisites": [],
+  "use_cases": [],
+  "limitations": [],
+  "architecture": [
+    "Databricks Platform",
+    "Platform"
+  ],
+  "steps": [],
+  "key_takeaway": "You can trace a change to an agent memory entry back to the agent session, API request, or memory pipeline run that made it, and compare the entry's recorded versions.",
+  "note_id": "2026-12-08-agent-memory-history",
+  "category": "platform"
+}

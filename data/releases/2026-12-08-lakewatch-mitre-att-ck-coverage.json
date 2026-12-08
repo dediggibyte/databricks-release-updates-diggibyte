@@ -1,0 +1,17 @@
+{
+  "id": "2026-12-08-lakewatch-mitre-att-ck-coverage",
+  "title": "Lakewatch MITRE ATT&CK coverage",
+  "date": "2026-12-08",
+  "url": "https://docs.databricks.com/aws/en/release-notes/lakewatch#lakewatch-mitre-attck-coverage",
+  "cloud": "aws",
+  "category": "platform",
+  "body": "Lakewatch now has a **MITRE ATT&CK** page that maps your enabled detection rules to the MITRE ATT&CK Enterprise matrix. Use it to find techniques with few or no enabled rules, import content library rules that cover them, and compare alert volume by technique over a lookback window. See [Assess MITRE ATT&CK detection coverage](/aws/en/lakewatch/detections/mitre-coverage).",
+  "ref_links": [
+    {
+      "text": "Assess MITRE ATT&CK detection coverage",
+      "url": "https://docs.databricks.com/aws/en/lakewatch/detections/mitre-coverage"
+    }
+  ],
+  "source": "rss",
+  "fetched_at": "2026-12-08T19:25:55.758435Z"
+}

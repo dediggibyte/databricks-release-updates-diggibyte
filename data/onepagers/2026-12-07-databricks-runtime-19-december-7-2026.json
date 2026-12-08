@@ -1,0 +1,41 @@
+{
+  "product": "Databricks Runtime 19: December 7, 2026",
+  "tagline": "Library and environment updates Updated Java from Zulu21.52+203 CA to Zulu21.54+201 CA.",
+  "updated": "Dec 7, 2026",
+  "status_label": "Update",
+  "status": "changed",
+  "docs_url": "https://docs.databricks.com/aws/en/release-notes/runtime/19#databricks-runtime-19-december-7-2026",
+  "source_url": "https://docs.databricks.com/aws/en/release-notes/runtime/19#databricks-runtime-19-december-7-2026",
+  "what_it_does": "Library and environment updates Updated Java from Zulu21.52+203 CA to Zulu21.54+201 CA. Updated Java libraries: + com.databricks.databricks sdk java from 0.53.0 to 0.141.0 + com.github.ben manes.caffeine.caffeine from 2.9.3 to 3.2.4 + com.google.errorprone.error prone annotations from 2.47.0 to 2.49.0 + io.delta.delta sharing client 2.13 from 1.4.0 to 1.5.0 + io.netty.netty all from 4.2.13.Final to 4.2.18.Final + io.netty.netty buffer from 4.2.13.Final to 4.2.18.Final + io.netty.netty codec from 4.2.13.Final to 4.2.18.Final + io.netty.netty codec base from 4.2.13.Final to 4.2.18.Final + io.netty.netty codec classes quic from 4.2.13.Final to 4.2.18.Final + io.netty.netty codec compression from 4.2.13.Final to 4.2.18.Final + io.netty.netty codec http from 4.2.13.Final to 4.2.18.Final + io.netty.netty codec http2 from 4.2.13.Final to 4.2.18.Final + io.netty.netty codec native quic from 4.2.13.Final to 4.2.18.Final + io.netty.netty codec socks from 4.2.13.Final to 4.2.18.Final + io.netty.netty common from 4.2.13.Final to 4.2.18.Final + io.netty.netty handler from 4.2.13.Final to 4.2.18.Final + io.netty.netty handler proxy from 4.2.13.Final to 4.2.18.Final + io.netty.netty resolver from 4.2.13.Final to 4.2.18.Final + io.netty.netty tcnative boringssl static from 2.0.77.Final db r0 to 2.0.84.Final db r0 + io.netty.netty tcnative classes from 2.0.77.Final to 2.0.84.Final + io.netty.netty transport from 4.2.13.Final to 4.2.18.Final + io.netty.netty transport classes epoll from 4.2.13.Final to 4.2.18.Final + io.netty.netty transport classes kqueue from 4.2.13.Final to 4.2.18.Final + io.netty.netty transport native epoll from 4.2.13.Final to 4.2.18.Final + io.netty.netty transport native kqueue from 4.2.13.Final to 4.2.18.Final + io.netty.netty transport native unix common from 4.2.13.Final to 4.2.18.Final + org.postgresql.postgresql from 42.7.11 to 42.7.12 Added Java libraries: + com.fasterxml.jackson.datatype.jackson datatype guava 2.18.9 + com.fasterxml.jackson.datatype.jackson datatype jdk8 2.18.9 + org.glassfish.hk2.external.jakarta.inject 2.6.1 + org.jspecify.jspecify 1.0.0 Removed Java libraries: + org.checkerframework.checker qual version 3.43.0 Bug fixes Operating system security updates.",
+  "why_it_matters": "Updated Java libraries: + com.databricks.databricks sdk java from 0.53.0 to 0.141.0 + com.github.ben manes.caffeine.caffeine from 2.9.3 to 3.2.4 + com.google.errorprone.error prone annotations from 2.47.0 to 2.49.0 + io.delta.delta sharing client 2.13 from 1.4.0 to 1.5.0 + io.netty.netty all from 4.2.13.Final to 4.2.18.Final + io.netty.netty buffer from 4.2.13.Final to 4.2.18.Final + io.netty.netty codec from 4.2.13.Final to 4.2.18.Final + io.netty.netty codec base from 4.2.13.Final to 4.2.18.Final + io.netty.netty codec classes quic from 4.2.13.Final to 4.2.18.Final + io.netty.netty codec compression from 4.2.13.Final to 4.2.18.Final + io.netty.netty codec http from 4.2.13.Final to 4.2.18.Final + io.netty.netty codec http2 from 4.2.13.Final to 4.2.18.Final + io.netty.netty codec native quic from 4.2.13.Final to 4.2.18.Final + io.netty.netty codec socks from 4.2.13.Final to 4.2.18.Final + io.netty.netty common from 4.2.13.Final to 4.2.18.Final + io.netty.netty handler from 4.2.13.Final to 4.2.18.Final + io.netty.netty handler proxy from 4.2.13.Final to 4.2.18.Final + io.netty.netty resolver from 4.2.13.Final to 4.2.18.Final + io.netty.netty tcnative boringssl static from 2.0.77.Final db r0 to 2.0.84.Final db r0 + io.netty.netty tcnative classes from 2.0.77.Final to 2.0.84.Final + io.netty.netty transport from 4.2.13.Final to 4.2.18.Final + io.netty.netty transport classes epoll from 4.2.13.Final to 4.2.18.Final + io.netty.netty transport classes kqueue from 4.2.13.Final to 4.2.18.Final + io.netty.netty transport native epoll from 4.2.13.Final to 4.2.18.Final + io.netty.netty transport native kqueue from 4.2.13.Final to 4.2.18.Final + io.netty.netty transport native unix common from 4.2.13.Final to 4.2.18.Final + org.postgresql.postgresql from 42.7.11 to 42.7.12 Added Java libraries: + com.fasterxml.jackson.datatype.jackson datatype guava 2.18.9 + com.fasterxml.jackson.datatype.jackson datatype jdk8 2.18.9 + org.glassfish.hk2.external.jakarta.inject 2.6.1 + org.jspecify.jspecify 1.0.0 Removed Java libraries: + org.checkerframework.checker qual version 3.43.0 Bug fixes Operating system security updates.",
+  "plain_summary": "Library and environment updates Updated Java from Zulu21.52+203 CA to Zulu21.54+201 CA. Updated Java libraries: + com.databricks.databricks sdk java from 0.53.0 to 0.141.0 + com.github.ben manes.caffeine.caffeine from 2.9.3 to 3.2.4 +…",
+  "capabilities": [
+    {
+      "title": "com.databricks.databricks-sdk-java from 0.53.0 to 0.141.0",
+      "desc": "com.databricks.databricks-sdk-java from 0.53.0 to 0.141.0"
+    },
+    {
+      "title": "com.github.ben-manes.caffeine.caffeine from 2.9.3 to 3.2.4",
+      "desc": "com.github.ben-manes.caffeine.caffeine from 2.9.3 to 3.2.4"
+    },
+    {
+      "title": "com.google.errorprone.errorproneannotations from 2.47.0 to 2.49.0",
+      "desc": "com.google.errorprone.errorproneannotations from 2.47.0 to 2.49.0"
+    },
+    {
+      "title": "io.delta.delta-sharing-client2.13 from 1.4.0 to 1.5.0",
+      "desc": "io.delta.delta-sharing-client2.13 from 1.4.0 to 1.5.0"
+    }
+  ],
+  "prerequisites": [],
+  "use_cases": [],
+  "limitations": [],
+  "architecture": [
+    "Databricks Platform",
+    "Platform"
+  ],
+  "steps": [],
+  "key_takeaway": "Library and environment updates Updated Java from Zulu21.52+203 CA to Zulu21.54+201 CA.",
+  "note_id": "2026-12-07-databricks-runtime-19-december-7-2026",
+  "category": "platform"
+}

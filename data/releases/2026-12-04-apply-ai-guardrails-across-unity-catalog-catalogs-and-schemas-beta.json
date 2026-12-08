@@ -1,0 +1,25 @@
+{
+  "id": "2026-12-04-apply-ai-guardrails-across-unity-catalog-catalogs-and-schemas-beta",
+  "title": "Apply AI guardrails across Unity Catalog catalogs and schemas (Beta)",
+  "date": "2026-12-04",
+  "url": "https://docs.databricks.com/aws/en/release-notes/product/2026/december#apply-ai-guardrails-across-unity-catalog-catalogs-and-schemas-beta",
+  "cloud": "aws",
+  "category": "platform",
+  "body": "AI guardrails on Unity Gateway model services, model provider services, and MCP services are Unity Catalog attribute-based access control (ABAC) policies. You can attach one guardrail to a catalog, schema, metastore, or single service to cover every service of its type in that scope, choose the principals it checks, and manage it with the UI or the REST API. Guardrails attached to a single service before this release are read-only legacy guardrails, which Databricks enforces. To use guardrails, a workspace admin turns on the **Unity Gateway Service Policies** preview. See [Before you begin](/aws/en/data-governance/unity-catalog/service-policies#before-you-begin) and [Create and manage guardrails](/aws/en/data-governance/unity-catalog/service-policies/manage-guardrails). To migrate legacy guardrails with Genie Code or manually, see [Migrate legacy guardrails](/aws/en/data-governance/unity-catalog/service-policies/migrate-legacy-guardrails).",
+  "ref_links": [
+    {
+      "text": "Before you begin",
+      "url": "https://docs.databricks.com/aws/en/data-governance/unity-catalog/service-policies#before-you-begin"
+    },
+    {
+      "text": "Create and manage guardrails",
+      "url": "https://docs.databricks.com/aws/en/data-governance/unity-catalog/service-policies/manage-guardrails"
+    },
+    {
+      "text": "Migrate legacy guardrails",
+      "url": "https://docs.databricks.com/aws/en/data-governance/unity-catalog/service-policies/migrate-legacy-guardrails"
+    }
+  ],
+  "source": "rss",
+  "fetched_at": "2026-12-08T19:25:55.775776Z"
+}

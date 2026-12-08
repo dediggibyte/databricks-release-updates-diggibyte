@@ -1,0 +1,17 @@
+{
+  "id": "2026-12-08-agent-memory-history",
+  "title": "Agent Memory History",
+  "date": "2026-12-08",
+  "url": "https://docs.databricks.com/aws/en/release-notes/product/2026/december#agent-memory-history",
+  "cloud": "aws",
+  "category": "platform",
+  "body": "You can trace a change to an agent memory entry back to the agent session, API request, or memory pipeline run that made it, and compare the entry's recorded versions. Use the REST API or the Agent Bricks CLI to list and inspect changes. Memory history records new memories written to managed memory stores created after December 8, 2026. See [Memory history](/aws/en/agents/agent-memory/memory-history).",
+  "ref_links": [
+    {
+      "text": "Memory history",
+      "url": "https://docs.databricks.com/aws/en/agents/agent-memory/memory-history"
+    }
+  ],
+  "source": "rss",
+  "fetched_at": "2026-12-08T19:25:55.760171Z"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "2026-12-02-genie-code-agentic-capabilities-are-available-with-databricks-hosted-models",
+  "title": "Genie Code agentic capabilities are available with Databricks-hosted models",
+  "date": "2026-12-02",
+  "url": "https://docs.databricks.com/aws/en/release-notes/product/2026/december#genie-code-agentic-capabilities-are-available-with-databricks-hosted-models",
+  "cloud": "aws",
+  "category": "platform",
+  "body": "When [partner-powered AI features](/aws/en/databricks-ai/partner-powered) are disabled, Genie Code now uses a Databricks-hosted model for its agentic capabilities, replacing the chat-only experience. This change is rolling out gradually. See [Requirements](/aws/en/genie-code#requirements).",
+  "ref_links": [
+    {
+      "text": "partner-powered AI features",
+      "url": "https://docs.databricks.com/aws/en/databricks-ai/partner-powered"
+    },
+    {
+      "text": "Requirements",
+      "url": "https://docs.databricks.com/aws/en/genie-code#requirements"
+    }
+  ],
+  "source": "rss",
+  "fetched_at": "2026-12-08T19:25:55.789441Z"
+}

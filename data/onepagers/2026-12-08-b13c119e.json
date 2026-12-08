@@ -1,0 +1,24 @@
+{
+  "product": "ABAC on views will soon be enabled by default for workspaces with the…",
+  "tagline": "Starting January 8, 2027, attribute based access control (ABAC) row filters and column masks on views will be enabled by default for workspaces with the compliance security profile enabled.",
+  "updated": "Dec 8, 2026",
+  "status_label": "Update",
+  "status": "changed",
+  "docs_url": "https://docs.databricks.com/aws/en/data-governance/unity-catalog/abac",
+  "source_url": "https://docs.databricks.com/aws/en/release-notes/whats-coming#abac-on-views-will-soon-be-enabled-by-default-for-workspaces-with-the-compliance-security-profile-enabled",
+  "what_it_does": "Starting January 8, 2027, attribute based access control (ABAC) row filters and column masks on views will be enabled by default for workspaces with the compliance security profile enabled. Use ABAC policies to control access to sensitive data exposed through views, in addition to tables. This feature requires Databricks Runtime 19 or above.",
+  "why_it_matters": "Starting January 8, 2027, attribute based access control (ABAC) row filters and column masks on views will be enabled by default for workspaces with the compliance security profile enabled.",
+  "plain_summary": "Starting January 8, 2027, attribute based access control (ABAC) row filters and column masks on views will be enabled by default for workspaces with the compliance security profile enabled. Use ABAC policies to control access to sensitive data exposed…",
+  "capabilities": [],
+  "prerequisites": [],
+  "use_cases": [],
+  "limitations": [],
+  "architecture": [
+    "Databricks Platform",
+    "Platform"
+  ],
+  "steps": [],
+  "key_takeaway": "Starting January 8, 2027, attribute based access control (ABAC) row filters and column masks on views will be enabled by default for workspaces with the compliance security profile enabled.",
+  "note_id": "2026-12-08-b13c119e",
+  "category": "platform"
+}

@@ -1,0 +1,24 @@
+{
+  "product": "Kafka-compatible APIs for Zerobus Ingest are now generally available",
+  "tagline": "The Kafka compatible producer APIs for Zerobus Ingest in Lakeflow Connect are now generally available.",
+  "updated": "Dec 3, 2026",
+  "status_label": "GA",
+  "status": "ga",
+  "docs_url": "https://docs.databricks.com/aws/en/ingestion/zerobus-kafka",
+  "source_url": "https://docs.databricks.com/aws/en/release-notes/product/2026/december#kafka-compatible-apis-for-zerobus-ingest-are-now-generally-available",
+  "what_it_does": "The Kafka compatible producer APIs for Zerobus Ingest in Lakeflow Connect are now generally available. You can use any Apache Kafka producer client to ingest records into Unity Catalog Delta tables. Zerobus Ingest offers Kafka compatible producer APIs that let you ingest using any Apache Kafka producer client without a Databricks SDK.",
+  "why_it_matters": "Zerobus Ingest scales horizontally to handle incoming load.",
+  "plain_summary": "The Kafka compatible producer APIs for Zerobus Ingest in Lakeflow Connect are now generally available. You can use any Apache Kafka producer client to ingest records into Unity Catalog Delta tables.",
+  "capabilities": [],
+  "prerequisites": [],
+  "use_cases": [],
+  "limitations": [],
+  "architecture": [
+    "Databricks Platform",
+    "Platform"
+  ],
+  "steps": [],
+  "key_takeaway": "The Kafka compatible producer APIs for Zerobus Ingest in Lakeflow Connect are now generally available.",
+  "note_id": "2026-12-03-kafka-compatible-apis-for-zerobus-ingest-are-now-generally-available",
+  "category": "platform"
+}

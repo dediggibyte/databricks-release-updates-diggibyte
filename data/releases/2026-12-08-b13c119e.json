@@ -1,0 +1,25 @@
+{
+  "id": "2026-12-08-b13c119e",
+  "title": "ABAC on views will soon be enabled by default for workspaces with the compliance security profile enabled",
+  "date": "2026-12-08",
+  "url": "https://docs.databricks.com/aws/en/release-notes/whats-coming#abac-on-views-will-soon-be-enabled-by-default-for-workspaces-with-the-compliance-security-profile-enabled",
+  "cloud": "aws",
+  "category": "platform",
+  "body": "Starting January 8, 2027, attribute-based access control (ABAC) row filters and column masks on views will be enabled by default for workspaces with the [compliance security profile](/aws/en/security/privacy/security-profile) enabled. Use ABAC policies to control access to sensitive data exposed through views, in addition to tables. This feature requires Databricks Runtime 19 or above.\n\nUntil then, a workspace admin can enable the **ABAC on Views** preview from the **Previews** page in the workspace settings. See  [Manage workspace-level previews](/aws/en/admin/workspace-settings/manage-previews#workspace).\n\nDatabricks recommends also enabling the **CREATE OR REPLACE VIEW preserves grants, tags and comments** preview so that replacing a view preserves its governed tags and policies.\n\nSee [Attribute-based access control in Unity Catalog](/aws/en/data-governance/unity-catalog/abac).",
+  "ref_links": [
+    {
+      "text": "compliance security profile",
+      "url": "https://docs.databricks.com/aws/en/security/privacy/security-profile"
+    },
+    {
+      "text": "Manage workspace-level previews",
+      "url": "https://docs.databricks.com/aws/en/admin/workspace-settings/manage-previews#workspace"
+    },
+    {
+      "text": "Attribute-based access control in Unity Catalog",
+      "url": "https://docs.databricks.com/aws/en/data-governance/unity-catalog/abac"
+    }
+  ],
+  "source": "rss",
+  "fetched_at": "2026-12-08T19:25:55.763312Z"
+}

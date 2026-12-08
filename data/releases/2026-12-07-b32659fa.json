@@ -1,0 +1,25 @@
+{
+  "id": "2026-12-07-b32659fa",
+  "title": "AWS Secrets Manager support in Unity Catalog will be enabled by default for workspaces with the compliance security profile",
+  "date": "2026-12-07",
+  "url": "https://docs.databricks.com/aws/en/release-notes/whats-coming#aws-secrets-manager-support-in-unity-catalog-will-be-enabled-by-default-for-workspaces-with-the-compliance-security-profile",
+  "cloud": "aws",
+  "category": "platform",
+  "body": "Starting January 7, 2027, Unity Catalog support for AWS Secrets Manager will be enabled by default for workspaces with the [compliance security profile](/aws/en/security/privacy/security-profile) enabled. Reference secrets from AWS Secrets Manager in connections, notebooks, jobs, and more across workspaces with centralized governance. Unity Catalog stores only secret names and metadata with the current value read at runtime.\n\nWorkspace admins can enable the feature early from the [Previews page](/aws/en/admin/workspace-settings/manage-previews). See [AWS Secrets Manager secrets in Unity Catalog](/aws/en/security/secrets/external-secrets).",
+  "ref_links": [
+    {
+      "text": "compliance security profile",
+      "url": "https://docs.databricks.com/aws/en/security/privacy/security-profile"
+    },
+    {
+      "text": "Previews page",
+      "url": "https://docs.databricks.com/aws/en/admin/workspace-settings/manage-previews"
+    },
+    {
+      "text": "AWS Secrets Manager secrets in Unity Catalog",
+      "url": "https://docs.databricks.com/aws/en/security/secrets/external-secrets"
+    }
+  ],
+  "source": "rss",
+  "fetched_at": "2026-12-08T19:25:55.773261Z"
+}

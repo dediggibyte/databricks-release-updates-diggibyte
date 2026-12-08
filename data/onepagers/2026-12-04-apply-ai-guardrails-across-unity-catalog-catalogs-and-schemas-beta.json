@@ -1,0 +1,24 @@
+{
+  "product": "Apply AI guardrails across Unity Catalog catalogs and schemas (Beta)",
+  "tagline": "AI guardrails on Unity Gateway model services, model provider services, and MCP services are Unity Catalog attribute based access control (ABAC) policies.",
+  "updated": "Dec 4, 2026",
+  "status_label": "Beta",
+  "status": "beta",
+  "docs_url": "https://docs.databricks.com/aws/en/data-governance/unity-catalog/service-policies/migrate-legacy-guardrails",
+  "source_url": "https://docs.databricks.com/aws/en/release-notes/product/2026/december#apply-ai-guardrails-across-unity-catalog-catalogs-and-schemas-beta",
+  "what_it_does": "AI guardrails on Unity Gateway model services, model provider services, and MCP services are Unity Catalog attribute based access control (ABAC) policies. You can attach one guardrail to a catalog, schema, metastore, or single service to cover every service of its type in that scope, choose the principals it checks, and manage it with the UI or the REST API. Guardrails attached to a single service before this release are read only legacy guardrails, which Databricks enforces.",
+  "why_it_matters": "The following request replaces a legacy Sensitive Data Detection guardrail that blocks US Social Security numbers and credit card numbers in requests to the model service main.default.team chat: Bash databricks api post /api/2.1/unity catalog/policies json '{ \"name\": \"block ssn and cards\", \"comment\": \"Replaces the legacy guardrail on main.default.team chat\", \"on securable type\": \"MODEL SERVICE\", \"on securable fullname\": \"main.default.team chat\", \"for securable type\": \"MODEL SERVICE\", \"policy type\": \"POLICY TYPE SERVICE\", \"to principals\": [\"account users\"], \"service\": { \"builtin\": { \"sensitive data\": { \"classifiers\": [ { \"classifier name\": \"classifiers/system.data classification.us ssn\" }, { \"classifier name\": \"classifiers/system.data classification.credit card\" } ], \"action\": \"BLOCK\" } }, \"phases\": [\"PRE CALL\"], \"mode\": \"ENFORCE\", \"rank\": 10 } }' To test the guardrail first, set mode to LOG, then change it to ENFORCE.",
+  "plain_summary": "AI guardrails on Unity Gateway model services, model provider services, and MCP services are Unity Catalog attribute based access control (ABAC) policies. You can attach one guardrail to a catalog, schema, metastore, or single service to cover every service…",
+  "capabilities": [],
+  "prerequisites": [],
+  "use_cases": [],
+  "limitations": [],
+  "architecture": [
+    "Databricks Platform",
+    "Platform"
+  ],
+  "steps": [],
+  "key_takeaway": "AI guardrails on Unity Gateway model services, model provider services, and MCP services are Unity Catalog attribute based access control (ABAC) policies.",
+  "note_id": "2026-12-04-apply-ai-guardrails-across-unity-catalog-catalogs-and-schemas-beta",
+  "category": "platform"
+}

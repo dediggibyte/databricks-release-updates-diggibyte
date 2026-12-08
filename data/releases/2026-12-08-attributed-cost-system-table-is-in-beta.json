@@ -1,0 +1,21 @@
+{
+  "id": "2026-12-08-attributed-cost-system-table-is-in-beta",
+  "title": "Attributed cost system table is in Beta",
+  "date": "2026-12-08",
+  "url": "https://docs.databricks.com/aws/en/release-notes/product/2026/december#attributed-cost-system-table-is-in-beta",
+  "cloud": "aws",
+  "category": "platform",
+  "body": "The attributed cost system table (`system.billing.attributed_cost`) is in [Beta](/aws/en/release-notes/release-types). When many workloads share one billed resource, the bill alone can't tell you what each workload cost. This table estimates each workload's share, so you can identify cost drivers and charge back or show back shared costs.\n\nDuring Beta, the table includes only SQL warehouse queries. Each query gets its estimated share of the warehouse's usage, in DBUs and in dollars at list price, along with who ran it and the dashboard, job, notebook, alert, or Genie space it ran from.\n\nSee [Attributed cost system table reference](/aws/en/admin/system-tables/attributed-cost).",
+  "ref_links": [
+    {
+      "text": "Beta",
+      "url": "https://docs.databricks.com/aws/en/release-notes/release-types"
+    },
+    {
+      "text": "Attributed cost system table reference",
+      "url": "https://docs.databricks.com/aws/en/admin/system-tables/attributed-cost"
+    }
+  ],
+  "source": "rss",
+  "fetched_at": "2026-12-08T19:25:55.760912Z"
+}

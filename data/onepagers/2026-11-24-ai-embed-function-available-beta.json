@@ -1,0 +1,37 @@
+{
+  "product": "ai_embed function available (Beta)",
+  "tagline": "The ai embed() SQL function creates a vector embedding for each input text using a Model Serving embedding endpoint you choose, such as a Databricks hosted foundation model or a custom model serving…",
+  "updated": "Nov 24, 2026",
+  "status_label": "Beta",
+  "status": "beta",
+  "docs_url": "https://docs.databricks.com/aws/en/sql/language-manual/functions/ai_embed",
+  "source_url": "https://docs.databricks.com/aws/en/release-notes/product/2026/november#ai_embed-function-available-beta",
+  "what_it_does": "The ai embed() SQL function creates a vector embedding for each input text using a Model Serving embedding endpoint you choose, such as a Databricks hosted foundation model or a custom model serving endpoint. Use ai embed to generate embeddings for semantic search, vector indexing, and retrieval augmented generation (RAG) pipelines. This feature is in Beta.",
+  "why_it_matters": "Data security Your document data is processed within the Databricks security perimeter.",
+  "plain_summary": "The ai embed() SQL function creates a vector embedding for each input text using a Model Serving embedding endpoint you choose, such as a Databricks hosted foundation model or a custom model serving endpoint. Use ai embed to generate embeddings for semantic…",
+  "capabilities": [
+    {
+      "title": "databricks-gte-large-en: 1024 output dimensions (fixed)",
+      "desc": "databricks-gte-large-en: 1024 output dimensions (fixed)."
+    },
+    {
+      "title": "databricks-qwen3-embedding-0-6b: Supports output dimensions 32",
+      "desc": "databricks-qwen3-embedding-0-6b: Supports output dimensions 32, 64, 128, 256, 512, and 1024. See Alibaba Cloud…"
+    },
+    {
+      "title": "Check the model provider's documentation",
+      "desc": "Check the model provider's documentation for supported output dimensions and the inputtype parameter. Provisioned throughput…"
+    }
+  ],
+  "prerequisites": [],
+  "use_cases": [],
+  "limitations": [],
+  "architecture": [
+    "Databricks Platform",
+    "Platform"
+  ],
+  "steps": [],
+  "key_takeaway": "The ai embed() SQL function creates a vector embedding for each input text using a Model Serving embedding endpoint you choose, such as a Databricks hosted foundation model or a custom model serving…",
+  "note_id": "2026-11-24-ai-embed-function-available-beta",
+  "category": "platform"
+}

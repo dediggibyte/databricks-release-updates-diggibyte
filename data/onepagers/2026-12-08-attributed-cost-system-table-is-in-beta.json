@@ -1,0 +1,24 @@
+{
+  "product": "Attributed cost system table is in Beta",
+  "tagline": "The attributed cost system table (system.billing.attributed cost) is in Beta.",
+  "updated": "Dec 8, 2026",
+  "status_label": "Beta",
+  "status": "beta",
+  "docs_url": "https://docs.databricks.com/aws/en/admin/system-tables/attributed-cost",
+  "source_url": "https://docs.databricks.com/aws/en/release-notes/product/2026/december#attributed-cost-system-table-is-in-beta",
+  "what_it_does": "The attributed cost system table (system.billing.attributed cost) is in Beta. When many workloads share one billed resource, the bill alone can't tell you what each workload cost. This table estimates each workload's share, so you can identify cost drivers and charge back or show back shared costs.",
+  "why_it_matters": "The attributed cost system table (system.billing.attributed cost) is in Beta.",
+  "plain_summary": "The attributed cost system table (system.billing.attributed cost) is in Beta. When many workloads share one billed resource, the bill alone can't tell you what each workload cost.",
+  "capabilities": [],
+  "prerequisites": [],
+  "use_cases": [],
+  "limitations": [],
+  "architecture": [
+    "Databricks Platform",
+    "Platform"
+  ],
+  "steps": [],
+  "key_takeaway": "The attributed cost system table (system.billing.attributed cost) is in Beta.",
+  "note_id": "2026-12-08-attributed-cost-system-table-is-in-beta",
+  "category": "platform"
+}

@@ -1,0 +1,24 @@
+{
+  "product": "ABAC on views is generally available",
+  "tagline": "Attribute based access control (ABAC) row filters and column masks on views are now generally available.",
+  "updated": "Dec 8, 2026",
+  "status_label": "GA",
+  "status": "ga",
+  "docs_url": "https://docs.databricks.com/aws/en/data-governance/unity-catalog/abac",
+  "source_url": "https://docs.databricks.com/aws/en/release-notes/product/2026/december#abac-on-views-is-generally-available",
+  "what_it_does": "Attribute based access control (ABAC) row filters and column masks on views are now generally available. Use ABAC policies to control access to sensitive data exposed through views, in addition to tables. This feature requires Databricks Runtime 19 or above.",
+  "why_it_matters": "If it isn't enabled for your workspace, a workspace admin can enable the ABAC on Views preview from the Previews page, and the CREATE OR REPLACE VIEW preserves grants, tags and comments preview so that CREATE OR REPLACE VIEW keeps the governed tags and policies on your views.",
+  "plain_summary": "Attribute based access control (ABAC) row filters and column masks on views are now generally available. Use ABAC policies to control access to sensitive data exposed through views, in addition to tables.",
+  "capabilities": [],
+  "prerequisites": [],
+  "use_cases": [],
+  "limitations": [],
+  "architecture": [
+    "Databricks Platform",
+    "Platform"
+  ],
+  "steps": [],
+  "key_takeaway": "Attribute based access control (ABAC) row filters and column masks on views are now generally available.",
+  "note_id": "2026-12-08-abac-on-views-is-generally-available",
+  "category": "platform"
+}

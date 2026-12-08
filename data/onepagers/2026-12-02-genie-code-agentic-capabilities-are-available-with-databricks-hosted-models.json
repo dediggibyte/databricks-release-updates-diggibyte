@@ -1,0 +1,41 @@
+{
+  "product": "Genie Code agentic capabilities are available with Databricks-hosted models",
+  "tagline": "When partner powered AI features are disabled, Genie Code now uses a Databricks hosted model for its agentic capabilities, replacing the chat only experience.",
+  "updated": "Dec 2, 2026",
+  "status_label": "Update",
+  "status": "changed",
+  "docs_url": "https://docs.databricks.com/aws/en/genie-code#requirements",
+  "source_url": "https://docs.databricks.com/aws/en/release-notes/product/2026/december#genie-code-agentic-capabilities-are-available-with-databricks-hosted-models",
+  "what_it_does": "When partner powered AI features are disabled, Genie Code now uses a Databricks hosted model for its agentic capabilities, replacing the chat only experience. This change is rolling out gradually. Genie Code is the AI coding and data assistant for developers and technical practitioners in the Databricks workspace.",
+  "why_it_matters": "Account administrators can manage budgets and cost controls for Genie.",
+  "plain_summary": "When partner powered AI features are disabled, Genie Code now uses a Databricks hosted model for its agentic capabilities, replacing the chat only experience. This change is rolling out gradually.",
+  "capabilities": [
+    {
+      "title": "Navigate Genie Code",
+      "desc": "Navigate Genie Code"
+    },
+    {
+      "title": "Open Genie Code and work",
+      "desc": "Open Genie Code and work in the chat pane, the full page command center, settings, and chats."
+    },
+    {
+      "title": "Features and capabilities",
+      "desc": "Features and capabilities"
+    },
+    {
+      "title": "See how Genie Code helps",
+      "desc": "See how Genie Code helps with code, answers questions from documentation, and works across notebooks, pipelines, dashboards, and…"
+    }
+  ],
+  "prerequisites": [],
+  "use_cases": [],
+  "limitations": [],
+  "architecture": [
+    "Databricks Platform",
+    "Platform"
+  ],
+  "steps": [],
+  "key_takeaway": "When partner powered AI features are disabled, Genie Code now uses a Databricks hosted model for its agentic capabilities, replacing the chat only experience.",
+  "note_id": "2026-12-02-genie-code-agentic-capabilities-are-available-with-databricks-hosted-models",
+  "category": "platform"
+}
