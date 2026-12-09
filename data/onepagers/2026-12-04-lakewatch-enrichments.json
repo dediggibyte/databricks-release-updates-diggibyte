@@ -1,0 +1,24 @@
+{
+  "product": "Lakewatch enrichments",
+  "tagline": "Lakewatch now supports enrichments, which add reference data to security events, such as an account's department or the network that an IP address belongs to.",
+  "updated": "Dec 4, 2026",
+  "status_label": "Update",
+  "status": "changed",
+  "docs_url": "https://docs.databricks.com/aws/en/lakewatch/enrichments",
+  "source_url": "https://docs.databricks.com/aws/en/release-notes/lakewatch#lakewatch-enrichments",
+  "what_it_does": "Lakewatch now supports enrichments, which add reference data to security events, such as an account's department or the network that an IP address belongs to. Create an enrichment from an existing Unity Catalog table, then call system.lakewatch.lookup in a Lakewatch query or scheduled detection rule to return the matching row by exact value or by classless inter domain routing (CIDR) range. Beta Lakewatch is in Beta.",
+  "why_it_matters": "Lakewatch now supports enrichments, which add reference data to security events, such as an account's department or the network that an IP address belongs to.",
+  "plain_summary": "Lakewatch now supports enrichments, which add reference data to security events, such as an account's department or the network that an IP address belongs to. Create an enrichment from an existing Unity Catalog table, then call system.lakewatch.lookup in a…",
+  "capabilities": [],
+  "prerequisites": [],
+  "use_cases": [],
+  "limitations": [],
+  "architecture": [
+    "Databricks Platform",
+    "Platform"
+  ],
+  "steps": [],
+  "key_takeaway": "Lakewatch now supports enrichments, which add reference data to security events, such as an account's department or the network that an IP address belongs to.",
+  "note_id": "2026-12-04-lakewatch-enrichments",
+  "category": "platform"
+}

@@ -1,0 +1,17 @@
+{
+  "id": "2026-12-04-query-the-cost-of-your-usage-with-the-cost-system-table-beta",
+  "title": "Query the cost of your usage with the cost system table (Beta)",
+  "date": "2026-12-04",
+  "url": "https://docs.databricks.com/aws/en/release-notes/product/2026/december#query-the-cost-of-your-usage-with-the-cost-system-table-beta",
+  "cloud": "aws",
+  "category": "platform",
+  "body": "You can now query the cost system table (`system.billing.cost`), which shows the pre-computed cost of your account's usage in US dollars, including add-on charges. See [Cost system table reference](/aws/en/admin/system-tables/cost).\n\nThe table also shows the discounts that apply to your usage and the effective cost after discounts.",
+  "ref_links": [
+    {
+      "text": "Cost system table reference",
+      "url": "https://docs.databricks.com/aws/en/admin/system-tables/cost"
+    }
+  ],
+  "source": "rss",
+  "fetched_at": "2026-12-09T22:15:10.288934Z"
+}

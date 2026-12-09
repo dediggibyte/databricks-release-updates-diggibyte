@@ -1,0 +1,17 @@
+{
+  "id": "2026-12-09-account-level-urls-for-your-databricks-account-public-preview",
+  "title": "Account-level URLs for your Databricks account (Public Preview)",
+  "date": "2026-12-09",
+  "url": "https://docs.databricks.com/aws/en/release-notes/product/2026/december#account-level-urls-for-your-databricks-account-public-preview",
+  "cloud": "aws",
+  "category": "platform",
+  "body": "Databricks is provisioning a system-generated account-level URL for each account, with the same functionality as a custom URL. Databricks isn't provisioning new custom URLs, and enabled custom URLs continue to work. See [Give your Databricks account a custom URL](/aws/en/admin/account-settings/custom-url).",
+  "ref_links": [
+    {
+      "text": "Give your Databricks account a custom URL",
+      "url": "https://docs.databricks.com/aws/en/admin/account-settings/custom-url"
+    }
+  ],
+  "source": "rss",
+  "fetched_at": "2026-12-09T22:15:10.267194Z"
+}

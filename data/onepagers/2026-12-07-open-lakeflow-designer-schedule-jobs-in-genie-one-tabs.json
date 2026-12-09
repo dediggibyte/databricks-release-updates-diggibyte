@@ -1,0 +1,29 @@
+{
+  "product": "Open Lakeflow Designer schedule jobs in Genie One tabs",
+  "tagline": "When a Lakeflow Designer file is open in Genie One, job and run links from Schedule open in tabs beside the file.",
+  "updated": "Dec 7, 2026",
+  "status_label": "Update",
+  "status": "changed",
+  "docs_url": "https://docs.databricks.com/aws/en/designer/production#schedule",
+  "source_url": "https://docs.databricks.com/aws/en/release-notes/product/2026/december#open-lakeflow-designer-schedule-jobs-in-genie-one-tabs",
+  "what_it_does": "When a Lakeflow Designer file is open in Genie One, job and run links from Schedule open in tabs beside the file. Every visual data prep file you build in Lakeflow Designer is backed by production ready code and stored as a notebook named <name .designer.ipynb. You can move it to production with the same tools you use for other Databricks code: store it in Git, run it as a job, and deploy it with Declarative Automation Bundles.",
+  "why_it_matters": "Reduces operational overhead and unlocks new capabilities for data teams on Databricks.",
+  "plain_summary": "When a Lakeflow Designer file is open in Genie One, job and run links from Schedule open in tabs beside the file.",
+  "capabilities": [
+    {
+      "title": "taskkey: runvisualdataprep",
+      "desc": "taskkey: runvisualdataprep"
+    }
+  ],
+  "prerequisites": [],
+  "use_cases": [],
+  "limitations": [],
+  "architecture": [
+    "Databricks Platform",
+    "Platform"
+  ],
+  "steps": [],
+  "key_takeaway": "When a Lakeflow Designer file is open in Genie One, job and run links from Schedule open in tabs beside the file.",
+  "note_id": "2026-12-07-open-lakeflow-designer-schedule-jobs-in-genie-one-tabs",
+  "category": "platform"
+}

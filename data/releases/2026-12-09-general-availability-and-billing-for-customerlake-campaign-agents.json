@@ -1,0 +1,21 @@
+{
+  "id": "2026-12-09-general-availability-and-billing-for-customerlake-campaign-agents",
+  "title": "General availability and billing for CustomerLake Campaign Agents",
+  "date": "2026-12-09",
+  "url": "https://docs.databricks.com/aws/en/release-notes/whats-coming#general-availability-and-billing-for-customerlake-campaign-agents",
+  "cloud": "aws",
+  "category": "platform",
+  "body": "CustomerLake Campaign Agents will be generally available on January 11, 2027. With CustomerLake Campaign Agents, data and marketing teams build customer audiences from data governed by Unity Catalog and deliver those audiences to the advertising and marketing platforms where campaigns run. See [CustomerLake overview](/aws/en/custmrlke/overview).\n\nBilling for CustomerLake Campaign Agents usage begins on January 11, 2027.\n\nFor rates, see [CustomerLake pricing](https://www.databricks.com/product/pricing/customerlake).",
+  "ref_links": [
+    {
+      "text": "CustomerLake overview",
+      "url": "https://docs.databricks.com/aws/en/custmrlke/overview"
+    },
+    {
+      "text": "CustomerLake pricing",
+      "url": "https://www.databricks.com/product/pricing/customerlake"
+    }
+  ],
+  "source": "rss",
+  "fetched_at": "2026-12-09T22:15:10.267988Z"
+}

@@ -1,0 +1,24 @@
+{
+  "product": "Query the cost of your usage with the cost system table (Beta)",
+  "tagline": "You can now query the cost system table (system.billing.cost), which shows the pre computed cost of your account's usage in US dollars, including add on charges.",
+  "updated": "Dec 4, 2026",
+  "status_label": "Beta",
+  "status": "beta",
+  "docs_url": "https://docs.databricks.com/aws/en/admin/system-tables/cost",
+  "source_url": "https://docs.databricks.com/aws/en/release-notes/product/2026/december#query-the-cost-of-your-usage-with-the-cost-system-table-beta",
+  "what_it_does": "You can now query the cost system table (system.billing.cost), which shows the pre computed cost of your account's usage in US dollars, including add on charges. The table also shows the discounts that apply to your usage and the effective cost after discounts. Beta This system table is in Beta.",
+  "why_it_matters": "You can now query the cost system table (system.billing.cost), which shows the pre computed cost of your account's usage in US dollars, including add on charges.",
+  "plain_summary": "You can now query the cost system table (system.billing.cost), which shows the pre computed cost of your account's usage in US dollars, including add on charges. The table also shows the discounts that apply to your usage and the effective cost after…",
+  "capabilities": [],
+  "prerequisites": [],
+  "use_cases": [],
+  "limitations": [],
+  "architecture": [
+    "Databricks Platform",
+    "Platform"
+  ],
+  "steps": [],
+  "key_takeaway": "You can now query the cost system table (system.billing.cost), which shows the pre computed cost of your account's usage in US dollars, including add on charges.",
+  "note_id": "2026-12-04-query-the-cost-of-your-usage-with-the-cost-system-table-beta",
+  "category": "platform"
+}

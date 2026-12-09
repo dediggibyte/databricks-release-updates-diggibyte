@@ -1,0 +1,17 @@
+{
+  "id": "2026-12-08-publishing-metric-views-to-power-bi-is-generally-available",
+  "title": "Publishing metric views to Power BI is generally available",
+  "date": "2026-12-08",
+  "url": "https://docs.databricks.com/aws/en/release-notes/product/2026/december#publishing-metric-views-to-power-bi-is-generally-available",
+  "cloud": "aws",
+  "category": "platform",
+  "body": "You can now publish Unity Catalog metric views to Power BI as semantic models that query the metric view directly, with eligible measures converted to Data Analysis Expressions (DAX). See [Connect metric views to Power BI](/aws/en/partners/bi/power-bi/publish-metric-views).",
+  "ref_links": [
+    {
+      "text": "Connect metric views to Power BI",
+      "url": "https://docs.databricks.com/aws/en/partners/bi/power-bi/publish-metric-views"
+    }
+  ],
+  "source": "rss",
+  "fetched_at": "2026-12-09T22:15:10.272309Z"
+}

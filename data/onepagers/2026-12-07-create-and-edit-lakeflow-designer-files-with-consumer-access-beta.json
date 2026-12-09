@@ -1,0 +1,24 @@
+{
+  "product": "Create and edit Lakeflow Designer files with consumer access (Beta)",
+  "tagline": "Users with consumer access can create and edit Lakeflow Designer files when a workspace admin turns on the Expanded Consumer Entitlement Policy For Workspace preview.",
+  "updated": "Dec 7, 2026",
+  "status_label": "Beta",
+  "status": "beta",
+  "docs_url": "https://docs.databricks.com/aws/en/designer/what-is-lakeflow-designer#consumer-access",
+  "source_url": "https://docs.databricks.com/aws/en/release-notes/product/2026/december#create-and-edit-lakeflow-designer-files-with-consumer-access-beta",
+  "what_it_does": "Users with consumer access can create and edit Lakeflow Designer files when a workspace admin turns on the Expanded Consumer Entitlement Policy For Workspace preview. This feature is in Beta. Existing file, compute, and data permissions still apply.",
+  "why_it_matters": "Reduces operational overhead and unlocks new capabilities for data teams on Databricks.",
+  "plain_summary": "Users with consumer access can create and edit Lakeflow Designer files when a workspace admin turns on the Expanded Consumer Entitlement Policy For Workspace preview. This feature is in Beta.",
+  "capabilities": [],
+  "prerequisites": [],
+  "use_cases": [],
+  "limitations": [],
+  "architecture": [
+    "Databricks Platform",
+    "Platform"
+  ],
+  "steps": [],
+  "key_takeaway": "Users with consumer access can create and edit Lakeflow Designer files when a workspace admin turns on the Expanded Consumer Entitlement Policy For Workspace preview.",
+  "note_id": "2026-12-07-create-and-edit-lakeflow-designer-files-with-consumer-access-beta",
+  "category": "platform"
+}

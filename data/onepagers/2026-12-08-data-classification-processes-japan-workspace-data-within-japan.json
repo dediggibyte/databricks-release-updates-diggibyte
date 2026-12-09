@@ -1,0 +1,24 @@
+{
+  "product": "Data Classification processes Japan workspace data within Japan",
+  "tagline": "Data Classification now processes data from workspaces in Japan within Japan, so you can use it with cross Geo processing disabled.",
+  "updated": "Dec 8, 2026",
+  "status_label": "Update",
+  "status": "changed",
+  "docs_url": "https://docs.databricks.com/aws/en/resources/designated-services",
+  "source_url": "https://docs.databricks.com/aws/en/release-notes/data-classification#data-classification-processes-japan-workspace-data-within-japan",
+  "what_it_does": "Data Classification now processes data from workspaces in Japan within Japan, so you can use it with cross Geo processing disabled. This article describes Databricks Designated Services, which are features in Databricks that use Databricks Geos to manage data residency when processing customer content. important If a Designated Service is available in your workspace's Geo, then your content is processed in that Geo.",
+  "why_it_matters": "Reduces operational overhead and unlocks new capabilities for data teams on Databricks.",
+  "plain_summary": "Data Classification now processes data from workspaces in Japan within Japan, so you can use it with cross Geo processing disabled.",
+  "capabilities": [],
+  "prerequisites": [],
+  "use_cases": [],
+  "limitations": [],
+  "architecture": [
+    "Databricks Platform",
+    "Platform"
+  ],
+  "steps": [],
+  "key_takeaway": "Data Classification now processes data from workspaces in Japan within Japan, so you can use it with cross Geo processing disabled.",
+  "note_id": "2026-12-08-data-classification-processes-japan-workspace-data-within-japan",
+  "category": "platform"
+}

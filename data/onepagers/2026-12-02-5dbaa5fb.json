@@ -1,0 +1,24 @@
+{
+  "product": "OAuth M2M authentication for JDBC Unity Catalog connections is now generally…",
+  "tagline": "OAuth machine to machine (M2M) authentication for JDBC Unity Catalog connections is now generally available.",
+  "updated": "Dec 2, 2026",
+  "status_label": "GA",
+  "status": "ga",
+  "docs_url": "https://docs.databricks.com/aws/en/connect/jdbc-connection#authentication-methods",
+  "source_url": "https://docs.databricks.com/aws/en/release-notes/product/2026/december#oauth-m2m-authentication-for-jdbc-unity-catalog-connections-is-now-generally-available",
+  "what_it_does": "OAuth machine to machine (M2M) authentication for JDBC Unity Catalog connections is now generally available. Unity Catalog exchanges the connection's client credentials for a short lived access token and passes only the token to the JDBC driver. Databricks supports connecting to external databases using JDBC.",
+  "why_it_matters": "The JDBC connection is a securable object in Unity Catalog that specifies the JDBC driver, the URL path, and credentials for accessing an external database.",
+  "plain_summary": "OAuth machine to machine (M2M) authentication for JDBC Unity Catalog connections is now generally available. Unity Catalog exchanges the connection's client credentials for a short lived access token and passes only the token to the JDBC driver.",
+  "capabilities": [],
+  "prerequisites": [],
+  "use_cases": [],
+  "limitations": [],
+  "architecture": [
+    "Databricks Platform",
+    "Platform"
+  ],
+  "steps": [],
+  "key_takeaway": "OAuth machine to machine (M2M) authentication for JDBC Unity Catalog connections is now generally available.",
+  "note_id": "2026-12-02-5dbaa5fb",
+  "category": "platform"
+}

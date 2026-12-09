@@ -1,0 +1,41 @@
+{
+  "product": "Publishing metric views to Power BI is generally available",
+  "tagline": "You can now publish Unity Catalog metric views to Power BI as semantic models that query the metric view directly, with eligible measures converted to Data Analysis Expressions (DAX).",
+  "updated": "Dec 8, 2026",
+  "status_label": "GA",
+  "status": "ga",
+  "docs_url": "https://docs.databricks.com/aws/en/partners/bi/power-bi/publish-metric-views",
+  "source_url": "https://docs.databricks.com/aws/en/release-notes/product/2026/december#publishing-metric-views-to-power-bi-is-generally-available",
+  "what_it_does": "You can now publish Unity Catalog metric views to Power BI as semantic models that query the metric view directly, with eligible measures converted to Data Analysis Expressions (DAX). Beta This feature is in Beta. To use it, a workspace admin must turn on Publish Metric Views To Power BI from the Previews page.",
+  "why_it_matters": "Unity Catalog access controls and security policies apply.",
+  "plain_summary": "You can now publish Unity Catalog metric views to Power BI as semantic models that query the metric view directly, with eligible measures converted to Data Analysis Expressions (DAX).",
+  "capabilities": [
+    {
+      "title": "name: storesales",
+      "desc": "name: storesales"
+    },
+    {
+      "title": "name: onlinesales",
+      "desc": "name: onlinesales"
+    },
+    {
+      "title": "name: totalsales",
+      "desc": "name: totalsales"
+    },
+    {
+      "title": "name: unitprice",
+      "desc": "name: unitprice"
+    }
+  ],
+  "prerequisites": [],
+  "use_cases": [],
+  "limitations": [],
+  "architecture": [
+    "Databricks Platform",
+    "Platform"
+  ],
+  "steps": [],
+  "key_takeaway": "You can now publish Unity Catalog metric views to Power BI as semantic models that query the metric view directly, with eligible measures converted to Data Analysis Expressions (DAX).",
+  "note_id": "2026-12-08-publishing-metric-views-to-power-bi-is-generally-available",
+  "category": "platform"
+}

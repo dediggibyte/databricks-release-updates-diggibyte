@@ -1,0 +1,17 @@
+{
+  "id": "2026-12-07-profile-the-full-dataset-in-the-background-in-lakeflow-designer",
+  "title": "Profile the full dataset in the background in Lakeflow Designer",
+  "date": "2026-12-07",
+  "url": "https://docs.databricks.com/aws/en/release-notes/product/2026/december#profile-the-full-dataset-in-the-background-in-lakeflow-designer",
+  "cloud": "aws",
+  "category": "platform",
+  "body": "Full-dataset column profiles in Lakeflow Designer keep running when you close the preview, and you can cancel or rerun them from the preview toolbar. Drag a column's profile chart onto the canvas to create a Visualization operator. See [Profile the full dataset](/aws/en/designer/preview-results#full-dataset-profile).",
+  "ref_links": [
+    {
+      "text": "Profile the full dataset",
+      "url": "https://docs.databricks.com/aws/en/designer/preview-results#full-dataset-profile"
+    }
+  ],
+  "source": "rss",
+  "fetched_at": "2026-12-09T22:15:10.277954Z"
+}

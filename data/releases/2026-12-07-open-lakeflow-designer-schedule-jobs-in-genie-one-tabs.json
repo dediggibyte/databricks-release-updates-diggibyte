@@ -1,0 +1,17 @@
+{
+  "id": "2026-12-07-open-lakeflow-designer-schedule-jobs-in-genie-one-tabs",
+  "title": "Open Lakeflow Designer schedule jobs in Genie One tabs",
+  "date": "2026-12-07",
+  "url": "https://docs.databricks.com/aws/en/release-notes/product/2026/december#open-lakeflow-designer-schedule-jobs-in-genie-one-tabs",
+  "cloud": "aws",
+  "category": "platform",
+  "body": "When a Lakeflow Designer file is open in Genie One, job and run links from **Schedule** open in tabs beside the file. See [Schedule as a job](/aws/en/designer/production#schedule).",
+  "ref_links": [
+    {
+      "text": "Schedule as a job",
+      "url": "https://docs.databricks.com/aws/en/designer/production#schedule"
+    }
+  ],
+  "source": "rss",
+  "fetched_at": "2026-12-09T22:15:10.277597Z"
+}

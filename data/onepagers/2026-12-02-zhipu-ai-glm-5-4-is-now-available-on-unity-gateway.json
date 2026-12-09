@@ -1,0 +1,24 @@
+{
+  "product": "Zhipu AI GLM 5.4 is now available on Unity Gateway",
+  "tagline": "Zhipu AI GLM 5.4 is now available on Unity Gateway as a Databricks hosted model in supported US and Americas regions.",
+  "updated": "Dec 2, 2026",
+  "status_label": "GA",
+  "status": "ga",
+  "docs_url": "https://docs.databricks.com/aws/en/machine-learning/model-serving/acceptable-use-models",
+  "source_url": "https://docs.databricks.com/aws/en/release-notes/product/2026/december#zhipu-ai-glm-54-is-now-available-on-unity-gateway",
+  "what_it_does": "Zhipu AI GLM 5.4 is now available on Unity Gateway as a Databricks hosted model in supported US and Americas regions. This natively multimodal mixture of experts (MoE) model accepts text and image input and supports a context window of up to 1,048,576 tokens, up to 262,144 output tokens, function calling, structured output, coding, agentic tool use, and always on reasoning. You can access this model using Foundation Model APIs.",
+  "why_it_matters": "Customers are responsible for ensuring their compliance with applicable terms.",
+  "plain_summary": "Zhipu AI GLM 5.4 is now available on Unity Gateway as a Databricks hosted model in supported US and Americas regions. This natively multimodal mixture of experts (MoE) model accepts text and image input and supports a context window of up to 1,048,576…",
+  "capabilities": [],
+  "prerequisites": [],
+  "use_cases": [],
+  "limitations": [],
+  "architecture": [
+    "Databricks Platform",
+    "Platform"
+  ],
+  "steps": [],
+  "key_takeaway": "Zhipu AI GLM 5.4 is now available on Unity Gateway as a Databricks hosted model in supported US and Americas regions.",
+  "note_id": "2026-12-02-zhipu-ai-glm-5-4-is-now-available-on-unity-gateway",
+  "category": "platform"
+}

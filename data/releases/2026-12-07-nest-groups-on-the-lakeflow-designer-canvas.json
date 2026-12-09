@@ -1,0 +1,17 @@
+{
+  "id": "2026-12-07-nest-groups-on-the-lakeflow-designer-canvas",
+  "title": "Nest groups on the Lakeflow Designer canvas",
+  "date": "2026-12-07",
+  "url": "https://docs.databricks.com/aws/en/release-notes/product/2026/december#nest-groups-on-the-lakeflow-designer-canvas",
+  "cloud": "aws",
+  "category": "platform",
+  "body": "Create a group inside another group on the Lakeflow Designer canvas, or drag a group into another group. Disabling a group also disables the operators in its nested groups. See [Group](/aws/en/designer/built-in-operators#group).",
+  "ref_links": [
+    {
+      "text": "Group",
+      "url": "https://docs.databricks.com/aws/en/designer/built-in-operators#group"
+    }
+  ],
+  "source": "rss",
+  "fetched_at": "2026-12-09T22:15:10.277218Z"
+}

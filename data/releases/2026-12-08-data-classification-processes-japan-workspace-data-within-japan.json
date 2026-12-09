@@ -1,0 +1,25 @@
+{
+  "id": "2026-12-08-data-classification-processes-japan-workspace-data-within-japan",
+  "title": "Data Classification processes Japan workspace data within Japan",
+  "date": "2026-12-08",
+  "url": "https://docs.databricks.com/aws/en/release-notes/data-classification#data-classification-processes-japan-workspace-data-within-japan",
+  "cloud": "aws",
+  "category": "platform",
+  "body": "[Data Classification](/aws/en/data-governance/unity-catalog/data-classification) now processes data from workspaces in Japan within Japan, so you can use it with [cross-Geo processing](/aws/en/resources/databricks-geos#cross-geo-processing) disabled. See [Databricks Designated Services](/aws/en/resources/designated-services).",
+  "ref_links": [
+    {
+      "text": "Data Classification",
+      "url": "https://docs.databricks.com/aws/en/data-governance/unity-catalog/data-classification"
+    },
+    {
+      "text": "cross-Geo processing",
+      "url": "https://docs.databricks.com/aws/en/resources/databricks-geos#cross-geo-processing"
+    },
+    {
+      "text": "Databricks Designated Services",
+      "url": "https://docs.databricks.com/aws/en/resources/designated-services"
+    }
+  ],
+  "source": "rss",
+  "fetched_at": "2026-12-09T22:15:10.268554Z"
+}

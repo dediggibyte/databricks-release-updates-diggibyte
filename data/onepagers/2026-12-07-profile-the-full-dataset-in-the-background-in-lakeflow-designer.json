@@ -1,0 +1,24 @@
+{
+  "product": "Profile the full dataset in the background in Lakeflow Designer",
+  "tagline": "Full dataset column profiles in Lakeflow Designer keep running when you close the preview, and you can cancel or rerun them from the preview toolbar.",
+  "updated": "Dec 7, 2026",
+  "status_label": "Update",
+  "status": "changed",
+  "docs_url": "https://docs.databricks.com/aws/en/designer/preview-results#full-dataset-profile",
+  "source_url": "https://docs.databricks.com/aws/en/release-notes/product/2026/december#profile-the-full-dataset-in-the-background-in-lakeflow-designer",
+  "what_it_does": "Full dataset column profiles in Lakeflow Designer keep running when you close the preview, and you can cancel or rerun them from the preview toolbar. Drag a column's profile chart onto the canvas to create a Visualization operator. As you build a visual data prep, Lakeflow Designer previews each operator's results so you can check your work without running the whole workflow.",
+  "why_it_matters": "If the selected operator's run has performance data, click Performance in the output pane to open the full query profile.",
+  "plain_summary": "Full dataset column profiles in Lakeflow Designer keep running when you close the preview, and you can cancel or rerun them from the preview toolbar. Drag a column's profile chart onto the canvas to create a Visualization operator.",
+  "capabilities": [],
+  "prerequisites": [],
+  "use_cases": [],
+  "limitations": [],
+  "architecture": [
+    "Databricks Platform",
+    "Platform"
+  ],
+  "steps": [],
+  "key_takeaway": "Full dataset column profiles in Lakeflow Designer keep running when you close the preview, and you can cancel or rerun them from the preview toolbar.",
+  "note_id": "2026-12-07-profile-the-full-dataset-in-the-background-in-lakeflow-designer",
+  "category": "platform"
+}

@@ -1,0 +1,17 @@
+{
+  "id": "2026-12-04-lakewatch-enrichments",
+  "title": "Lakewatch enrichments",
+  "date": "2026-12-04",
+  "url": "https://docs.databricks.com/aws/en/release-notes/lakewatch#lakewatch-enrichments",
+  "cloud": "aws",
+  "category": "platform",
+  "body": "Lakewatch now supports enrichments, which add reference data to security events, such as an account's department or the network that an IP address belongs to. Create an enrichment from an existing Unity Catalog table, then call `system.lakewatch.lookup` in a Lakewatch query or scheduled detection rule to return the matching row by exact value or by classless inter-domain routing (CIDR) range. See [Add context with Lakewatch enrichments](/aws/en/lakewatch/enrichments).",
+  "ref_links": [
+    {
+      "text": "Add context with Lakewatch enrichments",
+      "url": "https://docs.databricks.com/aws/en/lakewatch/enrichments"
+    }
+  ],
+  "source": "rss",
+  "fetched_at": "2026-12-09T22:15:10.286156Z"
+}
