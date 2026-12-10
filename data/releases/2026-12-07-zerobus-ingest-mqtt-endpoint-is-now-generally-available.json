@@ -1,0 +1,17 @@
+{
+  "id": "2026-12-07-zerobus-ingest-mqtt-endpoint-is-now-generally-available",
+  "title": "Zerobus Ingest MQTT endpoint is now generally available",
+  "date": "2026-12-07",
+  "url": "https://docs.databricks.com/aws/en/release-notes/product/2026/december#zerobus-ingest-mqtt-endpoint-is-now-generally-available",
+  "cloud": "aws",
+  "category": "platform",
+  "body": "The MQTT endpoint for Zerobus Ingest is now generally available. See [Use MQTT with Zerobus Ingest](/aws/en/ingestion/zerobus-mqtt).",
+  "ref_links": [
+    {
+      "text": "Use MQTT with Zerobus Ingest",
+      "url": "https://docs.databricks.com/aws/en/ingestion/zerobus-mqtt"
+    }
+  ],
+  "source": "rss",
+  "fetched_at": "2026-12-10T23:55:17.988986Z"
+}

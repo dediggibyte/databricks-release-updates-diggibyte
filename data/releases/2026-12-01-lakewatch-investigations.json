@@ -1,0 +1,17 @@
+{
+  "id": "2026-12-01-lakewatch-investigations",
+  "title": "Lakewatch investigations",
+  "date": "2026-12-01",
+  "url": "https://docs.databricks.com/aws/en/release-notes/lakewatch#lakewatch-investigations",
+  "cloud": "aws",
+  "category": "platform",
+  "body": "Lakewatch now supports investigations, which collect one or more alerts so that Genie can triage them together. Genie plans the work as tasks, queries your security data, records findings with supporting evidence, and proposes a verdict. You can then review the work that Genie did, correct findings, and close the investigation with a final verdict. On alerts, **Create investigation** replaces **Triage with Genie**. See [Investigations](/aws/en/lakewatch/investigations).",
+  "ref_links": [
+    {
+      "text": "Investigations",
+      "url": "https://docs.databricks.com/aws/en/lakewatch/investigations"
+    }
+  ],
+  "source": "rss",
+  "fetched_at": "2026-12-10T23:55:18.021313Z"
+}

@@ -1,0 +1,24 @@
+{
+  "product": "Read messages from Amazon SQS",
+  "tagline": "Starting with the August 24 update to Databricks Runtime 19, you can stream messages from an Amazon Simple Queue Service (SQS) queue with spark.readStream.format(\"sqs\") or the read sqs SQL function.",
+  "updated": "Dec 10, 2026",
+  "status_label": "Update",
+  "status": "changed",
+  "docs_url": "https://docs.databricks.com/aws/en/connect/streaming/sqs",
+  "source_url": "https://docs.databricks.com/aws/en/release-notes/product/2026/december#read-messages-from-amazon-sqs",
+  "what_it_does": "Starting with the August 24 update to Databricks Runtime 19, you can stream messages from an Amazon Simple Queue Service (SQS) queue with spark.readStream.format(\"sqs\") or the read sqs SQL function. Use Structured Streaming to read messages directly from an Amazon Simple Queue Service (SQS) queue. Each row contains the message body, its ID, and its attributes.",
+  "why_it_matters": "Reduces operational overhead and unlocks new capabilities for data teams on Databricks.",
+  "plain_summary": "Starting with the August 24 update to Databricks Runtime 19, you can stream messages from an Amazon Simple Queue Service (SQS) queue with spark.readStream.format(\"sqs\") or the read sqs SQL function.",
+  "capabilities": [],
+  "prerequisites": [],
+  "use_cases": [],
+  "limitations": [],
+  "architecture": [
+    "Databricks Platform",
+    "Platform"
+  ],
+  "steps": [],
+  "key_takeaway": "Starting with the August 24 update to Databricks Runtime 19, you can stream messages from an Amazon Simple Queue Service (SQS) queue with spark.readStream.format(\"sqs\") or the read sqs SQL function.",
+  "note_id": "2026-12-10-read-messages-from-amazon-sqs",
+  "category": "platform"
+}

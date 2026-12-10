@@ -1,0 +1,17 @@
+{
+  "id": "2026-12-09-run-lakewatch-cloud-storage-ingestion-when-files-arrive",
+  "title": "Run Lakewatch cloud storage ingestion when files arrive",
+  "date": "2026-12-09",
+  "url": "https://docs.databricks.com/aws/en/release-notes/lakewatch#run-lakewatch-cloud-storage-ingestion-when-files-arrive",
+  "cloud": "aws",
+  "category": "platform",
+  "body": "Lakewatch cloud storage datasources can now run ingestion when new files arrive at the source, instead of on a fixed interval. The schedule is available for Unity Catalog volume and external location sources with file events turned on, and it's the default for new datasources on those sources. See [Run ingestion when files arrive](/aws/en/lakewatch/ingest-data/ingestion-methods/cloud-storage#file-arrival-schedule).",
+  "ref_links": [
+    {
+      "text": "Run ingestion when files arrive",
+      "url": "https://docs.databricks.com/aws/en/lakewatch/ingest-data/ingestion-methods/cloud-storage#file-arrival-schedule"
+    }
+  ],
+  "source": "rss",
+  "fetched_at": "2026-12-10T23:55:17.971243Z"
+}

@@ -1,0 +1,41 @@
+{
+  "product": "Run Lakewatch cloud storage ingestion when files arrive",
+  "tagline": "Lakewatch cloud storage datasources can now run ingestion when new files arrive at the source, instead of on a fixed interval.",
+  "updated": "Dec 9, 2026",
+  "status_label": "Update",
+  "status": "changed",
+  "docs_url": "https://docs.databricks.com/aws/en/lakewatch/ingest-data/ingestion-methods/cloud-storage#file-arrival-schedule",
+  "source_url": "https://docs.databricks.com/aws/en/release-notes/lakewatch#run-lakewatch-cloud-storage-ingestion-when-files-arrive",
+  "what_it_does": "Lakewatch cloud storage datasources can now run ingestion when new files arrive at the source, instead of on a fixed interval. The schedule is available for Unity Catalog volume and external location sources with file events turned on, and it's the default for new datasources on those sources. Beta Lakewatch is in Beta.",
+  "why_it_matters": "The following example shows a directory structure with one datasource for each top level directory: Text s3://my security bucket/ ├── cloudtrail/ ← Datasource 1 (JSON) │ ├── 2025/01/01/ │ │ ├── event1.json.gz │ │ └── event2.json.gz │ └── 2025/01/02/ │ └── event3.json.gz ├── vpc flow logs/ ← Datasource 2 (Parquet) │ ├── region=us east 1/ │ │ └── flowlogs.parquet │ └── region=us west 2/ │ └── flowlogs.parquet └── waf logs/ ← Datasource 3 (JSON) └── waf events.json Each top level directory becomes a separate Lakewatch datasource.",
+  "plain_summary": "Lakewatch cloud storage datasources can now run ingestion when new files arrive at the source, instead of on a fixed interval. The schedule is available for Unity Catalog volume and external location sources with file events turned on, and it's the default…",
+  "capabilities": [
+    {
+      "title": "External location and Subfolder (optional)",
+      "desc": "External location and Subfolder (optional): Select a Unity Catalog external location, and then select Browse to choose its root…"
+    },
+    {
+      "title": "Unity Catalog Volume path: Enter",
+      "desc": "Unity Catalog Volume path: Enter the folder that contains your log files (for example, /Volumes/catalog/schema/volume/logs/), or…"
+    },
+    {
+      "title": "Schedule: How often the ingestion",
+      "desc": "Schedule: How often the ingestion job runs. Defaults to at least every 10 minutes. If the source is a Unity Catalog volume or…"
+    },
+    {
+      "title": "Raw output table name: The",
+      "desc": "Raw output table name: The name of the raw table that Lakewatch writes source events to before parsers run. Lakewatch creates it…"
+    }
+  ],
+  "prerequisites": [],
+  "use_cases": [],
+  "limitations": [],
+  "architecture": [
+    "Databricks Platform",
+    "Platform"
+  ],
+  "steps": [],
+  "key_takeaway": "Lakewatch cloud storage datasources can now run ingestion when new files arrive at the source, instead of on a fixed interval.",
+  "note_id": "2026-12-09-run-lakewatch-cloud-storage-ingestion-when-files-arrive",
+  "category": "platform"
+}

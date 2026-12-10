@@ -1,0 +1,41 @@
+{
+  "product": "Genie for Industries is now generally available",
+  "tagline": "Genie for Industries is now generally available.",
+  "updated": "Dec 10, 2026",
+  "status_label": "GA",
+  "status": "ga",
+  "docs_url": "https://docs.databricks.com/aws/en/genie-one/genie-for-industries",
+  "source_url": "https://docs.databricks.com/aws/en/release-notes/product/2026/december#genie-for-industries-is-now-generally-available",
+  "what_it_does": "Genie for Industries is now generally available. It brings context engines to Genie One. A context engine gives an industry specific Genie Agent what it needs to work with your data.",
+  "why_it_matters": "Reduces operational overhead and unlocks new capabilities for data teams on Databricks.",
+  "plain_summary": "Genie for Industries is now generally available. It brings context engines to Genie One.",
+  "capabilities": [
+    {
+      "title": "Access to Genie One",
+      "desc": "Access to Genie One."
+    },
+    {
+      "title": "CAN USE on at least",
+      "desc": "CAN USE on at least one SQL warehouse. Genie One runs the agent's queries on your own compute, so the Consumer access…"
+    },
+    {
+      "title": "CAN RUN or CAN VIEW",
+      "desc": "CAN RUN or CAN VIEW on the context engine's Genie Agent."
+    },
+    {
+      "title": "USE CATALOG, USE SCHEMA, and",
+      "desc": "USE CATALOG, USE SCHEMA, and SELECT on the data the agent uses. See Manage privileges in Unity Catalog."
+    }
+  ],
+  "prerequisites": [],
+  "use_cases": [],
+  "limitations": [],
+  "architecture": [
+    "Databricks Platform",
+    "Platform"
+  ],
+  "steps": [],
+  "key_takeaway": "Genie for Industries is now generally available.",
+  "note_id": "2026-12-10-genie-for-industries-is-now-generally-available",
+  "category": "platform"
+}

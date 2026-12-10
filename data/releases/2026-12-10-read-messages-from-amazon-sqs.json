@@ -1,0 +1,21 @@
+{
+  "id": "2026-12-10-read-messages-from-amazon-sqs",
+  "title": "Read messages from Amazon SQS",
+  "date": "2026-12-10",
+  "url": "https://docs.databricks.com/aws/en/release-notes/product/2026/december#read-messages-from-amazon-sqs",
+  "cloud": "aws",
+  "category": "platform",
+  "body": "Starting with the August 24 update to Databricks Runtime 19, you can stream messages from an Amazon Simple Queue Service (SQS) queue with `spark.readStream.format(\"sqs\")` or the [`read_sqs` SQL function](/aws/en/sql/language-manual/functions/read_sqs). See [Read messages from Amazon SQS](/aws/en/connect/streaming/sqs).",
+  "ref_links": [
+    {
+      "text": "read_sqs SQL function",
+      "url": "https://docs.databricks.com/aws/en/sql/language-manual/functions/read_sqs"
+    },
+    {
+      "text": "Read messages from Amazon SQS",
+      "url": "https://docs.databricks.com/aws/en/connect/streaming/sqs"
+    }
+  ],
+  "source": "rss",
+  "fetched_at": "2026-12-10T23:55:17.970783Z"
+}

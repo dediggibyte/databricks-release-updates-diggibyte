@@ -1,0 +1,21 @@
+{
+  "id": "2026-12-09-deepseek-v4-1-flash-1017-fast-is-now-available-on-unity-gateway",
+  "title": "DeepSeek V4.1 Flash 1017 Fast is now available on Unity Gateway",
+  "date": "2026-12-09",
+  "url": "https://docs.databricks.com/aws/en/release-notes/product/2026/december#deepseek-v41-flash-1017-fast-is-now-available-on-unity-gateway",
+  "cloud": "aws",
+  "category": "platform",
+  "body": "DeepSeek V4.1 Flash 1017 Fast is now available on Unity Gateway. It serves the same model as [DeepSeek V4.1 Flash (1017)](/aws/en/machine-learning/foundation-model-apis/supported-models#deepseek-v4-1-flash-1017) on a separate endpoint, with text and image inputs and reasoning for coding and agentic tool use. It's available on pay-per-token endpoints in `us-east-1`.\n\nTo query the model and see supported regions, see [Use foundation models](/aws/en/machine-learning/model-serving/score-foundation-models).",
+  "ref_links": [
+    {
+      "text": "DeepSeek V4.1 Flash (1017)",
+      "url": "https://docs.databricks.com/aws/en/machine-learning/foundation-model-apis/supported-models#deepseek-v4-1-flash-1017"
+    },
+    {
+      "text": "Use foundation models",
+      "url": "https://docs.databricks.com/aws/en/machine-learning/model-serving/score-foundation-models"
+    }
+  ],
+  "source": "rss",
+  "fetched_at": "2026-12-10T23:55:17.972919Z"
+}

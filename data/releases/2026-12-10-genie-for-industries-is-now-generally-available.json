@@ -1,0 +1,21 @@
+{
+  "id": "2026-12-10-genie-for-industries-is-now-generally-available",
+  "title": "Genie for Industries is now generally available",
+  "date": "2026-12-10",
+  "url": "https://docs.databricks.com/aws/en/release-notes/product/2026/december#genie-for-industries-is-now-generally-available",
+  "cloud": "aws",
+  "category": "platform",
+  "body": "Genie for Industries is now [generally available](/aws/en/release-notes/release-types). It brings context engines to Genie One. A context engine gives an industry-specific Genie Agent what it needs to work with your data. It includes packaged ontology as Databricks-provided skills with an industry's definitions and metrics, plus partner connectors and data. Genie for Financial Services offers context engines for banking, insurance, and capital markets. A data team member builds the Genie Agent in Genie Code, and business users ask industry questions in Genie One. See [Genie for Industries](/aws/en/genie-one/genie-for-industries).",
+  "ref_links": [
+    {
+      "text": "generally available",
+      "url": "https://docs.databricks.com/aws/en/release-notes/release-types"
+    },
+    {
+      "text": "Genie for Industries",
+      "url": "https://docs.databricks.com/aws/en/genie-one/genie-for-industries"
+    }
+  ],
+  "source": "rss",
+  "fetched_at": "2026-12-10T23:55:17.969532Z"
+}

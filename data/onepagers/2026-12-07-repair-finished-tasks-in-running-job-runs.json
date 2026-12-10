@@ -1,0 +1,41 @@
+{
+  "product": "Repair finished tasks in running job runs",
+  "tagline": "You can now repair finished tasks in a Lakeflow Jobs run while other tasks continue running, without waiting for the entire run to finish.",
+  "updated": "Dec 7, 2026",
+  "status_label": "Update",
+  "status": "changed",
+  "docs_url": "https://docs.databricks.com/aws/en/jobs/repair-job-failures#repair-run",
+  "source_url": "https://docs.databricks.com/aws/en/release-notes/product/2026/december#repair-finished-tasks-in-running-job-runs",
+  "what_it_does": "You can now repair finished tasks in a Lakeflow Jobs run while other tasks continue running, without waiting for the entire run to finish. Suppose you have been notified (for example, through an email notification, a monitoring solution, or in the Lakeflow Jobs UI) that a task has failed in a run of your job. The steps in this article provide guidance to help you identify the cause of failure, suggestions to fix the issues that you find, and how to repair failed job runs.",
+  "why_it_matters": "Repairing only a subset of tasks can reduce the time and resources required to recover from unsuccessful job runs.",
+  "plain_summary": "You can now repair finished tasks in a Lakeflow Jobs run while other tasks continue running, without waiting for the entire run to finish.",
+  "capabilities": [
+    {
+      "title": "If your job is configured",
+      "desc": "If your job is configured to use a job cluster, consider using a shared all-purpose cluster."
+    },
+    {
+      "title": "Change the cluster configuration. Click",
+      "desc": "Change the cluster configuration. Click Edit task. In the Job details pane, under Compute, click Configure to configure the…"
+    },
+    {
+      "title": "If necessary, ask an administrator",
+      "desc": "If necessary, ask an administrator to increase resource quotas in the cloud account and region where your workspace is deployed."
+    },
+    {
+      "title": "Wait for other runs to",
+      "desc": "Wait for other runs to complete."
+    }
+  ],
+  "prerequisites": [],
+  "use_cases": [],
+  "limitations": [],
+  "architecture": [
+    "Databricks Platform",
+    "Platform"
+  ],
+  "steps": [],
+  "key_takeaway": "You can now repair finished tasks in a Lakeflow Jobs run while other tasks continue running, without waiting for the entire run to finish.",
+  "note_id": "2026-12-07-repair-finished-tasks-in-running-job-runs",
+  "category": "platform"
+}

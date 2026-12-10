@@ -1,0 +1,33 @@
+{
+  "product": "Base environments on classic compute are now in Public Preview",
+  "tagline": "You can now manage Python dependencies with base environments in notebooks and jobs on classic compute using standard access mode and Databricks Runtime 19 or above.",
+  "updated": "Dec 9, 2026",
+  "status_label": "Public Preview",
+  "status": "public-preview",
+  "docs_url": "https://docs.databricks.com/aws/en/compute/environments-mode",
+  "source_url": "https://docs.databricks.com/aws/en/release-notes/product/2026/december#base-environments-on-classic-compute-are-now-in-public-preview",
+  "what_it_does": "You can now manage Python dependencies with base environments in notebooks and jobs on classic compute using standard access mode and Databricks Runtime 19 or above. Beta This feature is in Beta. Account admins can control access to this feature from the account console Previews page using the Environments for Standard Compute toggle.",
+  "why_it_matters": "And because Databricks caches base environments, dependencies don't resolve and install at startup, so compute starts faster and avoids failures from package resolution, repository availability, or network reliability.",
+  "plain_summary": "You can now manage Python dependencies with base environments in notebooks and jobs on classic compute using standard access mode and Databricks Runtime 19 or above.",
+  "capabilities": [
+    {
+      "title": "Previous versions of Standard and",
+      "desc": "Previous versions of Standard and ML environments."
+    },
+    {
+      "title": "Custom: Specify a custom environment",
+      "desc": "Custom: Specify a custom environment using a YAML file. Workspace environments: Lists all compatible base environments…"
+    }
+  ],
+  "prerequisites": [],
+  "use_cases": [],
+  "limitations": [],
+  "architecture": [
+    "Databricks Platform",
+    "Platform"
+  ],
+  "steps": [],
+  "key_takeaway": "You can now manage Python dependencies with base environments in notebooks and jobs on classic compute using standard access mode and Databricks Runtime 19 or above.",
+  "note_id": "2026-12-09-base-environments-on-classic-compute-are-now-in-public-preview",
+  "category": "platform"
+}

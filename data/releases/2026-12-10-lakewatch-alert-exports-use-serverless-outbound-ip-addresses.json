@@ -1,0 +1,17 @@
+{
+  "id": "2026-12-10-lakewatch-alert-exports-use-serverless-outbound-ip-addresses",
+  "title": "Lakewatch alert exports use serverless outbound IP addresses",
+  "date": "2026-12-10",
+  "url": "https://docs.databricks.com/aws/en/release-notes/lakewatch#lakewatch-alert-exports-use-serverless-outbound-ip-addresses",
+  "cloud": "aws",
+  "category": "platform",
+  "body": "Lakewatch now sends alert and system error exports to Jira, ServiceNow, Tines, and webhook destinations through the serverless compute plane of your workspace. The traffic comes from the Databricks serverless outbound IP addresses for your workspace's region. If a firewall or an IP allowlist protects a destination, allow these IP addresses so that exports keep reaching it. See [Network requirements](/aws/en/lakewatch/alerts/alert-destinations#network).",
+  "ref_links": [
+    {
+      "text": "Network requirements",
+      "url": "https://docs.databricks.com/aws/en/lakewatch/alerts/alert-destinations#network"
+    }
+  ],
+  "source": "rss",
+  "fetched_at": "2026-12-10T23:55:17.968764Z"
+}

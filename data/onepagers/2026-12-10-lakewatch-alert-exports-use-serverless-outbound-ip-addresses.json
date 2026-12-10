@@ -1,0 +1,41 @@
+{
+  "product": "Lakewatch alert exports use serverless outbound IP addresses",
+  "tagline": "Lakewatch now sends alert and system error exports to Jira, ServiceNow, Tines, and webhook destinations through the serverless compute plane of your workspace.",
+  "updated": "Dec 10, 2026",
+  "status_label": "Update",
+  "status": "changed",
+  "docs_url": "https://docs.databricks.com/aws/en/lakewatch/alerts/alert-destinations#network",
+  "source_url": "https://docs.databricks.com/aws/en/release-notes/lakewatch#lakewatch-alert-exports-use-serverless-outbound-ip-addresses",
+  "what_it_does": "Lakewatch now sends alert and system error exports to Jira, ServiceNow, Tines, and webhook destinations through the serverless compute plane of your workspace. The traffic comes from the Databricks serverless outbound IP addresses for your workspace's region. If a firewall or an IP allowlist protects a destination, allow these IP addresses so that exports keep reaching it.",
+  "why_it_matters": "Reduces operational overhead and unlocks new capabilities for data teams on Databricks.",
+  "plain_summary": "Lakewatch now sends alert and system error exports to Jira, ServiceNow, Tines, and webhook destinations through the serverless compute plane of your workspace. The traffic comes from the Databricks serverless outbound IP addresses for your workspace's region.",
+  "capabilities": [
+    {
+      "title": "Create and update a Jira",
+      "desc": "Create and update a Jira issue for an alert"
+    },
+    {
+      "title": "ServiceNow",
+      "desc": "ServiceNow"
+    },
+    {
+      "title": "Create and update a ServiceNow",
+      "desc": "Create and update a ServiceNow record for an alert"
+    },
+    {
+      "title": "Tines",
+      "desc": "Tines"
+    }
+  ],
+  "prerequisites": [],
+  "use_cases": [],
+  "limitations": [],
+  "architecture": [
+    "Databricks Platform",
+    "Platform"
+  ],
+  "steps": [],
+  "key_takeaway": "Lakewatch now sends alert and system error exports to Jira, ServiceNow, Tines, and webhook destinations through the serverless compute plane of your workspace.",
+  "note_id": "2026-12-10-lakewatch-alert-exports-use-serverless-outbound-ip-addresses",
+  "category": "platform"
+}

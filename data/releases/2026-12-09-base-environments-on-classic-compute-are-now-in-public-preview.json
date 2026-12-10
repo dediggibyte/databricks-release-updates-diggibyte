@@ -1,0 +1,17 @@
+{
+  "id": "2026-12-09-base-environments-on-classic-compute-are-now-in-public-preview",
+  "title": "Base environments on classic compute are now in Public Preview",
+  "date": "2026-12-09",
+  "url": "https://docs.databricks.com/aws/en/release-notes/product/2026/december#base-environments-on-classic-compute-are-now-in-public-preview",
+  "cloud": "aws",
+  "category": "platform",
+  "body": "You can now manage Python dependencies with base environments in notebooks and jobs on classic compute using standard access mode and Databricks Runtime 19 or above. See [Manage dependencies using environments](/aws/en/compute/environments-mode).",
+  "ref_links": [
+    {
+      "text": "Manage dependencies using environments",
+      "url": "https://docs.databricks.com/aws/en/compute/environments-mode"
+    }
+  ],
+  "source": "rss",
+  "fetched_at": "2026-12-10T23:55:17.972235Z"
+}

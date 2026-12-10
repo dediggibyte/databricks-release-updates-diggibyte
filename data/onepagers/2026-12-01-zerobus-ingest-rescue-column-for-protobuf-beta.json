@@ -1,0 +1,24 @@
+{
+  "product": "Zerobus Ingest rescue column for Protobuf (Beta)",
+  "tagline": "The Zerobus Ingest rescue column, which captures fields that don't fit the table schema, supports Protobuf streams in Beta.",
+  "updated": "Dec 1, 2026",
+  "status_label": "Beta",
+  "status": "beta",
+  "docs_url": "https://docs.databricks.com/aws/en/ingestion/zerobus-rescue-column#protobuf",
+  "source_url": "https://docs.databricks.com/aws/en/release-notes/product/2026/december#zerobus-ingest-rescue-column-for-protobuf-beta",
+  "what_it_does": "The Zerobus Ingest rescue column, which captures fields that don't fit the table schema, supports Protobuf streams in Beta. Workspace admins can turn on Zerobus Ingest Rescue Column Proto from the Previews page. info The rescue column supports JSON records and Protobuf records (Beta).",
+  "why_it_matters": "Reduces operational overhead and unlocks new capabilities for data teams on Databricks.",
+  "plain_summary": "The Zerobus Ingest rescue column, which captures fields that don't fit the table schema, supports Protobuf streams in Beta. Workspace admins can turn on Zerobus Ingest Rescue Column Proto from the Previews page.",
+  "capabilities": [],
+  "prerequisites": [],
+  "use_cases": [],
+  "limitations": [],
+  "architecture": [
+    "Databricks Platform",
+    "Platform"
+  ],
+  "steps": [],
+  "key_takeaway": "The Zerobus Ingest rescue column, which captures fields that don't fit the table schema, supports Protobuf streams in Beta.",
+  "note_id": "2026-12-01-zerobus-ingest-rescue-column-for-protobuf-beta",
+  "category": "platform"
+}

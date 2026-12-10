@@ -1,0 +1,17 @@
+{
+  "id": "2026-12-07-repair-finished-tasks-in-running-job-runs",
+  "title": "Repair finished tasks in running job runs",
+  "date": "2026-12-07",
+  "url": "https://docs.databricks.com/aws/en/release-notes/product/2026/december#repair-finished-tasks-in-running-job-runs",
+  "cloud": "aws",
+  "category": "platform",
+  "body": "You can now repair finished tasks in a Lakeflow Jobs run while other tasks continue running, without waiting for the entire run to finish. See [Re-run failed and skipped tasks](/aws/en/jobs/repair-job-failures#repair-run).",
+  "ref_links": [
+    {
+      "text": "Re-run failed and skipped tasks",
+      "url": "https://docs.databricks.com/aws/en/jobs/repair-job-failures#repair-run"
+    }
+  ],
+  "source": "rss",
+  "fetched_at": "2026-12-10T23:55:17.986038Z"
+}
