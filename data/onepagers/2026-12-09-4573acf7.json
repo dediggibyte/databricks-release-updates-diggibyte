@@ -1,0 +1,24 @@
+{
+  "product": "Shared Serverless will soon be available by default for workspaces with the…",
+  "tagline": "Shared Serverless will soon be available by default for workspaces with the compliance security profile enabled that meet the serverless compute requirements.",
+  "updated": "Dec 9, 2026",
+  "status_label": "Update",
+  "status": "changed",
+  "docs_url": "https://docs.databricks.com/aws/en/compute/serverless/notebooks/shared-serverless",
+  "source_url": "https://docs.databricks.com/aws/en/release-notes/whats-coming#shared-serverless-will-soon-be-available-by-default-for-workspaces-with-the-compliance-security-profile-enabled",
+  "what_it_does": "Shared Serverless will soon be available by default for workspaces with the compliance security profile enabled that meet the serverless compute requirements. With Shared Serverless, your notebooks and files in the same Git folder or bundle share serverless compute and a Python environment in the editor. An optional pyproject.toml file at the folder root defines the shared environment.",
+  "why_it_matters": "Shared Serverless will soon be available by default for workspaces with the compliance security profile enabled that meet the serverless compute requirements.",
+  "plain_summary": "Shared Serverless will soon be available by default for workspaces with the compliance security profile enabled that meet the serverless compute requirements. With Shared Serverless, your notebooks and files in the same Git folder or bundle share serverless…",
+  "capabilities": [],
+  "prerequisites": [],
+  "use_cases": [],
+  "limitations": [],
+  "architecture": [
+    "Databricks Platform",
+    "Platform"
+  ],
+  "steps": [],
+  "key_takeaway": "Shared Serverless will soon be available by default for workspaces with the compliance security profile enabled that meet the serverless compute requirements.",
+  "note_id": "2026-12-09-4573acf7",
+  "category": "platform"
+}

@@ -1,0 +1,29 @@
+{
+  "id": "2026-12-11-genie-one-enhancements",
+  "title": "Genie One enhancements",
+  "date": "2026-12-11",
+  "url": "https://docs.databricks.com/aws/en/ai-bi/release-notes/2026#genie-one-enhancements",
+  "cloud": "aws",
+  "category": "platform",
+  "body": "* **Upload files with consumer access (Beta)**: Users who have only [consumer access](/aws/en/ai-bi/consumers) can now upload files to Genie One conversations. A workspace admin must enable the **Expanded Consumer Entitlement Policy For Workspace** preview. See [Upload a file](/aws/en/genie-one/chat#upload-a-file).\n* **Start a new thread from an artifact (Beta)**: You can now start a new Genie One thread from an artifact. See [Artifacts in Genie One](/aws/en/genie-one/artifacts).\n* **Schedule artifact refreshes and email notifications**: Genie One now offers to schedule refreshes and email notifications for an artifact. See [Scheduled tasks in Genie One](/aws/en/genie-one/scheduled-tasks).",
+  "ref_links": [
+    {
+      "text": "consumer access",
+      "url": "https://docs.databricks.com/aws/en/ai-bi/consumers"
+    },
+    {
+      "text": "Upload a file",
+      "url": "https://docs.databricks.com/aws/en/genie-one/chat#upload-a-file"
+    },
+    {
+      "text": "Artifacts in Genie One",
+      "url": "https://docs.databricks.com/aws/en/genie-one/artifacts"
+    },
+    {
+      "text": "Scheduled tasks in Genie One",
+      "url": "https://docs.databricks.com/aws/en/genie-one/scheduled-tasks"
+    }
+  ],
+  "source": "rss",
+  "fetched_at": "2026-12-12T00:20:45.793091Z"
+}

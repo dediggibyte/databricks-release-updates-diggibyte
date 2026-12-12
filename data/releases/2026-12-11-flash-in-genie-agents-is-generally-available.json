@@ -1,0 +1,17 @@
+{
+  "id": "2026-12-11-flash-in-genie-agents-is-generally-available",
+  "title": "Flash in Genie Agents is generally available",
+  "date": "2026-12-11",
+  "url": "https://docs.databricks.com/aws/en/ai-bi/release-notes/2026#flash-in-genie-agents-is-generally-available",
+  "cloud": "aws",
+  "category": "platform",
+  "body": "Flash, the faster Agent mode option in Genie Agents, is now generally available. See [Flash](/aws/en/genie-agents/concepts#flash).",
+  "ref_links": [
+    {
+      "text": "Flash",
+      "url": "https://docs.databricks.com/aws/en/genie-agents/concepts#flash"
+    }
+  ],
+  "source": "rss",
+  "fetched_at": "2026-12-12T00:20:45.790026Z"
+}

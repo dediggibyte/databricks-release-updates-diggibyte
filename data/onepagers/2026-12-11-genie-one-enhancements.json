@@ -1,0 +1,24 @@
+{
+  "product": "Genie One enhancements",
+  "tagline": "Upload files with consumer access (Beta): Users who have only consumer access can now upload files to Genie One conversations.",
+  "updated": "Dec 11, 2026",
+  "status_label": "Beta",
+  "status": "beta",
+  "docs_url": "https://docs.databricks.com/aws/en/genie-one/scheduled-tasks",
+  "source_url": "https://docs.databricks.com/aws/en/ai-bi/release-notes/2026#genie-one-enhancements",
+  "what_it_does": "Upload files with consumer access (Beta): Users who have only consumer access can now upload files to Genie One conversations. A workspace admin must enable the Expanded Consumer Entitlement Policy For Workspace preview. Start a new thread from an artifact (Beta): You can now start a new Genie One thread from an artifact.",
+  "why_it_matters": "Reduces operational overhead and unlocks new capabilities for data teams on Databricks.",
+  "plain_summary": "Upload files with consumer access (Beta): Users who have only consumer access can now upload files to Genie One conversations. A workspace admin must enable the Expanded Consumer Entitlement Policy For Workspace preview.",
+  "capabilities": [],
+  "prerequisites": [],
+  "use_cases": [],
+  "limitations": [],
+  "architecture": [
+    "Databricks Platform",
+    "Platform"
+  ],
+  "steps": [],
+  "key_takeaway": "Upload files with consumer access (Beta): Users who have only consumer access can now upload files to Genie One conversations.",
+  "note_id": "2026-12-11-genie-one-enhancements",
+  "category": "platform"
+}

@@ -1,0 +1,24 @@
+{
+  "product": "Set parameters for Lakewatch Content library rules",
+  "tagline": "You can now set parameters, such as a table or a threshold, when you install a Lakewatch Content library rule.",
+  "updated": "Dec 11, 2026",
+  "status_label": "Update",
+  "status": "changed",
+  "docs_url": "https://docs.databricks.com/aws/en/lakewatch/content-library#set-parameter-values",
+  "source_url": "https://docs.databricks.com/aws/en/release-notes/lakewatch#set-parameters-for-lakewatch-content-library-rules",
+  "what_it_does": "You can now set parameters, such as a table or a threshold, when you install a Lakewatch Content library rule. A Content library rule's SQL is now read only. To edit it, clone the rule as a custom rule.",
+  "why_it_matters": "Reduces operational overhead and unlocks new capabilities for data teams on Databricks.",
+  "plain_summary": "You can now set parameters, such as a table or a threshold, when you install a Lakewatch Content library rule. A Content library rule's SQL is now read only.",
+  "capabilities": [],
+  "prerequisites": [],
+  "use_cases": [],
+  "limitations": [],
+  "architecture": [
+    "Databricks Platform",
+    "Platform"
+  ],
+  "steps": [],
+  "key_takeaway": "You can now set parameters, such as a table or a threshold, when you install a Lakewatch Content library rule.",
+  "note_id": "2026-12-11-set-parameters-for-lakewatch-content-library-rules",
+  "category": "platform"
+}

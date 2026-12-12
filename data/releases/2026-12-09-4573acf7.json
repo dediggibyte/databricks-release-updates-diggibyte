@@ -1,0 +1,29 @@
+{
+  "id": "2026-12-09-4573acf7",
+  "title": "Shared Serverless will soon be available by default for workspaces with the compliance security profile enabled",
+  "date": "2026-12-09",
+  "url": "https://docs.databricks.com/aws/en/release-notes/whats-coming#shared-serverless-will-soon-be-available-by-default-for-workspaces-with-the-compliance-security-profile-enabled",
+  "cloud": "aws",
+  "category": "platform",
+  "body": "Shared Serverless will soon be available by default for workspaces with the [compliance security profile](/aws/en/security/privacy/security-profile) enabled that meet the [serverless compute requirements](/aws/en/compute/serverless#requirements).\n\nWith Shared Serverless, your notebooks and files in the same Git folder or bundle share serverless compute and a Python environment in the editor. An optional `pyproject.toml` file at the folder root defines the shared environment.\n\nUntil then, a workspace admin can turn on the **Project-Scoped Shared Compute** preview from the **Previews** page in the workspace settings. See  [Manage workspace-level previews](/aws/en/admin/workspace-settings/manage-previews#workspace).\n\nSee [Shared Serverless](/aws/en/compute/serverless/notebooks/shared-serverless).",
+  "ref_links": [
+    {
+      "text": "compliance security profile",
+      "url": "https://docs.databricks.com/aws/en/security/privacy/security-profile"
+    },
+    {
+      "text": "serverless compute requirements",
+      "url": "https://docs.databricks.com/aws/en/compute/serverless#requirements"
+    },
+    {
+      "text": "Manage workspace-level previews",
+      "url": "https://docs.databricks.com/aws/en/admin/workspace-settings/manage-previews#workspace"
+    },
+    {
+      "text": "Shared Serverless",
+      "url": "https://docs.databricks.com/aws/en/compute/serverless/notebooks/shared-serverless"
+    }
+  ],
+  "source": "rss",
+  "fetched_at": "2026-12-12T00:20:45.812638Z"
+}

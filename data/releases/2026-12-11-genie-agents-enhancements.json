@@ -1,0 +1,21 @@
+{
+  "id": "2026-12-11-genie-agents-enhancements",
+  "title": "Genie Agents enhancements",
+  "date": "2026-12-11",
+  "url": "https://docs.databricks.com/aws/en/ai-bi/release-notes/2026#genie-agents-enhancements",
+  "cloud": "aws",
+  "category": "platform",
+  "body": "* **Select a model**: You can now select a specific model for a Genie Agent conversation. See [Choose a model and effort](/aws/en/genie-agents/talk-to-genie#choose-model).\n* **Benchmark ratings from an LLM judge**: An LLM judge now rates each benchmark response as a whole. See [How benchmark responses are rated](/aws/en/genie-agents/monitor#ratings).",
+  "ref_links": [
+    {
+      "text": "Choose a model and effort",
+      "url": "https://docs.databricks.com/aws/en/genie-agents/talk-to-genie#choose-model"
+    },
+    {
+      "text": "How benchmark responses are rated",
+      "url": "https://docs.databricks.com/aws/en/genie-agents/monitor#ratings"
+    }
+  ],
+  "source": "rss",
+  "fetched_at": "2026-12-12T00:20:45.791389Z"
+}

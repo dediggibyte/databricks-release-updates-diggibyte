@@ -1,0 +1,41 @@
+{
+  "product": "Genie Agents enhancements",
+  "tagline": "Select a model: You can now select a specific model for a Genie Agent conversation.",
+  "updated": "Dec 11, 2026",
+  "status_label": "Update",
+  "status": "changed",
+  "docs_url": "https://docs.databricks.com/aws/en/genie-agents/monitor#ratings",
+  "source_url": "https://docs.databricks.com/aws/en/ai-bi/release-notes/2026#genie-agents-enhancements",
+  "what_it_does": "Select a model: You can now select a specific model for a Genie Agent conversation. Benchmark ratings from an LLM judge: An LLM judge now rates each benchmark response as a whole. Test a Genie Agent with real world questions, review the generated SQL and visualizations, edit responses when Genie gets something wrong, and monitor agent usage and user feedback so you can keep the agent accurate as data and questions evolve.",
+  "why_it_matters": "Use benchmarks to score response accuracy at scale.",
+  "plain_summary": "Select a model: You can now select a specific model for a Genie Agent conversation. Benchmark ratings from an LLM judge: An LLM judge now rates each benchmark response as a whole.",
+  "capabilities": [
+    {
+      "title": "Click Submit and try again",
+      "desc": "Click Submit and try again to regenerate the response using the provided feedback."
+    },
+    {
+      "title": "Click Submit to send the",
+      "desc": "Click Submit to send the feedback without regenerating the response. Request review: Flags the response for manual review. Users…"
+    },
+    {
+      "title": "Copy CSV: Copy the response",
+      "desc": "Copy CSV: Copy the response CSV to your clipboard."
+    },
+    {
+      "title": "Add as instruction: For Chat",
+      "desc": "Add as instruction: For Chat mode responses that might be useful for teaching Genie how to answer similar questions, click Add…"
+    }
+  ],
+  "prerequisites": [],
+  "use_cases": [],
+  "limitations": [],
+  "architecture": [
+    "Databricks Platform",
+    "Platform"
+  ],
+  "steps": [],
+  "key_takeaway": "Select a model: You can now select a specific model for a Genie Agent conversation.",
+  "note_id": "2026-12-11-genie-agents-enhancements",
+  "category": "platform"
+}

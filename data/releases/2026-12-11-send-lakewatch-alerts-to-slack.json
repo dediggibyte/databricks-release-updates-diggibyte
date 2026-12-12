@@ -1,0 +1,17 @@
+{
+  "id": "2026-12-11-send-lakewatch-alerts-to-slack",
+  "title": "Send Lakewatch alerts to Slack",
+  "date": "2026-12-11",
+  "url": "https://docs.databricks.com/aws/en/release-notes/lakewatch#send-lakewatch-alerts-to-slack",
+  "cloud": "aws",
+  "category": "platform",
+  "body": "Lakewatch can now post alerts and system errors to a Slack channel through a workspace notification destination. In Lakewatch **Settings** > **Alerts**, set **Alert destination** to **Databricks notification destination**, and then choose a Slack or Genie app for Slack notification destination. Lakewatch posts at most one message for each new alert. See [Slack](/aws/en/lakewatch/alerts/alert-destinations/slack).",
+  "ref_links": [
+    {
+      "text": "Slack",
+      "url": "https://docs.databricks.com/aws/en/lakewatch/alerts/alert-destinations/slack"
+    }
+  ],
+  "source": "rss",
+  "fetched_at": "2026-12-12T00:20:45.794136Z"
+}

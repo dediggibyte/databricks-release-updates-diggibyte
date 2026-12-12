@@ -1,0 +1,33 @@
+{
+  "product": "Send Lakewatch alerts to Slack",
+  "tagline": "Lakewatch can now post alerts and system errors to a Slack channel through a workspace notification destination.",
+  "updated": "Dec 11, 2026",
+  "status_label": "Update",
+  "status": "changed",
+  "docs_url": "https://docs.databricks.com/aws/en/lakewatch/alerts/alert-destinations/slack",
+  "source_url": "https://docs.databricks.com/aws/en/release-notes/lakewatch#send-lakewatch-alerts-to-slack",
+  "what_it_does": "Lakewatch can now post alerts and system errors to a Slack channel through a workspace notification destination. In Lakewatch Settings Alerts, set Alert destination to Databricks notification destination, and then choose a Slack or Genie app for Slack notification destination. Lakewatch posts at most one message for each new alert.",
+  "why_it_matters": "The message shows the alert's title, linked to the alert in Lakewatch, its severity, whether it's a security alert or a system error, its catalog, and its ID.",
+  "plain_summary": "Lakewatch can now post alerts and system errors to a Slack channel through a workspace notification destination. In Lakewatch Settings Alerts, set Alert destination to Databricks notification destination, and then choose a Slack or Genie app for Slack…",
+  "capabilities": [
+    {
+      "title": "If the notification destination was",
+      "desc": "If the notification destination was deleted or can't be used anymore, choose another notification destination and save."
+    },
+    {
+      "title": "If the notification destination still",
+      "desc": "If the notification destination still works, set Alert destination to Off and save. Then set it back to Databricks notification…"
+    }
+  ],
+  "prerequisites": [],
+  "use_cases": [],
+  "limitations": [],
+  "architecture": [
+    "Databricks Platform",
+    "Platform"
+  ],
+  "steps": [],
+  "key_takeaway": "Lakewatch can now post alerts and system errors to a Slack channel through a workspace notification destination.",
+  "note_id": "2026-12-11-send-lakewatch-alerts-to-slack",
+  "category": "platform"
+}

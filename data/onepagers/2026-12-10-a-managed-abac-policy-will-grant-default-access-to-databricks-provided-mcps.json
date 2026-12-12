@@ -1,0 +1,24 @@
+{
+  "product": "A managed ABAC policy will grant default access to Databricks-provided MCPs",
+  "tagline": "Starting in mid December 2026, Databricks will create the managed default mcp access attribute based access control (ABAC) policy.",
+  "updated": "Dec 10, 2026",
+  "status_label": "Update",
+  "status": "changed",
+  "docs_url": "https://docs.databricks.com/aws/en/data-governance/unity-catalog/abac",
+  "source_url": "https://docs.databricks.com/aws/en/release-notes/whats-coming#a-managed-abac-policy-will-grant-default-access-to-databricks-provided-mcps",
+  "what_it_does": "Starting in mid December 2026, Databricks will create the managed default mcp access attribute based access control (ABAC) policy. This policy grants account users EXECUTE on all Databricks provided MCPs in the system catalog. Existing direct grants and other policies that grant access continue to apply.",
+  "why_it_matters": "Attribute based access control (ABAC) is an access control model in Unity Catalog where access is determined by evaluating attributes associated with securable objects.",
+  "plain_summary": "Starting in mid December 2026, Databricks will create the managed default mcp access attribute based access control (ABAC) policy. This policy grants account users EXECUTE on all Databricks provided MCPs in the system catalog.",
+  "capabilities": [],
+  "prerequisites": [],
+  "use_cases": [],
+  "limitations": [],
+  "architecture": [
+    "Databricks Platform",
+    "Platform"
+  ],
+  "steps": [],
+  "key_takeaway": "Starting in mid December 2026, Databricks will create the managed default mcp access attribute based access control (ABAC) policy.",
+  "note_id": "2026-12-10-a-managed-abac-policy-will-grant-default-access-to-databricks-provided-mcps",
+  "category": "platform"
+}

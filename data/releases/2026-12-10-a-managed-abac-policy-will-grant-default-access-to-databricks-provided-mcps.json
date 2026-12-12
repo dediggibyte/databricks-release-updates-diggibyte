@@ -1,0 +1,33 @@
+{
+  "id": "2026-12-10-a-managed-abac-policy-will-grant-default-access-to-databricks-provided-mcps",
+  "title": "A managed ABAC policy will grant default access to Databricks-provided MCPs",
+  "date": "2026-12-10",
+  "url": "https://docs.databricks.com/aws/en/release-notes/whats-coming#a-managed-abac-policy-will-grant-default-access-to-databricks-provided-mcps",
+  "cloud": "aws",
+  "category": "platform",
+  "body": "Starting in mid-December 2026, Databricks will create the managed `default_mcp_access` attribute-based access control (ABAC) policy. This policy grants `account users` `EXECUTE` on all Databricks-provided MCPs in the `system` catalog. Existing direct grants and other policies that grant access continue to apply. See [How GRANT policies interact with direct grants](/aws/en/data-governance/unity-catalog/abac/grant-policies#grant-policies-and-direct-grants).\n\nTo exclude an MCP service from the default grant:\n\n* Apply the `system.block_default_access` system tag with the value `mcp` to the MCP service.\n* If you previously applied `block_default_mcp_access`, also apply `system.block_default_access` with the value `mcp`. Only the new tag opts the service out of the default grant.\n\nThe tag stops the managed policy from granting `EXECUTE`. It doesn't revoke access granted directly, inherited from a parent, or granted by another policy.\n\nNew Databricks-provided MCP connectors for external applications will be created in the `system.connectors` schema. In the future, Databricks will move the existing MCP connectors in `system.ai` to `system.connectors`.\n\nSee [Databricks-provided MCPs](/aws/en/agents/mcp-tools/built-in-mcp-services), [System tags](/aws/en/database-objects/tags#system-tags), [Add and update tags](/aws/en/database-objects/tags#catalog-explorer), and [Attribute-based access control in Unity Catalog](/aws/en/data-governance/unity-catalog/abac).",
+  "ref_links": [
+    {
+      "text": "How GRANT policies interact with direct grants",
+      "url": "https://docs.databricks.com/aws/en/data-governance/unity-catalog/abac/grant-policies#grant-policies-and-direct-grants"
+    },
+    {
+      "text": "Databricks-provided MCPs",
+      "url": "https://docs.databricks.com/aws/en/agents/mcp-tools/built-in-mcp-services"
+    },
+    {
+      "text": "System tags",
+      "url": "https://docs.databricks.com/aws/en/database-objects/tags#system-tags"
+    },
+    {
+      "text": "Add and update tags",
+      "url": "https://docs.databricks.com/aws/en/database-objects/tags#catalog-explorer"
+    },
+    {
+      "text": "Attribute-based access control in Unity Catalog",
+      "url": "https://docs.databricks.com/aws/en/data-governance/unity-catalog/abac"
+    }
+  ],
+  "source": "rss",
+  "fetched_at": "2026-12-12T00:20:45.803599Z"
+}

@@ -1,0 +1,24 @@
+{
+  "product": "Serverless Private Git is now generally available",
+  "tagline": "Serverless Private Git is now generally available.",
+  "updated": "Dec 11, 2026",
+  "status_label": "GA",
+  "status": "ga",
+  "docs_url": "https://docs.databricks.com/aws/en/repos/serverless-private-git",
+  "source_url": "https://docs.databricks.com/aws/en/release-notes/product/2026/december#serverless-private-git-is-now-generally-available",
+  "what_it_does": "Serverless Private Git is now generally available. It connects Git folders to a private Git server using serverless compute and private connectivity, so you don't need to run a Git proxy cluster. Serverless Private Git is off by default.",
+  "why_it_matters": "note Compute and networking costs apply when serverless compute resources connect to external resources.",
+  "plain_summary": "Serverless Private Git is now generally available. It connects Git folders to a private Git server using serverless compute and private connectivity, so you don't need to run a Git proxy cluster.",
+  "capabilities": [],
+  "prerequisites": [],
+  "use_cases": [],
+  "limitations": [],
+  "architecture": [
+    "Databricks Platform",
+    "Platform"
+  ],
+  "steps": [],
+  "key_takeaway": "Serverless Private Git is now generally available.",
+  "note_id": "2026-12-11-serverless-private-git-is-now-generally-available",
+  "category": "platform"
+}

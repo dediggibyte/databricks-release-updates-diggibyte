@@ -1,0 +1,17 @@
+{
+  "id": "2026-12-09-limit-genie-search-to-specific-users-and-groups",
+  "title": "Limit Genie Search to specific users and groups",
+  "date": "2026-12-09",
+  "url": "https://docs.databricks.com/aws/en/release-notes/product/2026/december#limit-genie-search-to-specific-users-and-groups",
+  "cloud": "aws",
+  "category": "platform",
+  "body": "By default, all account users can use Genie Search. Account admins can now [limit access to specific users and groups](/aws/en/genie/genie-ontology/search-index#manage-access), for example, to pilot Genie Search with one team. Users still see only documents and tickets they can already open in the source.",
+  "ref_links": [
+    {
+      "text": "limit access to specific users and groups",
+      "url": "https://docs.databricks.com/aws/en/genie/genie-ontology/search-index#manage-access"
+    }
+  ],
+  "source": "rss",
+  "fetched_at": "2026-12-12T00:20:45.807036Z"
+}

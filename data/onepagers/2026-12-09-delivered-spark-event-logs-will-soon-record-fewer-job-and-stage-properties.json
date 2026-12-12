@@ -1,0 +1,28 @@
+{
+  "product": "Delivered Spark event logs will soon record fewer job and stage properties",
+  "tagline": "Starting on or after March 15, 2027, Spark event logs that compute log delivery delivers from classic compute on Databricks Runtime 14.3 LTS and above will contain less configuration data.",
+  "updated": "Dec 9, 2026",
+  "status_label": "Update",
+  "status": "changed",
+  "docs_url": "https://docs.databricks.com/aws/en/compute/configure#spark-configuration",
+  "source_url": "https://docs.databricks.com/aws/en/release-notes/whats-coming#delivered-spark-event-logs-will-soon-record-fewer-job-and-stage-properties",
+  "what_it_does": "Starting on or after March 15, 2027, Spark event logs that compute log delivery delivers from classic compute on Databricks Runtime 14.3 LTS and above will contain less configuration data. This change also applies to Lakeflow pipelines that run on classic compute with compute log delivery. After this change, the Properties field of SparkListenerJobStart and SparkListenerStageSubmitted events keeps only a fixed set of job, SQL execution, scheduling, and streaming metadata.",
+  "why_it_matters": "Performance settings The following settings appear under the Performance section of the simple form compute UI: Databricks Runtime versions Use Photon acceleration Worker node type Single node compute Enable autoscaling Advanced performance settings Databricks Runtime versions Databricks Runtime is the set of core components that run on your compute.",
+  "plain_summary": "Starting on or after March 15, 2027, Spark event logs that compute log delivery delivers from classic compute on Databricks Runtime 14.3 LTS and above will contain less configuration data. This change also applies to Lakeflow pipelines that run on classic…",
+  "capabilities": [],
+  "prerequisites": [],
+  "use_cases": [
+    "For data science",
+    "machine learning use cases",
+    "consider Databricks Runtime ML version."
+  ],
+  "limitations": [],
+  "architecture": [
+    "Databricks Platform",
+    "Platform"
+  ],
+  "steps": [],
+  "key_takeaway": "Starting on or after March 15, 2027, Spark event logs that compute log delivery delivers from classic compute on Databricks Runtime 14.3 LTS and above will contain less configuration data.",
+  "note_id": "2026-12-09-delivered-spark-event-logs-will-soon-record-fewer-job-and-stage-properties",
+  "category": "platform"
+}

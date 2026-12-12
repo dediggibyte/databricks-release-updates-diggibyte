@@ -1,0 +1,21 @@
+{
+  "id": "2026-12-09-delivered-spark-event-logs-will-soon-record-fewer-job-and-stage-properties",
+  "title": "Delivered Spark event logs will soon record fewer job and stage properties",
+  "date": "2026-12-09",
+  "url": "https://docs.databricks.com/aws/en/release-notes/whats-coming#delivered-spark-event-logs-will-soon-record-fewer-job-and-stage-properties",
+  "cloud": "aws",
+  "category": "platform",
+  "body": "Starting on or after March 15, 2027, Spark event logs that [compute log delivery](/aws/en/compute/configure#cluster-log-delivery) delivers from classic compute on Databricks Runtime 14.3 LTS and above will contain less configuration data. This change also applies to Lakeflow pipelines that run on classic compute with compute log delivery.\n\nAfter this change, the `Properties` field of `SparkListenerJobStart` and `SparkListenerStageSubmitted` events keeps only a fixed set of job, SQL execution, scheduling, and streaming metadata. It no longer records other properties, such as SQL configuration properties and custom local properties that your code sets with `setLocalProperty`. The `SparkListenerEnvironmentUpdate` event still records the Spark configuration one time for each application. The change doesn't affect other event types, job and query results, serverless compute, or Databricks SQL.\n\nTo check whether your log-analysis tools depend on the removed properties, add the following line to the [Spark configuration](/aws/en/compute/configure#spark-configuration) of the compute, run representative jobs or pipelines, and validate your tools against the newly delivered logs:\n\n```\nspark.databricks.eventLog.filterJobAndStageProperties true\n```\n\nThe setting applies only to events that are logged after it takes effect. The change doesn't cause jobs or pipelines to fail, but log-analysis tools that depend on a removed property can fail or return incomplete results. After the change, the new behavior is permanent and Databricks removes the setting.",
+  "ref_links": [
+    {
+      "text": "compute log delivery",
+      "url": "https://docs.databricks.com/aws/en/compute/configure#cluster-log-delivery"
+    },
+    {
+      "text": "Spark configuration",
+      "url": "https://docs.databricks.com/aws/en/compute/configure#spark-configuration"
+    }
+  ],
+  "source": "rss",
+  "fetched_at": "2026-12-12T00:20:45.810291Z"
+}

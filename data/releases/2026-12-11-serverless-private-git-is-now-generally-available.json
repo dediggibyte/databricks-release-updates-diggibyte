@@ -1,0 +1,17 @@
+{
+  "id": "2026-12-11-serverless-private-git-is-now-generally-available",
+  "title": "Serverless Private Git is now generally available",
+  "date": "2026-12-11",
+  "url": "https://docs.databricks.com/aws/en/release-notes/product/2026/december#serverless-private-git-is-now-generally-available",
+  "cloud": "aws",
+  "category": "platform",
+  "body": "Serverless Private Git is now generally available. It connects Git folders to a private Git server using serverless compute and private connectivity, so you don't need to run a Git proxy cluster. Serverless Private Git is off by default. A workspace admin must turn it on, and workspaces that turned it on during the preview keep that choice. See [Configure Databricks Serverless Private Git](/aws/en/repos/serverless-private-git).",
+  "ref_links": [
+    {
+      "text": "Configure Databricks Serverless Private Git",
+      "url": "https://docs.databricks.com/aws/en/repos/serverless-private-git"
+    }
+  ],
+  "source": "rss",
+  "fetched_at": "2026-12-12T00:20:45.796511Z"
+}

@@ -1,0 +1,17 @@
+{
+  "id": "2026-12-11-set-parameters-for-lakewatch-content-library-rules",
+  "title": "Set parameters for Lakewatch Content library rules",
+  "date": "2026-12-11",
+  "url": "https://docs.databricks.com/aws/en/release-notes/lakewatch#set-parameters-for-lakewatch-content-library-rules",
+  "cloud": "aws",
+  "category": "platform",
+  "body": "You can now set parameters, such as a table or a threshold, when you install a Lakewatch Content library rule. A Content library rule's SQL is now read-only. To edit it, clone the rule as a custom rule. See [Set parameter values](/aws/en/lakewatch/content-library#set-parameter-values).",
+  "ref_links": [
+    {
+      "text": "Set parameter values",
+      "url": "https://docs.databricks.com/aws/en/lakewatch/content-library#set-parameter-values"
+    }
+  ],
+  "source": "rss",
+  "fetched_at": "2026-12-12T00:20:45.794937Z"
+}
