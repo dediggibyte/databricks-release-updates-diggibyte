@@ -1,0 +1,24 @@
+{
+  "product": "Genie Code tasks in Lakeflow Jobs are now available by default for workspaces…",
+  "tagline": "Genie Code tasks in Lakeflow Jobs are now available by default for workspaces with the compliance security profile enabled.",
+  "updated": "Dec 11, 2026",
+  "status_label": "GA",
+  "status": "ga",
+  "docs_url": "https://docs.databricks.com/aws/en/jobs/tasks/genie-code",
+  "source_url": "https://docs.databricks.com/aws/en/release-notes/product/2026/december#genie-code-tasks-in-lakeflow-jobs-are-now-available-by-default-for-workspaces-with-the-compliance-security-profile-enabled",
+  "what_it_does": "Genie Code tasks in Lakeflow Jobs are now available by default for workspaces with the compliance security profile enabled. Use the Genie Code task to run an autonomous agent as part of a job. Genie Code works from a natural language prompt and runs with auto approve.",
+  "why_it_matters": "Genie Code tasks in Lakeflow Jobs are now available by default for workspaces with the compliance security profile enabled.",
+  "plain_summary": "Genie Code tasks in Lakeflow Jobs are now available by default for workspaces with the compliance security profile enabled.",
+  "capabilities": [],
+  "prerequisites": [],
+  "use_cases": [],
+  "limitations": [],
+  "architecture": [
+    "Databricks Platform",
+    "Platform"
+  ],
+  "steps": [],
+  "key_takeaway": "Genie Code tasks in Lakeflow Jobs are now available by default for workspaces with the compliance security profile enabled.",
+  "note_id": "2026-12-11-c6400466",
+  "category": "platform"
+}

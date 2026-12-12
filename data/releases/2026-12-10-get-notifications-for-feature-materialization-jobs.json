@@ -1,0 +1,17 @@
+{
+  "id": "2026-12-10-get-notifications-for-feature-materialization-jobs",
+  "title": "Get notifications for feature materialization jobs",
+  "date": "2026-12-10",
+  "url": "https://docs.databricks.com/aws/en/release-notes/product/2026/december#get-notifications-for-feature-materialization-jobs",
+  "cloud": "aws",
+  "category": "platform",
+  "body": "You can now get notified by email or through workspace notification destinations when a feature materialization job fails, succeeds, or runs longer than a duration you set. See [Configure notifications for materialization jobs](/aws/en/machine-learning/feature-store/materialization-notifications).",
+  "ref_links": [
+    {
+      "text": "Configure notifications for materialization jobs",
+      "url": "https://docs.databricks.com/aws/en/machine-learning/feature-store/materialization-notifications"
+    }
+  ],
+  "source": "rss",
+  "fetched_at": "2026-12-12T22:59:46.094176Z"
+}

@@ -1,0 +1,17 @@
+{
+  "id": "2026-11-20-supervisor-agent-code-execution-requires-approval",
+  "title": "Supervisor Agent code execution requires approval",
+  "date": "2026-11-20",
+  "url": "https://docs.databricks.com/aws/en/release-notes/product/2026/november#supervisor-agent-code-execution-requires-approval",
+  "cloud": "aws",
+  "category": "platform",
+  "body": "Supervisor Agent now requires approval for sandbox code execution by default to help protect against prompt-injection driven writes. Update custom clients, including background workflows, to [handle approval requests](/aws/en/agents/agent-bricks/multi-agent-supervisor#handle-tool-approvals).",
+  "ref_links": [
+    {
+      "text": "handle approval requests",
+      "url": "https://docs.databricks.com/aws/en/agents/agent-bricks/multi-agent-supervisor#handle-tool-approvals"
+    }
+  ],
+  "source": "rss",
+  "fetched_at": "2026-12-12T22:59:46.223554Z"
+}

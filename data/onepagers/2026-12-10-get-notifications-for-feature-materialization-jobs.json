@@ -1,0 +1,24 @@
+{
+  "product": "Get notifications for feature materialization jobs",
+  "tagline": "You can now get notified by email or through workspace notification destinations when a feature materialization job fails, succeeds, or runs longer than a duration you set.",
+  "updated": "Dec 10, 2026",
+  "status_label": "Update",
+  "status": "changed",
+  "docs_url": "https://docs.databricks.com/aws/en/machine-learning/feature-store/materialization-notifications",
+  "source_url": "https://docs.databricks.com/aws/en/release-notes/product/2026/december#get-notifications-for-feature-materialization-jobs",
+  "what_it_does": "You can now get notified by email or through workspace notification destinations when a feature materialization job fails, succeeds, or runs longer than a duration you set. Configure notifications to learn when a feature materialization job fails, succeeds, or runs longer than an expected duration. You can send notifications to email addresses and workspace notification destinations, such as Slack, Microsoft Teams, PagerDuty, or a webhook.",
+  "why_it_matters": "Reduces operational overhead and unlocks new capabilities for data teams on Databricks.",
+  "plain_summary": "You can now get notified by email or through workspace notification destinations when a feature materialization job fails, succeeds, or runs longer than a duration you set.",
+  "capabilities": [],
+  "prerequisites": [],
+  "use_cases": [],
+  "limitations": [],
+  "architecture": [
+    "Databricks Platform",
+    "Platform"
+  ],
+  "steps": [],
+  "key_takeaway": "You can now get notified by email or through workspace notification destinations when a feature materialization job fails, succeeds, or runs longer than a duration you set.",
+  "note_id": "2026-12-10-get-notifications-for-feature-materialization-jobs",
+  "category": "platform"
+}

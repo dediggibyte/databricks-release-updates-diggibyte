@@ -1,0 +1,44 @@
+{
+  "product": "Supervisor Agent code execution requires approval",
+  "tagline": "Supervisor Agent now requires approval for sandbox code execution by default to help protect against prompt injection driven writes.",
+  "updated": "Nov 20, 2026",
+  "status_label": "Update",
+  "status": "changed",
+  "docs_url": "https://docs.databricks.com/aws/en/agents/agent-bricks/multi-agent-supervisor#handle-tool-approvals",
+  "source_url": "https://docs.databricks.com/aws/en/release-notes/product/2026/november#supervisor-agent-code-execution-requires-approval",
+  "what_it_does": "Supervisor Agent now requires approval for sandbox code execution by default to help protect against prompt injection driven writes. Update custom clients, including background workflows, to handle approval requests. Legacy Supervisor Agent is a legacy offering and is not recommended for new systems.",
+  "why_it_matters": "You can improve their coordination based on natural language feedback from your subject matter experts.",
+  "plain_summary": "Supervisor Agent now requires approval for sandbox code execution by default to help protect against prompt injection driven writes. Update custom clients, including background workflows, to handle approval requests.",
+  "capabilities": [
+    {
+      "title": "Serverless compute available (enabled by",
+      "desc": "Serverless compute available (enabled by default in workspaces with Unity Catalog in a supported region)."
+    },
+    {
+      "title": "Unity Catalog enabled. See Enable",
+      "desc": "Unity Catalog enabled. See Enable a workspace for Unity Catalog."
+    },
+    {
+      "title": "Access to Model Serving",
+      "desc": "Access to Model Serving."
+    },
+    {
+      "title": "Access to a serverless usage",
+      "desc": "Access to a serverless usage policy with a nonzero budget. A workspace in one of the supported regions. You must have agents or…"
+    }
+  ],
+  "prerequisites": [],
+  "use_cases": [
+    "Provide market analysis",
+    "usage data."
+  ],
+  "limitations": [],
+  "architecture": [
+    "Databricks Platform",
+    "Platform"
+  ],
+  "steps": [],
+  "key_takeaway": "Supervisor Agent now requires approval for sandbox code execution by default to help protect against prompt injection driven writes.",
+  "note_id": "2026-11-20-supervisor-agent-code-execution-requires-approval",
+  "category": "platform"
+}
