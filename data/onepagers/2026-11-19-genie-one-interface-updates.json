@@ -1,0 +1,24 @@
+{
+  "product": "Genie One interface updates",
+  "tagline": "The Genie One interface has a refreshed visual design and streamlined navigation.",
+  "updated": "Nov 19, 2026",
+  "status_label": "Update",
+  "status": "changed",
+  "docs_url": "https://docs.databricks.com/aws/en/ai-bi/release-notes/2026#genie-one-interface-updates",
+  "source_url": "https://docs.databricks.com/aws/en/ai-bi/release-notes/2026#genie-one-interface-updates",
+  "what_it_does": "The Genie One interface has a refreshed visual design and streamlined navigation. The More menu now groups Agents, Discover, Schedules, Skills, Connectors, and Memory. The refreshed Inbox makes it easier to find and organize chats and scheduled tasks with search, pinned items, status and date filters, and options to group items by time, status, or scheduled activity.",
+  "why_it_matters": "Reduces operational overhead and unlocks new capabilities for data teams on Databricks.",
+  "plain_summary": "The Genie One interface has a refreshed visual design and streamlined navigation. The More menu now groups Agents, Discover, Schedules, Skills, Connectors, and Memory.",
+  "capabilities": [],
+  "prerequisites": [],
+  "use_cases": [],
+  "limitations": [],
+  "architecture": [
+    "Databricks Platform",
+    "Platform"
+  ],
+  "steps": [],
+  "key_takeaway": "The Genie One interface has a refreshed visual design and streamlined navigation.",
+  "note_id": "2026-11-19-genie-one-interface-updates",
+  "category": "platform"
+}

@@ -1,0 +1,17 @@
+{
+  "id": "2026-12-10-planned-maintenance-for-lakebase-system-tables",
+  "title": "Planned maintenance for Lakebase system tables",
+  "date": "2026-12-10",
+  "url": "https://docs.databricks.com/aws/en/release-notes/whats-coming#planned-maintenance-for-lakebase-system-tables",
+  "cloud": "aws",
+  "category": "platform",
+  "body": "Databricks is updating how it stores observability data in the `system.lakebase` system tables. During this maintenance, you may see metric resets or gaps in historical telemetry.\n\nSee [Lakebase system table reference](/aws/en/admin/system-tables/lakebase).",
+  "ref_links": [
+    {
+      "text": "Lakebase system table reference",
+      "url": "https://docs.databricks.com/aws/en/admin/system-tables/lakebase"
+    }
+  ],
+  "source": "rss",
+  "fetched_at": "2026-12-15T03:25:27.491486Z"
+}

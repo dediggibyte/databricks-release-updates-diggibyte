@@ -1,0 +1,33 @@
+{
+  "product": "ai_top_drivers will soon be available by default for workspaces with the…",
+  "tagline": "Starting in mid January 2027, ai top drivers will be available by default for workspaces with the compliance security profile enabled.",
+  "updated": "Dec 11, 2026",
+  "status_label": "Update",
+  "status": "changed",
+  "docs_url": "https://docs.databricks.com/aws/en/security/privacy/security-profile",
+  "source_url": "https://docs.databricks.com/aws/en/release-notes/whats-coming#ai_top_drivers-will-soon-be-available-by-default-for-workspaces-with-the-compliance-security-profile-enabled",
+  "what_it_does": "Starting in mid January 2027, ai top drivers will be available by default for workspaces with the compliance security profile enabled. ai top drivers is a table valued function for contribution analysis. It ranks the dimension values, or pairs of values, that contribute the most to a change in a metric between a control group and a test group.",
+  "why_it_matters": "Starting in mid January 2027, ai top drivers will be available by default for workspaces with the compliance security profile enabled.",
+  "plain_summary": "Starting in mid January 2027, ai top drivers will be available by default for workspaces with the compliance security profile enabled. ai top drivers is a table valued function for contribution analysis.",
+  "capabilities": [
+    {
+      "title": "A CIS Level 1 hardened",
+      "desc": "A CIS Level 1 hardened image"
+    },
+    {
+      "title": "FIPS 140 validated encryption modules",
+      "desc": "FIPS 140 validated encryption modules Automatic cluster updates, ensuring clusters have the latest updates by periodically…"
+    }
+  ],
+  "prerequisites": [],
+  "use_cases": [],
+  "limitations": [],
+  "architecture": [
+    "Databricks Platform",
+    "Platform"
+  ],
+  "steps": [],
+  "key_takeaway": "Starting in mid January 2027, ai top drivers will be available by default for workspaces with the compliance security profile enabled.",
+  "note_id": "2026-12-11-79554759",
+  "category": "platform"
+}

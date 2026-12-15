@@ -1,0 +1,17 @@
+{
+  "id": "2026-12-11-lakewatch-explorations",
+  "title": "Lakewatch Explorations",
+  "date": "2026-12-11",
+  "url": "https://docs.databricks.com/aws/en/release-notes/lakewatch#lakewatch-explorations",
+  "cloud": "aws",
+  "category": "platform",
+  "body": "Lakewatch now includes Explorations, a new way to query your security data. An exploration saves your SQL with its results and a revision for each run, so you can refine and extend the results later. You can share a reusable definition with your team, create a permalink to saved results, and generate SQL from a question. Explorations are replacing the query page, which is retired on January 1, 2027. Until then, you see the query page only if you've created queries. Migrate any queries you want to keep before that date. See [Explore security data with Lakewatch explorations](/aws/en/lakewatch/explorations).",
+  "ref_links": [
+    {
+      "text": "Explore security data with Lakewatch explorations",
+      "url": "https://docs.databricks.com/aws/en/lakewatch/explorations"
+    }
+  ],
+  "source": "rss",
+  "fetched_at": "2026-12-15T03:25:27.481093Z"
+}

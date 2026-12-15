@@ -1,0 +1,17 @@
+{
+  "id": "2026-12-14-databricks-runtime-19-december-14-2026",
+  "title": "Databricks Runtime 19: December 14, 2026",
+  "date": "2026-12-14",
+  "url": "https://docs.databricks.com/aws/en/release-notes/runtime/19#databricks-runtime-19-december-14-2026",
+  "cloud": "aws",
+  "category": "platform",
+  "body": "### New features and improvements\n\n* **Lakebase streaming sink supports PostgreSQL 19**: The Lakebase streaming sink now supports writing to Lakebase databases running PostgreSQL 19. Supported PostgreSQL versions are now 14 through 19. See [Connect to Lakebase](/aws/en/structured-streaming/lakebase).\n\n### Bug fixes\n\n* Operating system security updates.",
+  "ref_links": [
+    {
+      "text": "Connect to Lakebase",
+      "url": "https://docs.databricks.com/aws/en/structured-streaming/lakebase"
+    }
+  ],
+  "source": "rss",
+  "fetched_at": "2026-12-15T03:25:27.478252Z"
+}

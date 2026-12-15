@@ -1,0 +1,21 @@
+{
+  "id": "2026-12-09-sentinelone-activity-logs-connector-is-in-private-preview",
+  "title": "SentinelOne Activity Logs connector is in Private Preview",
+  "date": "2026-12-09",
+  "url": "https://docs.databricks.com/aws/en/release-notes/product/2026/december#sentinelone-activity-logs-connector-is-in-private-preview",
+  "cloud": "aws",
+  "category": "platform",
+  "body": "The managed SentinelOne Activity Logs connector in Lakeflow Connect is in [Private Preview](/aws/en/release-notes/release-types). Ingest activity logs from SentinelOne into Unity Catalog tables. To try the connector, reach out to your Databricks contact. See [SentinelOne Activity Logs connector](/aws/en/ingestion/lakeflow-connect/sentinel-one-activity-logs).",
+  "ref_links": [
+    {
+      "text": "Private Preview",
+      "url": "https://docs.databricks.com/aws/en/release-notes/release-types"
+    },
+    {
+      "text": "SentinelOne Activity Logs connector",
+      "url": "https://docs.databricks.com/aws/en/ingestion/lakeflow-connect/sentinel-one-activity-logs"
+    }
+  ],
+  "source": "rss",
+  "fetched_at": "2026-12-15T03:25:27.494248Z"
+}

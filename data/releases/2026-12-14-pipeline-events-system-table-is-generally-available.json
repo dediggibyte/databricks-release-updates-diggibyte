@@ -1,0 +1,25 @@
+{
+  "id": "2026-12-14-pipeline-events-system-table-is-generally-available",
+  "title": "Pipeline events system table is generally available",
+  "date": "2026-12-14",
+  "url": "https://docs.databricks.com/aws/en/release-notes/product/2026/december#pipeline-events-system-table-is-generally-available",
+  "cloud": "aws",
+  "category": "platform",
+  "body": "The `pipeline_events` system table is now [generally available](/aws/en/release-notes/release-types) as `system.lakeflow.pipeline_events`. It records [Lakeflow pipelines](/aws/en/ldp) event log entries for every pipeline and update across all workspaces in a region, including lifecycle transitions, flow progress, data quality results, and errors, and keeps them after a pipeline is deleted. The earlier `system.lakeflow_pipeline_events_preview.pipeline_events` path also returns the same data. Update your queries to use `system.lakeflow.pipeline_events`.\n\nSee [Pipeline events system table reference](/aws/en/admin/system-tables/pipeline-events).",
+  "ref_links": [
+    {
+      "text": "generally available",
+      "url": "https://docs.databricks.com/aws/en/release-notes/release-types"
+    },
+    {
+      "text": "Lakeflow pipelines",
+      "url": "https://docs.databricks.com/aws/en/ldp"
+    },
+    {
+      "text": "Pipeline events system table reference",
+      "url": "https://docs.databricks.com/aws/en/admin/system-tables/pipeline-events"
+    }
+  ],
+  "source": "rss",
+  "fetched_at": "2026-12-15T03:25:27.476757Z"
+}

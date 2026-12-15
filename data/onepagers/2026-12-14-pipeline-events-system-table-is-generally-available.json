@@ -1,0 +1,33 @@
+{
+  "product": "Pipeline events system table is generally available",
+  "tagline": "The pipeline events system table is now generally available as system.lakeflow.pipeline events.",
+  "updated": "Dec 14, 2026",
+  "status_label": "GA",
+  "status": "ga",
+  "docs_url": "https://docs.databricks.com/aws/en/admin/system-tables/pipeline-events",
+  "source_url": "https://docs.databricks.com/aws/en/release-notes/product/2026/december#pipeline-events-system-table-is-generally-available",
+  "what_it_does": "The pipeline events system table is now generally available as system.lakeflow.pipeline events. It records Lakeflow pipelines event log entries for every pipeline and update across all workspaces in a region, including lifecycle transitions, flow progress, data quality results, and errors, and keeps them after a pipeline is deleted. The earlier system.lakeflow pipeline events preview.pipeline events path also returns the same data.",
+  "why_it_matters": "Reduces operational overhead and unlocks new capabilities for data teams on Databricks.",
+  "plain_summary": "The pipeline events system table is now generally available as system.lakeflow.pipeline events. It records Lakeflow pipelines event log entries for every pipeline and update across all workspaces in a region, including lifecycle transitions, flow progress…",
+  "capabilities": [
+    {
+      "title": "Be both a metastore admin",
+      "desc": "Be both a metastore admin and an account admin, or"
+    },
+    {
+      "title": "Have USE and SELECT permissions",
+      "desc": "Have USE and SELECT permissions on the system schemas. See Grant access to system tables."
+    }
+  ],
+  "prerequisites": [],
+  "use_cases": [],
+  "limitations": [],
+  "architecture": [
+    "Databricks Platform",
+    "Platform"
+  ],
+  "steps": [],
+  "key_takeaway": "The pipeline events system table is now generally available as system.lakeflow.pipeline events.",
+  "note_id": "2026-12-14-pipeline-events-system-table-is-generally-available",
+  "category": "platform"
+}

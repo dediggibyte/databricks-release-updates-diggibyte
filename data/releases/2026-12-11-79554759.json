@@ -1,0 +1,21 @@
+{
+  "id": "2026-12-11-79554759",
+  "title": "ai_top_drivers will soon be available by default for workspaces with the compliance security profile enabled",
+  "date": "2026-12-11",
+  "url": "https://docs.databricks.com/aws/en/release-notes/whats-coming#ai_top_drivers-will-soon-be-available-by-default-for-workspaces-with-the-compliance-security-profile-enabled",
+  "cloud": "aws",
+  "category": "platform",
+  "body": "Starting in mid-January 2027, [`ai_top_drivers`](/aws/en/sql/language-manual/functions/ai_top_drivers) will be available by default for workspaces with the [compliance security profile](/aws/en/security/privacy/security-profile) enabled.\n\n`ai_top_drivers` is a table-valued function for contribution analysis. It ranks the dimension values, or pairs of values, that contribute the most to a change in a metric between a control group and a test group.",
+  "ref_links": [
+    {
+      "text": "ai_top_drivers",
+      "url": "https://docs.databricks.com/aws/en/sql/language-manual/functions/ai_top_drivers"
+    },
+    {
+      "text": "compliance security profile",
+      "url": "https://docs.databricks.com/aws/en/security/privacy/security-profile"
+    }
+  ],
+  "source": "rss",
+  "fetched_at": "2026-12-15T03:25:27.486965Z"
+}

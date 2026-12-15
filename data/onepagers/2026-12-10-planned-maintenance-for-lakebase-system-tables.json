@@ -1,0 +1,24 @@
+{
+  "product": "Planned maintenance for Lakebase system tables",
+  "tagline": "Databricks is updating how it stores observability data in the system.lakebase system tables.",
+  "updated": "Dec 10, 2026",
+  "status_label": "Update",
+  "status": "changed",
+  "docs_url": "https://docs.databricks.com/aws/en/admin/system-tables/lakebase",
+  "source_url": "https://docs.databricks.com/aws/en/release-notes/whats-coming#planned-maintenance-for-lakebase-system-tables",
+  "what_it_does": "Databricks is updating how it stores observability data in the system.lakebase system tables. During this maintenance, you may see metric resets or gaps in historical telemetry. Beta The Lakebase system tables are in Beta.",
+  "why_it_matters": "Access Access to system tables is governed by Unity Catalog.",
+  "plain_summary": "Databricks is updating how it stores observability data in the system.lakebase system tables. During this maintenance, you may see metric resets or gaps in historical telemetry.",
+  "capabilities": [],
+  "prerequisites": [],
+  "use_cases": [],
+  "limitations": [],
+  "architecture": [
+    "Databricks Platform",
+    "Platform"
+  ],
+  "steps": [],
+  "key_takeaway": "Databricks is updating how it stores observability data in the system.lakebase system tables.",
+  "note_id": "2026-12-10-planned-maintenance-for-lakebase-system-tables",
+  "category": "platform"
+}

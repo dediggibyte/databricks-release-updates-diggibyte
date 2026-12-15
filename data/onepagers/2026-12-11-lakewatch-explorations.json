@@ -1,0 +1,24 @@
+{
+  "product": "Lakewatch Explorations",
+  "tagline": "Lakewatch now includes Explorations, a new way to query your security data.",
+  "updated": "Dec 11, 2026",
+  "status_label": "Update",
+  "status": "changed",
+  "docs_url": "https://docs.databricks.com/aws/en/lakewatch/explorations",
+  "source_url": "https://docs.databricks.com/aws/en/release-notes/lakewatch#lakewatch-explorations",
+  "what_it_does": "Lakewatch now includes Explorations, a new way to query your security data. An exploration saves your SQL with its results and a revision for each run, so you can refine and extend the results later. You can share a reusable definition with your team, create a permalink to saved results, and generate SQL from a question.",
+  "why_it_matters": "Lakewatch now includes Explorations, a new way to query your security data.",
+  "plain_summary": "Lakewatch now includes Explorations, a new way to query your security data. An exploration saves your SQL with its results and a revision for each run, so you can refine and extend the results later.",
+  "capabilities": [],
+  "prerequisites": [],
+  "use_cases": [],
+  "limitations": [],
+  "architecture": [
+    "Databricks Platform",
+    "Platform"
+  ],
+  "steps": [],
+  "key_takeaway": "Lakewatch now includes Explorations, a new way to query your security data.",
+  "note_id": "2026-12-11-lakewatch-explorations",
+  "category": "platform"
+}

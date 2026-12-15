@@ -1,0 +1,24 @@
+{
+  "product": "Preview a conversion to liquid clustering with a dry run",
+  "tagline": "REPLACE PARTITIONED BY WITH CLUSTER BY now supports DRY RUN in Databricks Runtime 19 and above.",
+  "updated": "Dec 11, 2026",
+  "status_label": "Update",
+  "status": "changed",
+  "docs_url": "https://docs.databricks.com/aws/en/tables/convert-to-liquid-clustering#dry-run",
+  "source_url": "https://docs.databricks.com/aws/en/release-notes/product/2026/december#preview-a-conversion-to-liquid-clustering-with-a-dry-run",
+  "what_it_does": "REPLACE PARTITIONED BY WITH CLUSTER BY now supports DRY RUN in Databricks Runtime 19 and above. A dry run reports how many data files a conversion to liquid clustering rewrites, without modifying the table. In Databricks Runtime 18.1 and above, to convert an existing partitioned Delta Lake table to liquid clustering, use REPLACE PARTITIONED BY WITH CLUSTER BY in an ALTER TABLE statement.",
+  "why_it_matters": "Conversion minimizes reader and writer downtime and supports both external and managed tables.",
+  "plain_summary": "REPLACE PARTITIONED BY WITH CLUSTER BY now supports DRY RUN in Databricks Runtime 19 and above. A dry run reports how many data files a conversion to liquid clustering rewrites, without modifying the table.",
+  "capabilities": [],
+  "prerequisites": [],
+  "use_cases": [],
+  "limitations": [],
+  "architecture": [
+    "Databricks Platform",
+    "Platform"
+  ],
+  "steps": [],
+  "key_takeaway": "REPLACE PARTITIONED BY WITH CLUSTER BY now supports DRY RUN in Databricks Runtime 19 and above.",
+  "note_id": "2026-12-11-preview-a-conversion-to-liquid-clustering-with-a-dry-run",
+  "category": "platform"
+}

@@ -1,0 +1,17 @@
+{
+  "id": "2026-12-11-preview-a-conversion-to-liquid-clustering-with-a-dry-run",
+  "title": "Preview a conversion to liquid clustering with a dry run",
+  "date": "2026-12-11",
+  "url": "https://docs.databricks.com/aws/en/release-notes/product/2026/december#preview-a-conversion-to-liquid-clustering-with-a-dry-run",
+  "cloud": "aws",
+  "category": "platform",
+  "body": "`ALTER TABLE ... REPLACE PARTITIONED BY WITH CLUSTER BY` now supports `DRY RUN` in Databricks Runtime 19 and above. A dry run reports how many data files a conversion to liquid clustering rewrites, without modifying the table. See [Preview a conversion with a dry run](/aws/en/tables/convert-to-liquid-clustering#dry-run).",
+  "ref_links": [
+    {
+      "text": "Preview a conversion with a dry run",
+      "url": "https://docs.databricks.com/aws/en/tables/convert-to-liquid-clustering#dry-run"
+    }
+  ],
+  "source": "rss",
+  "fetched_at": "2026-12-15T03:25:27.484513Z"
+}

@@ -1,0 +1,17 @@
+{
+  "id": "2026-12-11-ai-top-drivers-is-now-generally-available",
+  "title": "ai_top_drivers is now generally available",
+  "date": "2026-12-11",
+  "url": "https://docs.databricks.com/aws/en/release-notes/product/2026/december#ai_top_drivers-is-now-generally-available",
+  "cloud": "aws",
+  "category": "platform",
+  "body": "The `ai_top_drivers` function is now generally available in Databricks SQL and Databricks Runtime. Use it to find the dimension values that contribute most to a change in a metric between a control group and a test group. See [`ai_top_drivers` function](/aws/en/sql/language-manual/functions/ai_top_drivers).",
+  "ref_links": [
+    {
+      "text": "ai_top_drivers function",
+      "url": "https://docs.databricks.com/aws/en/sql/language-manual/functions/ai_top_drivers"
+    }
+  ],
+  "source": "rss",
+  "fetched_at": "2026-12-15T03:25:27.482639Z"
+}
