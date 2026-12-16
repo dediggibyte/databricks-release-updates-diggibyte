@@ -1,0 +1,33 @@
+{
+  "product": "Account-level context-based ingress policies are now generally available",
+  "tagline": "Account level context based ingress policies are now generally available.",
+  "updated": "Dec 14, 2026",
+  "status_label": "GA",
+  "status": "ga",
+  "docs_url": "https://docs.databricks.com/aws/en/security/network/front-end/manage-ingress-account",
+  "source_url": "https://docs.databricks.com/aws/en/release-notes/product/2026/december#account-level-context-based-ingress-policies-are-now-generally-available",
+  "what_it_does": "Account level context based ingress policies are now generally available. Control public and private access to the account console and account APIs. The account level context based ingress policy controls access to account level resources, such as the account console, account level Genie One, and account APIs.",
+  "why_it_matters": "From the account console, click Security.",
+  "plain_summary": "Account level context based ingress policies are now generally available. Control public and private access to the account console and account APIs.",
+  "capabilities": [
+    {
+      "title": "Read + write (default): Matches",
+      "desc": "Read + write (default): Matches all account API requests."
+    },
+    {
+      "title": "Read: Matches only GET and",
+      "desc": "Read: Matches only GET and HEAD account API requests. The rule checks only the HTTP method, not what the API does."
+    }
+  ],
+  "prerequisites": [],
+  "use_cases": [],
+  "limitations": [],
+  "architecture": [
+    "Databricks Platform",
+    "Platform"
+  ],
+  "steps": [],
+  "key_takeaway": "Account level context based ingress policies are now generally available.",
+  "note_id": "2026-12-14-account-level-context-based-ingress-policies-are-now-generally-available",
+  "category": "platform"
+}

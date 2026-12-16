@@ -1,0 +1,17 @@
+{
+  "id": "2026-12-15-gpt-gemini-glm-kimi-and-deepseek-models-support-the-anthropic-messages-api",
+  "title": "GPT, Gemini, GLM, Kimi, and DeepSeek models support the Anthropic Messages API",
+  "date": "2026-12-15",
+  "url": "https://docs.databricks.com/aws/en/release-notes/product/2026/december#gpt-gemini-glm-kimi-and-deepseek-models-support-the-anthropic-messages-api",
+  "cloud": "aws",
+  "category": "platform",
+  "body": "Unity Gateway translates Anthropic Messages API requests for supported GPT, Gemini, GLM, Kimi, and DeepSeek models. Coding agents and other clients that use the Messages API can use these models in addition to Claude models. To check which models each coding agent supports, see [Supported models](/aws/en/ai-gateway/coding-agent-supported-agents#supported-models).",
+  "ref_links": [
+    {
+      "text": "Supported models",
+      "url": "https://docs.databricks.com/aws/en/ai-gateway/coding-agent-supported-agents#supported-models"
+    }
+  ],
+  "source": "rss",
+  "fetched_at": "2026-12-16T02:52:54.855042Z"
+}

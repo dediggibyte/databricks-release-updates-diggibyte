@@ -1,0 +1,24 @@
+{
+  "product": "Managed warehouse for MLflow is now in Public Preview",
+  "tagline": "Managed warehouse for MLflow is now in Public Preview.",
+  "updated": "Dec 14, 2026",
+  "status_label": "Public Preview",
+  "status": "public-preview",
+  "docs_url": "https://docs.databricks.com/aws/en/mlflow3/genai/tracing/managed-warehouse",
+  "source_url": "https://docs.databricks.com/aws/en/release-notes/product/2026/december#managed-warehouse-for-mlflow-is-now-in-public-preview",
+  "what_it_does": "Managed warehouse for MLflow is now in Public Preview. You can view traces stored in Unity Catalog in the MLflow UI without selecting a SQL warehouse. Beta This feature is in Beta.",
+  "why_it_matters": "With managed warehouse, MLflow manages an optimized warehouse that can execute these queries with low latency and provide a more interactive experience in the UI.",
+  "plain_summary": "Managed warehouse for MLflow is now in Public Preview. You can view traces stored in Unity Catalog in the MLflow UI without selecting a SQL warehouse.",
+  "capabilities": [],
+  "prerequisites": [],
+  "use_cases": [],
+  "limitations": [],
+  "architecture": [
+    "Databricks Platform",
+    "Platform"
+  ],
+  "steps": [],
+  "key_takeaway": "Managed warehouse for MLflow is now in Public Preview.",
+  "note_id": "2026-12-14-managed-warehouse-for-mlflow-is-now-in-public-preview",
+  "category": "platform"
+}

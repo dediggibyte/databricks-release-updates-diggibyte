@@ -1,0 +1,37 @@
+{
+  "product": "Send Lakewatch alerts by email",
+  "tagline": "Lakewatch can now send alerts by email through a workspace email notification destination.",
+  "updated": "Dec 15, 2026",
+  "status_label": "Update",
+  "status": "changed",
+  "docs_url": "https://docs.databricks.com/aws/en/lakewatch/alerts/alert-destinations/email",
+  "source_url": "https://docs.databricks.com/aws/en/release-notes/product/2026/december#send-lakewatch-alerts-by-email",
+  "what_it_does": "Lakewatch can now send alerts by email through a workspace email notification destination. Beta Lakewatch is in Beta. Workspace admins can control access to this feature from the Previews page.",
+  "why_it_matters": "The subject starts with \"Lakewatch security alert\", or \"Lakewatch system alert\" for a system error, followed by the alert's ID.",
+  "plain_summary": "Lakewatch can now send alerts by email through a workspace email notification destination.",
+  "capabilities": [
+    {
+      "title": "If the notification destination has",
+      "desc": "If the notification destination has more than 50 addresses, remove addresses from it, or choose a notification destination with…"
+    },
+    {
+      "title": "If the notification destination was",
+      "desc": "If the notification destination was deleted or can't be used anymore, choose another notification destination and save."
+    },
+    {
+      "title": "If the notification destination still",
+      "desc": "If the notification destination still works, set Alert destination to Off and save. Then set it back to Databricks notification…"
+    }
+  ],
+  "prerequisites": [],
+  "use_cases": [],
+  "limitations": [],
+  "architecture": [
+    "Databricks Platform",
+    "Platform"
+  ],
+  "steps": [],
+  "key_takeaway": "Lakewatch can now send alerts by email through a workspace email notification destination.",
+  "note_id": "2026-12-15-send-lakewatch-alerts-by-email",
+  "category": "platform"
+}

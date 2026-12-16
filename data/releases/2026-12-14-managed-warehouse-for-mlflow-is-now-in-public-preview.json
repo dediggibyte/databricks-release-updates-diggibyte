@@ -1,0 +1,21 @@
+{
+  "id": "2026-12-14-managed-warehouse-for-mlflow-is-now-in-public-preview",
+  "title": "Managed warehouse for MLflow is now in Public Preview",
+  "date": "2026-12-14",
+  "url": "https://docs.databricks.com/aws/en/release-notes/product/2026/december#managed-warehouse-for-mlflow-is-now-in-public-preview",
+  "cloud": "aws",
+  "category": "platform",
+  "body": "Managed warehouse for MLflow is now in [Public Preview](/aws/en/release-notes/release-types). You can view traces stored in Unity Catalog in the MLflow UI without selecting a SQL warehouse. See [Managed warehouse for MLflow traces](/aws/en/mlflow3/genai/tracing/managed-warehouse).",
+  "ref_links": [
+    {
+      "text": "Public Preview",
+      "url": "https://docs.databricks.com/aws/en/release-notes/release-types"
+    },
+    {
+      "text": "Managed warehouse for MLflow traces",
+      "url": "https://docs.databricks.com/aws/en/mlflow3/genai/tracing/managed-warehouse"
+    }
+  ],
+  "source": "rss",
+  "fetched_at": "2026-12-16T02:52:54.862563Z"
+}

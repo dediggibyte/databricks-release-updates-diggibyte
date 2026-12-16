@@ -1,0 +1,24 @@
+{
+  "product": "Lakehouse//RT captures table lineage (Public Preview)",
+  "tagline": "Unity Catalog captures table level lineage for read queries on Lakehouse//RT warehouses, including reads through views and common table expressions (CTEs).",
+  "updated": "Dec 17, 2026",
+  "status_label": "Public Preview",
+  "status": "public-preview",
+  "docs_url": "https://docs.databricks.com/aws/en/compute/sql-warehouse/real-time#lineage",
+  "source_url": "https://docs.databricks.com/aws/en/release-notes/product/2026/december#lakehousert-captures-table-lineage-public-preview",
+  "what_it_does": "Unity Catalog captures table level lineage for read queries on Lakehouse//RT warehouses, including reads through views and common table expressions (CTEs). The reads appear in Catalog Explorer and the lineage system tables. Public Preview This feature is in Public Preview.",
+  "why_it_matters": "Performance characteristics and the supported feature set can change.",
+  "plain_summary": "Unity Catalog captures table level lineage for read queries on Lakehouse//RT warehouses, including reads through views and common table expressions (CTEs). The reads appear in Catalog Explorer and the lineage system tables.",
+  "capabilities": [],
+  "prerequisites": [],
+  "use_cases": [],
+  "limitations": [],
+  "architecture": [
+    "Databricks Platform",
+    "Platform"
+  ],
+  "steps": [],
+  "key_takeaway": "Unity Catalog captures table level lineage for read queries on Lakehouse//RT warehouses, including reads through views and common table expressions (CTEs).",
+  "note_id": "2026-12-17-lakehouse-rt-captures-table-lineage-public-preview",
+  "category": "platform"
+}

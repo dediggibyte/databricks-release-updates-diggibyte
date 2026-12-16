@@ -1,0 +1,41 @@
+{
+  "product": "Lakeflow Designer updates",
+  "tagline": "The following updates are now available in Lakeflow Designer: New Prepare actions and options: The Prepare operator has new Parse XML, Build JSON, Base64 encode, Convert binary, and Split text…",
+  "updated": "Dec 14, 2026",
+  "status_label": "GA",
+  "status": "ga",
+  "docs_url": "https://docs.databricks.com/aws/en/designer/built-in-operators#visualization",
+  "source_url": "https://docs.databricks.com/aws/en/release-notes/product/2026/december#lakeflow-designer-updates",
+  "what_it_does": "The following updates are now available in Lakeflow Designer: New Prepare actions and options: The Prepare operator has new Parse XML, Build JSON, Base64 encode, Convert binary, and Split text actions. Additionally, Fill nulls can now fill with the column's average, median, or most common value, and Rename columns can remove a prefix or suffix. Read workspace folders and filter folder files: A Source operator can read every file in a workspace folder, in addition to Unity Catalog volumes and volume folders.",
+  "why_it_matters": "Reduce the rows upstream before sending.",
+  "plain_summary": "The following updates are now available in Lakeflow Designer: New Prepare actions and options: The Prepare operator has new Parse XML, Build JSON, Base64 encode, Convert binary, and Split text actions. Additionally, Fill nulls can now fill with the column's…",
+  "capabilities": [
+    {
+      "title": "Downstream execution continues",
+      "desc": "Downstream execution continues."
+    },
+    {
+      "title": "Rows that pass every enabled",
+      "desc": "Rows that pass every enabled check are sent to Passed."
+    },
+    {
+      "title": "Rows that fail at least",
+      "desc": "Rows that fail at least one enabled check are sent to Failed."
+    },
+    {
+      "title": "Errors contains one row for",
+      "desc": "Errors contains one row for each failed check, including its type, severity, and message."
+    }
+  ],
+  "prerequisites": [],
+  "use_cases": [],
+  "limitations": [],
+  "architecture": [
+    "Databricks Platform",
+    "Platform"
+  ],
+  "steps": [],
+  "key_takeaway": "The following updates are now available in Lakeflow Designer: New Prepare actions and options: The Prepare operator has new Parse XML, Build JSON, Base64 encode, Convert binary, and Split text…",
+  "note_id": "2026-12-14-lakeflow-designer-updates",
+  "category": "platform"
+}

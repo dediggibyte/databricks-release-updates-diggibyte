@@ -1,0 +1,24 @@
+{
+  "product": "Simba Spark ODBC Driver support will end",
+  "tagline": "The Simba Spark ODBC Driver is deprecated, and Databricks no longer publishes new versions of it.",
+  "updated": "Nov 23, 2026",
+  "status_label": "Update",
+  "status": "changed",
+  "docs_url": "https://docs.databricks.com/aws/en/integrations/odbc/migration",
+  "source_url": "https://docs.databricks.com/aws/en/release-notes/whats-coming#simba-spark-odbc-driver-support-will-end",
+  "what_it_does": "The Simba Spark ODBC Driver is deprecated, and Databricks no longer publishes new versions of it. Support for the driver ends in March 2027, and Databricks expects customers to migrate by then. After that, Databricks will remove the driver archive downloads.",
+  "why_it_matters": "Databricks recommends migrating to the new driver to gain access to the latest features and improvements.",
+  "plain_summary": "The Simba Spark ODBC Driver is deprecated, and Databricks no longer publishes new versions of it. Support for the driver ends in March 2027, and Databricks expects customers to migrate by then.",
+  "capabilities": [],
+  "prerequisites": [],
+  "use_cases": [],
+  "limitations": [],
+  "architecture": [
+    "Databricks Platform",
+    "Platform"
+  ],
+  "steps": [],
+  "key_takeaway": "The Simba Spark ODBC Driver is deprecated, and Databricks no longer publishes new versions of it.",
+  "note_id": "2026-11-23-simba-spark-odbc-driver-support-will-end",
+  "category": "platform"
+}

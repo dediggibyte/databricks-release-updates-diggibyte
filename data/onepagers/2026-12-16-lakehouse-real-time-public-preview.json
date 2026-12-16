@@ -1,0 +1,40 @@
+{
+  "product": "Lakehouse Real-Time (Public Preview)",
+  "tagline": "Lakehouse Real Time (Lakehouse//RT) is now in Public Preview.",
+  "updated": "Dec 16, 2026",
+  "status_label": "Public Preview",
+  "status": "public-preview",
+  "docs_url": "https://docs.databricks.com/aws/en/compute/sql-warehouse/real-time",
+  "source_url": "https://docs.databricks.com/aws/en/release-notes/product/2026/december#lakehouse-real-time-public-preview",
+  "what_it_does": "Lakehouse Real Time (Lakehouse//RT) is now in Public Preview. Lakehouse//RT is a serverless SQL warehouse type built for low latency, high concurrency workloads, delivering sub second SQL read queries against Unity Catalog tables. Use it to serve analytical data to applications, run operational analytics, and power dashboards for hundreds to thousands of concurrent users.",
+  "why_it_matters": "Lakehouse//RT is a serverless SQL warehouse type built for low latency, high concurrency workloads, delivering sub second SQL read queries against Unity Catalog tables.",
+  "plain_summary": "Lakehouse Real Time (Lakehouse//RT) is now in Public Preview. Lakehouse//RT is a serverless SQL warehouse type built for low latency, high concurrency workloads, delivering sub second SQL read queries against Unity Catalog tables.",
+  "capabilities": [
+    {
+      "title": "Databricks SQL Connector for Python",
+      "desc": "Databricks SQL Connector for Python: Set usekernel=True."
+    },
+    {
+      "title": "Databricks SQL Driver for Node.js",
+      "desc": "Databricks SQL Driver for Node.js: Set useKernel: true."
+    },
+    {
+      "title": "JDBC: Set UseThriftClient=0 in the",
+      "desc": "JDBC: Set UseThriftClient=0 in the connection URL."
+    }
+  ],
+  "prerequisites": [],
+  "use_cases": [
+    "high concurrency use cases",
+    "running operational analytics"
+  ],
+  "limitations": [],
+  "architecture": [
+    "Databricks Platform",
+    "Platform"
+  ],
+  "steps": [],
+  "key_takeaway": "Lakehouse Real Time (Lakehouse//RT) is now in Public Preview.",
+  "note_id": "2026-12-16-lakehouse-real-time-public-preview",
+  "category": "platform"
+}

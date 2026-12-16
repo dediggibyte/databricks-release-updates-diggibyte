@@ -1,0 +1,17 @@
+{
+  "id": "2026-12-14-account-level-context-based-ingress-policies-are-now-generally-available",
+  "title": "Account-level context-based ingress policies are now generally available",
+  "date": "2026-12-14",
+  "url": "https://docs.databricks.com/aws/en/release-notes/product/2026/december#account-level-context-based-ingress-policies-are-now-generally-available",
+  "cloud": "aws",
+  "category": "platform",
+  "body": "Account-level context-based ingress policies are now generally available. Control public and private access to the account console and account APIs. See [Manage account context-based ingress policies](/aws/en/security/network/front-end/manage-ingress-account).",
+  "ref_links": [
+    {
+      "text": "Manage account context-based ingress policies",
+      "url": "https://docs.databricks.com/aws/en/security/network/front-end/manage-ingress-account"
+    }
+  ],
+  "source": "rss",
+  "fetched_at": "2026-12-16T02:52:54.860414Z"
+}

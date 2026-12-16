@@ -1,0 +1,17 @@
+{
+  "id": "2026-12-15-parse-plain-text-logs-with-regular-expressions-in-lakewatch",
+  "title": "Parse plain-text logs with regular expressions in Lakewatch",
+  "date": "2026-12-15",
+  "url": "https://docs.databricks.com/aws/en/release-notes/lakewatch#parse-plain-text-logs-with-regular-expressions-in-lakewatch",
+  "cloud": "aws",
+  "category": "platform",
+  "body": "Lakewatch cloud storage datasources can now read plain-text logs with the **Text** file format. In a custom parser, regular expression patterns with named capture groups extract fields and event time from each line. See [Extract fields from text logs](/aws/en/lakewatch/ingest-data/custom-logs/parser-reference#extract-fields-from-text-logs).",
+  "ref_links": [
+    {
+      "text": "Extract fields from text logs",
+      "url": "https://docs.databricks.com/aws/en/lakewatch/ingest-data/custom-logs/parser-reference#extract-fields-from-text-logs"
+    }
+  ],
+  "source": "rss",
+  "fetched_at": "2026-12-16T02:52:54.851962Z"
+}

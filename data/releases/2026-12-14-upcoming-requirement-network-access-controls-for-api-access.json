@@ -1,0 +1,17 @@
+{
+  "id": "2026-12-14-upcoming-requirement-network-access-controls-for-api-access",
+  "title": "Upcoming requirement: network access controls for API access",
+  "date": "2026-12-14",
+  "url": "https://docs.databricks.com/aws/en/release-notes/whats-coming#upcoming-requirement-network-access-controls-for-api-access",
+  "cloud": "aws",
+  "category": "platform",
+  "body": "To reduce the risk from leaked or stolen credentials, Databricks is adding a requirement for network access controls on all API access. An API request must be governed by context-based ingress, IP access lists, or frontend private connectivity with public access disabled. Databricks denies API requests that don't comply. This requirement applies to users and Databricks service principals. It doesn't restrict the UI.\n\nThis requirement applies only to accounts on the Enterprise tier in commercial regions. It doesn't apply to accounts in AWS GovCloud regions.\n\nThe requirement applies immediately to accounts created on or after December 17, 2026. In these accounts, the default policies deny API access until an admin adds allow rules. For existing accounts, including new workspaces created in them, Databricks enforces the requirement starting March 15, 2027.\n\nStarting December 17, 2026, for existing accounts whose context-based ingress policies have no ingress rules configured, Databricks generates rules in `default-policy` and `account-policy` from the previous 90 days of observed traffic and turns them on in dry-run mode. Databricks generates `default-policy` rules even if the account's workspaces use IP access lists, and doesn't generate `account-policy` rules for accounts that use account-level IP access lists. To prepare, review the generated policies and their dry-run denials in the `system.access.inbound_network` system table, add allow rules for legitimate network paths that the policies don't cover, and then switch the policies to enforced mode. See [Context-based ingress control](/aws/en/security/network/front-end/context-based-ingress).",
+  "ref_links": [
+    {
+      "text": "Context-based ingress control",
+      "url": "https://docs.databricks.com/aws/en/security/network/front-end/context-based-ingress"
+    }
+  ],
+  "source": "rss",
+  "fetched_at": "2026-12-16T02:52:54.867974Z"
+}

@@ -1,0 +1,17 @@
+{
+  "id": "2026-12-12-simba-jdbc-driver-legacy-2-9-0-is-available",
+  "title": "Simba JDBC Driver (Legacy) 2.9.0 is available",
+  "date": "2026-12-12",
+  "url": "https://docs.databricks.com/aws/en/release-notes/product/2026/december#simba-jdbc-driver-legacy-290-is-available",
+  "cloud": "aws",
+  "category": "platform",
+  "body": "Simba JDBC Driver (Legacy) 2.9.0 adds TLS 1.3 support, validates Cloud Fetch and Unity Catalog volume storage URLs, fixes reading `TIMESTAMP` values in year 0000, and updates `lz4-java` and Netty. To download it, see [Download and reference the Simba JDBC Driver (Legacy)](/aws/en/integrations/jdbc/download).",
+  "ref_links": [
+    {
+      "text": "Download and reference the Simba JDBC Driver (Legacy)",
+      "url": "https://docs.databricks.com/aws/en/integrations/jdbc/download"
+    }
+  ],
+  "source": "rss",
+  "fetched_at": "2026-12-16T02:52:54.868539Z"
+}

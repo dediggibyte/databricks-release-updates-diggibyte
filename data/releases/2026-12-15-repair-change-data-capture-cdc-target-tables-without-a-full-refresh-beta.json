@@ -1,0 +1,17 @@
+{
+  "id": "2026-12-15-repair-change-data-capture-cdc-target-tables-without-a-full-refresh-beta",
+  "title": "Repair change data capture (CDC) target tables without a full refresh (Beta)",
+  "date": "2026-12-15",
+  "url": "https://docs.databricks.com/aws/en/release-notes/product/2026/december#repair-change-data-capture-cdc-target-tables-without-a-full-refresh-beta",
+  "cloud": "aws",
+  "category": "platform",
+  "body": "You can now repair a target table in a Lakeflow Connect SQL Server pipeline without a full refresh. A repair moves the table's CDC cursor and can merge a fresh snapshot of the source table, keeping the table's existing data. See [Repair target tables without a full refresh](/aws/en/ingestion/lakeflow-connect/repair).",
+  "ref_links": [
+    {
+      "text": "Repair target tables without a full refresh",
+      "url": "https://docs.databricks.com/aws/en/ingestion/lakeflow-connect/repair"
+    }
+  ],
+  "source": "rss",
+  "fetched_at": "2026-12-16T02:52:54.855982Z"
+}

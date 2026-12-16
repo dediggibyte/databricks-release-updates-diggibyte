@@ -1,0 +1,24 @@
+{
+  "product": "Simba JDBC Driver fixes will soon end",
+  "tagline": "The Simba JDBC Driver, versions below 3.0, is deprecated.",
+  "updated": "Nov 12, 2026",
+  "status_label": "Update",
+  "status": "changed",
+  "docs_url": "https://docs.databricks.com/aws/en/integrations/jdbc-oss",
+  "source_url": "https://docs.databricks.com/aws/en/release-notes/whats-coming#simba-jdbc-driver-fixes-will-soon-end",
+  "what_it_does": "The Simba JDBC Driver, versions below 3.0, is deprecated. Until February 28, 2027, Databricks will publicly release only security and critical bug fixes for this driver. After February 28, 2027, Databricks will not publicly release new versions of this driver.",
+  "why_it_matters": "Until February 28, 2027, Databricks will publicly release only security and critical bug fixes for this driver.",
+  "plain_summary": "The Simba JDBC Driver, versions below 3.0, is deprecated. Until February 28, 2027, Databricks will publicly release only security and critical bug fixes for this driver.",
+  "capabilities": [],
+  "prerequisites": [],
+  "use_cases": [],
+  "limitations": [],
+  "architecture": [
+    "Databricks Platform",
+    "Platform"
+  ],
+  "steps": [],
+  "key_takeaway": "The Simba JDBC Driver, versions below 3.0, is deprecated.",
+  "note_id": "2026-11-12-simba-jdbc-driver-fixes-will-soon-end",
+  "category": "platform"
+}

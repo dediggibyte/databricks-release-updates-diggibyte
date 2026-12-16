@@ -1,0 +1,17 @@
+{
+  "id": "2026-12-08-databricks-sql-version-2026-49-is-now-available-in-preview",
+  "title": "Databricks SQL version 2026.49 is now available in Preview",
+  "date": "2026-12-08",
+  "url": "https://docs.databricks.com/aws/en/sql/release-notes/2026#databricks-sql-version-202649-is-now-available-in-preview",
+  "cloud": "aws",
+  "category": "platform",
+  "body": "Databricks SQL version 2026.49 is now available in the **Preview** channel. Review the following section to learn about behavioral changes.\n\n#### Metric view measures read the view's own columns\n\nMeasures in [metric views](/aws/en/uc-semantics/metric-views) now read the metric view's own columns. Previously, if a subquery, derived table, or CTE over the metric view defined a column with the same name as a column that a measure uses, the measure read that column instead. This could return incorrect results, return `NULL` from a measure filter, or fail with an `AMBIGUOUS_REFERENCE` or `UNRESOLVED_COLUMN` error. If a query drops a view column that a measure needs, the query now fails with a `METRIC_VIEW_MEASURE_COLUMN_SHADOWED` error.",
+  "ref_links": [
+    {
+      "text": "metric views",
+      "url": "https://docs.databricks.com/aws/en/uc-semantics/metric-views"
+    }
+  ],
+  "source": "rss",
+  "fetched_at": "2026-12-16T02:52:54.900754Z"
+}

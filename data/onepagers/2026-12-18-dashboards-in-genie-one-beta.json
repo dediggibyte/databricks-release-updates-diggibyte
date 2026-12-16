@@ -1,0 +1,24 @@
+{
+  "product": "Dashboards in Genie One (Beta)",
+  "tagline": "Genie One can now build dashboards as artifacts, with KPIs, charts, filters, and pages.",
+  "updated": "Dec 18, 2026",
+  "status_label": "Beta",
+  "status": "beta",
+  "docs_url": "https://docs.databricks.com/aws/en/genie-one/dashboards",
+  "source_url": "https://docs.databricks.com/aws/en/release-notes/product/2026/december#dashboards-in-genie-one-beta",
+  "what_it_does": "Genie One can now build dashboards as artifacts, with KPIs, charts, filters, and pages. Filter live data, refresh it, and use Ask Genie to explore the numbers. Beta This feature is in Beta.",
+  "why_it_matters": "Reduces operational overhead and unlocks new capabilities for data teams on Databricks.",
+  "plain_summary": "Genie One can now build dashboards as artifacts, with KPIs, charts, filters, and pages. Filter live data, refresh it, and use Ask Genie to explore the numbers.",
+  "capabilities": [],
+  "prerequisites": [],
+  "use_cases": [],
+  "limitations": [],
+  "architecture": [
+    "Databricks Platform",
+    "Platform"
+  ],
+  "steps": [],
+  "key_takeaway": "Genie One can now build dashboards as artifacts, with KPIs, charts, filters, and pages.",
+  "note_id": "2026-12-18-dashboards-in-genie-one-beta",
+  "category": "platform"
+}

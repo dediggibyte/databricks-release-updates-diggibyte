@@ -1,0 +1,24 @@
+{
+  "product": "Genie Ontology is now Unity Ontology",
+  "tagline": "Genie Ontology is now Unity Ontology, the context layer that gives AI agents, including Genie One, Genie Code, and agents built on other platforms, a business aware map of your organization.",
+  "updated": "Dec 15, 2026",
+  "status_label": "Update",
+  "status": "changed",
+  "docs_url": "https://docs.databricks.com/aws/en/unity-ontology/search-index",
+  "source_url": "https://docs.databricks.com/aws/en/release-notes/product/2026/december#genie-ontology-is-now-unity-ontology",
+  "what_it_does": "Genie Ontology is now Unity Ontology, the context layer that gives AI agents, including Genie One, Genie Code, and agents built on other platforms, a business aware map of your organization. The Unity Ontology docs have moved to their own section. Genie Search is now Unity Search.",
+  "why_it_matters": "In the Google Admin console, go to Security Access and data control API controls.",
+  "plain_summary": "Genie Ontology is now Unity Ontology, the context layer that gives AI agents, including Genie One, Genie Code, and agents built on other platforms, a business aware map of your organization. The Unity Ontology docs have moved to their own section.",
+  "capabilities": [],
+  "prerequisites": [],
+  "use_cases": [],
+  "limitations": [],
+  "architecture": [
+    "Databricks Platform",
+    "Platform"
+  ],
+  "steps": [],
+  "key_takeaway": "Genie Ontology is now Unity Ontology, the context layer that gives AI agents, including Genie One, Genie Code, and agents built on other platforms, a business aware map of your organization.",
+  "note_id": "2026-12-15-genie-ontology-is-now-unity-ontology",
+  "category": "platform"
+}

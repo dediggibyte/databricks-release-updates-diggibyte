@@ -1,0 +1,24 @@
+{
+  "product": "DeepSeek V4.1 Flash (1214) is now available on Unity Gateway",
+  "tagline": "DeepSeek V4.1 Flash (1214) is now available on Unity Gateway in the us west 2 region with text and image inputs.",
+  "updated": "Dec 15, 2026",
+  "status_label": "GA",
+  "status": "ga",
+  "docs_url": "https://docs.databricks.com/aws/en/machine-learning/model-serving/acceptable-use-models",
+  "source_url": "https://docs.databricks.com/aws/en/release-notes/product/2026/december#deepseek-v41-flash-1214-is-now-available-on-unity-gateway",
+  "what_it_does": "DeepSeek V4.1 Flash (1214) is now available on Unity Gateway in the us west 2 region with text and image inputs. Compared with DeepSeek V4.1 Flash (1017), it uses parallel tool calling to reduce tool call round trips. You can access this model using Foundation Model APIs.",
+  "why_it_matters": "Compared with DeepSeek V4.1 Flash (1017), it uses parallel tool calling to reduce tool call round trips.",
+  "plain_summary": "DeepSeek V4.1 Flash (1214) is now available on Unity Gateway in the us west 2 region with text and image inputs. Compared with DeepSeek V4.1 Flash (1017), it uses parallel tool calling to reduce tool call round trips.",
+  "capabilities": [],
+  "prerequisites": [],
+  "use_cases": [],
+  "limitations": [],
+  "architecture": [
+    "Databricks Platform",
+    "Platform"
+  ],
+  "steps": [],
+  "key_takeaway": "DeepSeek V4.1 Flash (1214) is now available on Unity Gateway in the us west 2 region with text and image inputs.",
+  "note_id": "2026-12-15-deepseek-v4-1-flash-1214-is-now-available-on-unity-gateway",
+  "category": "platform"
+}

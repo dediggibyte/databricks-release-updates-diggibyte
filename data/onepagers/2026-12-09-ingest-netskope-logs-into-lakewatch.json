@@ -1,0 +1,24 @@
+{
+  "product": "Ingest Netskope logs into Lakewatch",
+  "tagline": "Lakewatch can now ingest Netskope event and alert logs, including administrator audit logs, application activity, network traffic, and security alerts, through an API connector.",
+  "updated": "Dec 9, 2026",
+  "status_label": "Update",
+  "status": "changed",
+  "docs_url": "https://docs.databricks.com/aws/en/lakewatch/ingest-data/supported-logs/netskope",
+  "source_url": "https://docs.databricks.com/aws/en/release-notes/lakewatch#ingest-netskope-logs-into-lakewatch",
+  "what_it_does": "Lakewatch can now ingest Netskope event and alert logs, including administrator audit logs, application activity, network traffic, and security alerts, through an API connector. Beta Lakewatch is in Beta. Workspace admins can control access to this feature from the Previews page.",
+  "why_it_matters": "Lakewatch can now ingest Netskope event and alert logs, including administrator audit logs, application activity, network traffic, and security alerts, through an API connector.",
+  "plain_summary": "Lakewatch can now ingest Netskope event and alert logs, including administrator audit logs, application activity, network traffic, and security alerts, through an API connector.",
+  "capabilities": [],
+  "prerequisites": [],
+  "use_cases": [],
+  "limitations": [],
+  "architecture": [
+    "Databricks Platform",
+    "Platform"
+  ],
+  "steps": [],
+  "key_takeaway": "Lakewatch can now ingest Netskope event and alert logs, including administrator audit logs, application activity, network traffic, and security alerts, through an API connector.",
+  "note_id": "2026-12-09-ingest-netskope-logs-into-lakewatch",
+  "category": "platform"
+}

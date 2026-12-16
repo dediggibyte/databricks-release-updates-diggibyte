@@ -1,0 +1,21 @@
+{
+  "id": "2026-12-14-816c8b81",
+  "title": "Upcoming change: 14-day default lifetime for personal access tokens and OAuth secrets",
+  "date": "2026-12-14",
+  "url": "https://docs.databricks.com/aws/en/release-notes/whats-coming#upcoming-change-14-day-default-lifetime-for-personal-access-tokens-and-oauth-secrets",
+  "cloud": "aws",
+  "category": "platform",
+  "body": "To reduce the risk from leaked or stolen credentials, Databricks is shortening the lifetimes of new personal access tokens (PATs) and Databricks service principal OAuth secrets:\n\n* A new PAT or OAuth secret created without a lifetime expires after 14 days, instead of getting the maximum lifetime of up to two years.\n* A new PAT or OAuth secret can be valid for at most one year. A request for a PAT with a longer lifetime doesn't fail, and Databricks creates the PAT with a lifetime of one year. A request for an OAuth secret with a longer lifetime fails.\n\nPATs and OAuth secrets issued earlier keep their expiration date. A workspace admin can still set a shorter maximum lifetime for new PATs.\n\nThe 14-day default applies immediately to accounts created on or after December 17, 2026, and to existing accounts, including new workspaces created in them, starting March 15, 2027. The one-year maximum applies to all accounts starting March 15, 2027.\n\nTo prepare, check scripts, CI/CD pipelines, and Terraform configurations that create PATs or OAuth secrets. If a script, pipeline, or configuration omits a lifetime and needs the credential for longer than 14 days, set a lifetime of up to one year. See [Set the maximum lifetime of new personal access tokens](/aws/en/admin/access-control/tokens#lifetime) and  [Step 1: Create an OAuth secret](/aws/en/dev-tools/auth/oauth-m2m#create-secret).",
+  "ref_links": [
+    {
+      "text": "Set the maximum lifetime of new personal access tokens",
+      "url": "https://docs.databricks.com/aws/en/admin/access-control/tokens#lifetime"
+    },
+    {
+      "text": "Step 1: Create an OAuth secret",
+      "url": "https://docs.databricks.com/aws/en/dev-tools/auth/oauth-m2m#create-secret"
+    }
+  ],
+  "source": "rss",
+  "fetched_at": "2026-12-16T02:52:54.866352Z"
+}

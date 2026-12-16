@@ -1,0 +1,29 @@
+{
+  "id": "2026-12-14-lakeflow-designer-updates",
+  "title": "Lakeflow Designer updates",
+  "date": "2026-12-14",
+  "url": "https://docs.databricks.com/aws/en/release-notes/product/2026/december#lakeflow-designer-updates",
+  "cloud": "aws",
+  "category": "platform",
+  "body": "The following updates are now available in Lakeflow Designer:\n\n* **New Prepare actions and options**: The Prepare operator has new **Parse XML**, **Build JSON**, **Base64 encode**, **Convert binary**, and **Split text** actions. Additionally, **Fill nulls** can now fill with the column's average, median, or most common value, and **Rename columns** can remove a prefix or suffix. See [Prepare](/aws/en/designer/built-in-operators#prepare).\n* **Read workspace folders and filter folder files**: A Source operator can read every file in a workspace folder, in addition to Unity Catalog volumes and volume folders. See [Ingest a folder or volume](/aws/en/designer/ingest-data#folder-volume).\n* **Recalculate stale row counts**: Designer marks an operator's row count on the canvas as stale after you change the operator, an upstream operator, or a parameter. See [Control how much data previews process](/aws/en/designer/preview-results#preview).\n* **Style pivot tables from the preview**: In a Visualization operator, right-click part of a pivot table preview and select a style option to open its settings. See [Visualization](/aws/en/designer/built-in-operators#visualization).",
+  "ref_links": [
+    {
+      "text": "Prepare",
+      "url": "https://docs.databricks.com/aws/en/designer/built-in-operators#prepare"
+    },
+    {
+      "text": "Ingest a folder or volume",
+      "url": "https://docs.databricks.com/aws/en/designer/ingest-data#folder-volume"
+    },
+    {
+      "text": "Control how much data previews process",
+      "url": "https://docs.databricks.com/aws/en/designer/preview-results#preview"
+    },
+    {
+      "text": "Visualization",
+      "url": "https://docs.databricks.com/aws/en/designer/built-in-operators#visualization"
+    }
+  ],
+  "source": "rss",
+  "fetched_at": "2026-12-16T02:52:54.862025Z"
+}

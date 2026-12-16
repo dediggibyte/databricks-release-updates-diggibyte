@@ -1,0 +1,24 @@
+{
+  "product": "Simba JDBC Driver (Legacy) 2.9.0 is available",
+  "tagline": "Simba JDBC Driver (Legacy) 2.9.0 adds TLS 1.3 support, validates Cloud Fetch and Unity Catalog volume storage URLs, fixes reading TIMESTAMP values in year 0000, and updates lz4 java and Netty.",
+  "updated": "Dec 12, 2026",
+  "status_label": "Update",
+  "status": "changed",
+  "docs_url": "https://docs.databricks.com/aws/en/integrations/jdbc/download",
+  "source_url": "https://docs.databricks.com/aws/en/release-notes/product/2026/december#simba-jdbc-driver-legacy-290-is-available",
+  "what_it_does": "Simba JDBC Driver (Legacy) 2.9.0 adds TLS 1.3 support, validates Cloud Fetch and Unity Catalog volume storage URLs, fixes reading TIMESTAMP values in year 0000, and updates lz4 java and Netty. To download it, see Download and reference the Simba JDBC Driver (Legacy). important The Simba JDBC Driver, versions below 3.0, is deprecated.",
+  "why_it_matters": "Reduces operational overhead and unlocks new capabilities for data teams on Databricks.",
+  "plain_summary": "Simba JDBC Driver (Legacy) 2.9.0 adds TLS 1.3 support, validates Cloud Fetch and Unity Catalog volume storage URLs, fixes reading TIMESTAMP values in year 0000, and updates lz4 java and Netty. To download it, see Download and reference the Simba JDBC Driver…",
+  "capabilities": [],
+  "prerequisites": [],
+  "use_cases": [],
+  "limitations": [],
+  "architecture": [
+    "Databricks Platform",
+    "Platform"
+  ],
+  "steps": [],
+  "key_takeaway": "Simba JDBC Driver (Legacy) 2.9.0 adds TLS 1.3 support, validates Cloud Fetch and Unity Catalog volume storage URLs, fixes reading TIMESTAMP values in year 0000, and updates lz4 java and Netty.",
+  "note_id": "2026-12-12-simba-jdbc-driver-legacy-2-9-0-is-available",
+  "category": "platform"
+}

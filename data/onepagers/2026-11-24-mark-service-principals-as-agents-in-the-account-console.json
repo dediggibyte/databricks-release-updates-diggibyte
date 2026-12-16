@@ -1,0 +1,41 @@
+{
+  "product": "Mark service principals as agents in the account console",
+  "tagline": "Account admins can now mark a service principal as an agent in the account console to show that it represents an AI agent.",
+  "updated": "Nov 24, 2026",
+  "status_label": "Update",
+  "status": "changed",
+  "docs_url": "https://docs.databricks.com/aws/en/admin/users-groups/manage-service-principals#mark-sp-agent",
+  "source_url": "https://docs.databricks.com/aws/en/release-notes/product/2026/november#mark-service-principals-as-agents-in-the-account-console",
+  "what_it_does": "Account admins can now mark a service principal as an agent in the account console to show that it represents an AI agent. The label doesn't change permissions. This page explains how to manage service principals for your Databricks account and workspaces.",
+  "why_it_matters": "Manage tokens for a service principal Service principals can authenticate to Databricks APIs using either OAuth tokens or personal access tokens (PATs), each with different scopes and security considerations.",
+  "plain_summary": "Account admins can now mark a service principal as an agent in the account console to show that it represents an AI agent. The label doesn't change permissions.",
+  "capabilities": [
+    {
+      "title": "Authenticate to both account-level and",
+      "desc": "Authenticate to both account-level and workspace-level APIs."
+    },
+    {
+      "title": "OAuth tokens created at the",
+      "desc": "OAuth tokens created at the account level can access both account and workspace APIs. OAuth tokens created at the workspace…"
+    },
+    {
+      "title": "OAuth is recommended for most",
+      "desc": "OAuth is recommended for most scenarios due to enhanced security and automatic token management."
+    },
+    {
+      "title": "For setup instructions, see Authorize",
+      "desc": "For setup instructions, see Authorize Databricks service principal access to Databricks with OAuth."
+    }
+  ],
+  "prerequisites": [],
+  "use_cases": [],
+  "limitations": [],
+  "architecture": [
+    "Databricks Platform",
+    "Platform"
+  ],
+  "steps": [],
+  "key_takeaway": "Account admins can now mark a service principal as an agent in the account console to show that it represents an AI agent.",
+  "note_id": "2026-11-24-mark-service-principals-as-agents-in-the-account-console",
+  "category": "platform"
+}

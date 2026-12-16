@@ -1,0 +1,24 @@
+{
+  "product": "Faster sign-in to Databricks",
+  "tagline": "Signing in takes fewer steps.",
+  "updated": "Dec 15, 2026",
+  "status_label": "Update",
+  "status": "changed",
+  "docs_url": "https://docs.databricks.com/aws/en/security/auth/email-login",
+  "source_url": "https://docs.databricks.com/aws/en/release-notes/product/2026/december#faster-sign-in-to-databricks",
+  "what_it_does": "Signing in takes fewer steps. If only one sign in method is available, you go straight to it. The login page lists your three most recent accounts, unless you opt out with Remember my account login information.",
+  "why_it_matters": "As an account admin, log in to the account console and click Security.",
+  "plain_summary": "Signing in takes fewer steps. If only one sign in method is available, you go straight to it.",
+  "capabilities": [],
+  "prerequisites": [],
+  "use_cases": [],
+  "limitations": [],
+  "architecture": [
+    "Databricks Platform",
+    "Platform"
+  ],
+  "steps": [],
+  "key_takeaway": "Signing in takes fewer steps.",
+  "note_id": "2026-12-15-faster-sign-in-to-databricks",
+  "category": "platform"
+}

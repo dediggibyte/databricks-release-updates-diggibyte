@@ -1,0 +1,37 @@
+{
+  "product": "Live data in Genie One artifacts (Beta)",
+  "tagline": "Genie One artifacts can now show live data.",
+  "updated": "Dec 18, 2026",
+  "status_label": "Beta",
+  "status": "beta",
+  "docs_url": "https://docs.databricks.com/aws/en/genie-one/artifacts#live-data",
+  "source_url": "https://docs.databricks.com/aws/en/release-notes/product/2026/december#live-data-in-genie-one-artifacts-beta",
+  "what_it_does": "Genie One artifacts can now show live data. An artifact's local metric views run each time someone opens it, with that viewer's access. Genie picks live or snapshot data based on your prompt.",
+  "why_it_matters": "The toolbar shows Saving… while a change saves and Saved when it finishes.",
+  "plain_summary": "Genie One artifacts can now show live data. An artifact's local metric views run each time someone opens it, with that viewer's access.",
+  "capabilities": [
+    {
+      "title": "Data: 5 MB. Genie can't",
+      "desc": "Data: 5 MB. Genie can't save a larger query result as snapshot data."
+    },
+    {
+      "title": "Pages and components: 5 MB",
+      "desc": "Pages and components: 5 MB."
+    },
+    {
+      "title": "Images: 10 MB. When you",
+      "desc": "Images: 10 MB. When you print a slide deck or save it as a PDF, all of its files together can be at most 50 MB. Each chart's…"
+    }
+  ],
+  "prerequisites": [],
+  "use_cases": [],
+  "limitations": [],
+  "architecture": [
+    "Databricks Platform",
+    "Platform"
+  ],
+  "steps": [],
+  "key_takeaway": "Genie One artifacts can now show live data.",
+  "note_id": "2026-12-18-live-data-in-genie-one-artifacts-beta",
+  "category": "platform"
+}

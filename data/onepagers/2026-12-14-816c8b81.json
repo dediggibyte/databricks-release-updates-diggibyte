@@ -1,0 +1,24 @@
+{
+  "product": "Upcoming change: 14-day default lifetime for personal access tokens and OAuth…",
+  "tagline": "To reduce the risk from leaked or stolen credentials, Databricks is shortening the lifetimes of new personal access tokens (PATs) and Databricks service principal OAuth secrets: A new PAT or OAuth…",
+  "updated": "Dec 14, 2026",
+  "status_label": "Update",
+  "status": "changed",
+  "docs_url": "https://docs.databricks.com/aws/en/dev-tools/auth/oauth-m2m#create-secret",
+  "source_url": "https://docs.databricks.com/aws/en/release-notes/whats-coming#upcoming-change-14-day-default-lifetime-for-personal-access-tokens-and-oauth-secrets",
+  "what_it_does": "To reduce the risk from leaked or stolen credentials, Databricks is shortening the lifetimes of new personal access tokens (PATs) and Databricks service principal OAuth secrets: A new PAT or OAuth secret created without a lifetime expires after 14 days, instead of getting the maximum lifetime of up to two years. A new PAT or OAuth secret can be valid for at most one year. A request for a PAT with a longer lifetime doesn't fail, and Databricks creates the PAT with a lifetime of one year.",
+  "why_it_matters": "To reduce the risk from leaked or stolen credentials, Databricks is shortening the lifetimes of new personal access tokens (PATs) and Databricks service principal OAuth secrets: A new PAT or OAuth secret created without a lifetime expires after 14 days, instead of getting the maximum lifetime of up to two years.",
+  "plain_summary": "To reduce the risk from leaked or stolen credentials, Databricks is shortening the lifetimes of new personal access tokens (PATs) and Databricks service principal OAuth secrets: A new PAT or OAuth secret created without a lifetime expires after 14 days…",
+  "capabilities": [],
+  "prerequisites": [],
+  "use_cases": [],
+  "limitations": [],
+  "architecture": [
+    "Databricks Platform",
+    "Platform"
+  ],
+  "steps": [],
+  "key_takeaway": "To reduce the risk from leaked or stolen credentials, Databricks is shortening the lifetimes of new personal access tokens (PATs) and Databricks service principal OAuth secrets: A new PAT or OAuth…",
+  "note_id": "2026-12-14-816c8b81",
+  "category": "platform"
+}

@@ -1,0 +1,24 @@
+{
+  "product": "Use Unity Ontology from any agent with MCP tools",
+  "tagline": "Agents on any platform, such as ChatGPT, Claude, or agents you build, can retrieve business context from Unity Ontology and save new knowledge as draft Pages through Model Context Protocol (MCP)…",
+  "updated": "Dec 15, 2026",
+  "status_label": "Update",
+  "status": "changed",
+  "docs_url": "https://docs.databricks.com/aws/en/agents/mcp-tools/unity-ontology",
+  "source_url": "https://docs.databricks.com/aws/en/release-notes/product/2026/december#use-unity-ontology-from-any-agent-with-mcp-tools",
+  "what_it_does": "Agents on any platform, such as ChatGPT, Claude, or agents you build, can retrieve business context from Unity Ontology and save new knowledge as draft Pages through Model Context Protocol (MCP) tools. Your agent does the reasoning with its own model and tools, and every call runs with the caller's permissions. The Unity Ontology MCP tools let any Model Context Protocol (MCP) client or agent, such as ChatGPT, Claude, or an agent you build, retrieve business context directly from Unity Ontology and contribute to it.",
+  "why_it_matters": "Your agent gets governed knowledge from the pages your organization curates and the snippets learned automatically from your assets, such as business terms, definitions, rules, trusted sources, and data caveats.",
+  "plain_summary": "Agents on any platform, such as ChatGPT, Claude, or agents you build, can retrieve business context from Unity Ontology and save new knowledge as draft Pages through Model Context Protocol (MCP) tools. Your agent does the reasoning with its own model and…",
+  "capabilities": [],
+  "prerequisites": [],
+  "use_cases": [],
+  "limitations": [],
+  "architecture": [
+    "Databricks Platform",
+    "Platform"
+  ],
+  "steps": [],
+  "key_takeaway": "Agents on any platform, such as ChatGPT, Claude, or agents you build, can retrieve business context from Unity Ontology and save new knowledge as draft Pages through Model Context Protocol (MCP)…",
+  "note_id": "2026-12-15-use-unity-ontology-from-any-agent-with-mcp-tools",
+  "category": "platform"
+}

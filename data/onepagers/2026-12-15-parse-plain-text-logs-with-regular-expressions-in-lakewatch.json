@@ -1,0 +1,41 @@
+{
+  "product": "Parse plain-text logs with regular expressions in Lakewatch",
+  "tagline": "Lakewatch cloud storage datasources can now read plain text logs with the Text file format.",
+  "updated": "Dec 15, 2026",
+  "status_label": "Update",
+  "status": "changed",
+  "docs_url": "https://docs.databricks.com/aws/en/lakewatch/ingest-data/custom-logs/parser-reference#extract-fields-from-text-logs",
+  "source_url": "https://docs.databricks.com/aws/en/release-notes/lakewatch#parse-plain-text-logs-with-regular-expressions-in-lakewatch",
+  "what_it_does": "Lakewatch cloud storage datasources can now read plain text logs with the Text file format. In a custom parser, regular expression patterns with named capture groups extract fields and event time from each line. Beta Lakewatch is in Beta.",
+  "why_it_matters": "A parser is a YAML document that describes the output columns of a security log source.",
+  "plain_summary": "Lakewatch cloud storage datasources can now read plain text logs with the Text file format. In a custom parser, regular expression patterns with named capture groups extract fields and event time from each line.",
+  "capabilities": [
+    {
+      "title": "name: eventname",
+      "desc": "name: eventname"
+    },
+    {
+      "title": "name: sourceip",
+      "desc": "name: sourceip"
+    },
+    {
+      "title": "name: actor",
+      "desc": "name: actor"
+    },
+    {
+      "title": "name: id",
+      "desc": "name: id"
+    }
+  ],
+  "prerequisites": [],
+  "use_cases": [],
+  "limitations": [],
+  "architecture": [
+    "Databricks Platform",
+    "Platform"
+  ],
+  "steps": [],
+  "key_takeaway": "Lakewatch cloud storage datasources can now read plain text logs with the Text file format.",
+  "note_id": "2026-12-15-parse-plain-text-logs-with-regular-expressions-in-lakewatch",
+  "category": "platform"
+}

@@ -1,0 +1,24 @@
+{
+  "product": "Twilio connector is available in Beta",
+  "tagline": "The managed Twilio connector is now available in Beta in Databricks Lakeflow Connect.",
+  "updated": "Dec 16, 2026",
+  "status_label": "Beta",
+  "status": "beta",
+  "docs_url": "https://docs.databricks.com/aws/en/admin/workspace-settings/manage-previews",
+  "source_url": "https://docs.databricks.com/aws/en/release-notes/product/2026/december#twilio-connector-is-available-in-beta",
+  "what_it_does": "The managed Twilio connector is now available in Beta in Databricks Lakeflow Connect. Workspace admins can enable Lakeflow Connect for Twilio on the Previews page. Use the connector to ingest calls, messages, phone numbers, usage records, and Conversations, Studio, Elastic SIP Trunking, and Verify data from Twilio into Databricks.",
+  "why_it_matters": "Reduces operational overhead and unlocks new capabilities for data teams on Databricks.",
+  "plain_summary": "The managed Twilio connector is now available in Beta in Databricks Lakeflow Connect. Workspace admins can enable Lakeflow Connect for Twilio on the Previews page.",
+  "capabilities": [],
+  "prerequisites": [],
+  "use_cases": [],
+  "limitations": [],
+  "architecture": [
+    "Databricks Platform",
+    "Platform"
+  ],
+  "steps": [],
+  "key_takeaway": "The managed Twilio connector is now available in Beta in Databricks Lakeflow Connect.",
+  "note_id": "2026-12-16-twilio-connector-is-available-in-beta",
+  "category": "platform"
+}

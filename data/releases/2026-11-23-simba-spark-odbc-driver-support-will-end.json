@@ -1,0 +1,25 @@
+{
+  "id": "2026-11-23-simba-spark-odbc-driver-support-will-end",
+  "title": "Simba Spark ODBC Driver support will end",
+  "date": "2026-11-23",
+  "url": "https://docs.databricks.com/aws/en/release-notes/whats-coming#simba-spark-odbc-driver-support-will-end",
+  "cloud": "aws",
+  "category": "platform",
+  "body": "The [Simba Spark ODBC Driver](/aws/en/integrations/odbc/download#legacy-driver) is deprecated, and Databricks no longer publishes new versions of it. Support for the driver ends in March 2027, and Databricks expects customers to migrate by then. After that, Databricks will remove the driver archive downloads.\n\nThis change also applies to Databricks on AWS GovCloud.\n\nTo avoid unexpected behavior and to take advantage of new features and fixes, migrate to the [Databricks ODBC Driver](/aws/en/integrations/odbc). See [Migrate from Simba Spark ODBC Driver to Databricks ODBC Driver](/aws/en/integrations/odbc/migration).",
+  "ref_links": [
+    {
+      "text": "Simba Spark ODBC Driver",
+      "url": "https://docs.databricks.com/aws/en/integrations/odbc/download#legacy-driver"
+    },
+    {
+      "text": "Databricks ODBC Driver",
+      "url": "https://docs.databricks.com/aws/en/integrations/odbc"
+    },
+    {
+      "text": "Migrate from Simba Spark ODBC Driver to Databricks ODBC Driver",
+      "url": "https://docs.databricks.com/aws/en/integrations/odbc/migration"
+    }
+  ],
+  "source": "rss",
+  "fetched_at": "2026-12-16T02:52:54.975997Z"
+}

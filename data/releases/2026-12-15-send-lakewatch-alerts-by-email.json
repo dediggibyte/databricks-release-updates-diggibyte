@@ -1,0 +1,17 @@
+{
+  "id": "2026-12-15-send-lakewatch-alerts-by-email",
+  "title": "Send Lakewatch alerts by email",
+  "date": "2026-12-15",
+  "url": "https://docs.databricks.com/aws/en/release-notes/product/2026/december#send-lakewatch-alerts-by-email",
+  "cloud": "aws",
+  "category": "platform",
+  "body": "Lakewatch can now send alerts by email through a workspace email notification destination. See [Email](/aws/en/lakewatch/alerts/alert-destinations/email).",
+  "ref_links": [
+    {
+      "text": "Email",
+      "url": "https://docs.databricks.com/aws/en/lakewatch/alerts/alert-destinations/email"
+    }
+  ],
+  "source": "rss",
+  "fetched_at": "2026-12-16T02:52:54.856397Z"
+}

@@ -1,0 +1,17 @@
+{
+  "id": "2026-11-24-mark-service-principals-as-agents-in-the-account-console",
+  "title": "Mark service principals as agents in the account console",
+  "date": "2026-11-24",
+  "url": "https://docs.databricks.com/aws/en/release-notes/product/2026/november#mark-service-principals-as-agents-in-the-account-console",
+  "cloud": "aws",
+  "category": "platform",
+  "body": "Account admins can now mark a service principal as an agent in the account console to show that it represents an AI agent. The label doesn't change permissions. See [Mark a service principal as an agent](/aws/en/admin/users-groups/manage-service-principals#mark-sp-agent).",
+  "ref_links": [
+    {
+      "text": "Mark a service principal as an agent",
+      "url": "https://docs.databricks.com/aws/en/admin/users-groups/manage-service-principals#mark-sp-agent"
+    }
+  ],
+  "source": "rss",
+  "fetched_at": "2026-12-16T02:52:54.962583Z"
+}

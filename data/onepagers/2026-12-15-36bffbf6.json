@@ -1,0 +1,24 @@
+{
+  "product": "Git CLI support for Git folders will soon be available by default for…",
+  "tagline": "Starting on or after February 5, 2027, Git CLI support for Git folders will be available by default for workspaces with the compliance security profile enabled.",
+  "updated": "Dec 15, 2026",
+  "status_label": "Update",
+  "status": "changed",
+  "docs_url": "https://docs.databricks.com/aws/en/admin/workspace-settings/manage-previews",
+  "source_url": "https://docs.databricks.com/aws/en/release-notes/whats-coming#git-cli-support-for-git-folders-will-soon-be-available-by-default-for-workspaces-with-the-compliance-security-profile-enabled",
+  "what_it_does": "Starting on or after February 5, 2027, Git CLI support for Git folders will be available by default for workspaces with the compliance security profile enabled. When enabled, newly created eligible Git folders automatically support running standard Git commands from a notebook, the web terminal, or Genie Code. Before default enablement, workspace admins can manage access to this feature from the Previews page.",
+  "why_it_matters": "Starting on or after February 5, 2027, Git CLI support for Git folders will be available by default for workspaces with the compliance security profile enabled.",
+  "plain_summary": "Starting on or after February 5, 2027, Git CLI support for Git folders will be available by default for workspaces with the compliance security profile enabled. When enabled, newly created eligible Git folders automatically support running standard Git…",
+  "capabilities": [],
+  "prerequisites": [],
+  "use_cases": [],
+  "limitations": [],
+  "architecture": [
+    "Databricks Platform",
+    "Platform"
+  ],
+  "steps": [],
+  "key_takeaway": "Starting on or after February 5, 2027, Git CLI support for Git folders will be available by default for workspaces with the compliance security profile enabled.",
+  "note_id": "2026-12-15-36bffbf6",
+  "category": "platform"
+}

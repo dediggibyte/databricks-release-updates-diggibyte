@@ -1,0 +1,24 @@
+{
+  "product": "AI/BI Dashboard Materialization will soon be enabled by default",
+  "tagline": "Starting January 20, 2027, AI/BI Dashboard Materialization will be enabled by default.",
+  "updated": "Dec 14, 2026",
+  "status_label": "Update",
+  "status": "changed",
+  "docs_url": "https://docs.databricks.com/aws/en/dashboards/materialization",
+  "source_url": "https://docs.databricks.com/aws/en/release-notes/whats-coming#aibi-dashboard-materialization-will-soon-be-enabled-by-default",
+  "what_it_does": "Starting January 20, 2027, AI/BI Dashboard Materialization will be enabled by default. Materialization pre computes and stores dataset results so dashboards render faster with fewer warehouse queries. Beta This feature is in Beta.",
+  "why_it_matters": "Materialization pre computes and stores dataset results so dashboards render faster with fewer warehouse queries.",
+  "plain_summary": "Starting January 20, 2027, AI/BI Dashboard Materialization will be enabled by default. Materialization pre computes and stores dataset results so dashboards render faster with fewer warehouse queries.",
+  "capabilities": [],
+  "prerequisites": [],
+  "use_cases": [],
+  "limitations": [],
+  "architecture": [
+    "Databricks Platform",
+    "Platform"
+  ],
+  "steps": [],
+  "key_takeaway": "Starting January 20, 2027, AI/BI Dashboard Materialization will be enabled by default.",
+  "note_id": "2026-12-14-ai-bi-dashboard-materialization-will-soon-be-enabled-by-default",
+  "category": "platform"
+}

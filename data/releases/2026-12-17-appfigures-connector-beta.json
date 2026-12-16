@@ -1,0 +1,25 @@
+{
+  "id": "2026-12-17-appfigures-connector-beta",
+  "title": "Appfigures connector (Beta)",
+  "date": "2026-12-17",
+  "url": "https://docs.databricks.com/aws/en/release-notes/product/2026/december#appfigures-connector-beta",
+  "cloud": "aws",
+  "category": "platform",
+  "body": "The managed [Appfigures connector](/aws/en/ingestion/lakeflow-connect/appfigures) is in [Beta](/aws/en/release-notes/release-types) in Databricks Lakeflow Connect. Workspace admins can enable **Lakeflow Connect for Appfigures** on the [**Previews** page](/aws/en/admin/workspace-settings/manage-previews).\n\nUse the connector to ingest app sales, revenue, subscription, ad, rating, payment, and usage reports, plus product, user, and reference data, from Appfigures into Databricks. The connector authenticates with OAuth and syncs most report data incrementally.",
+  "ref_links": [
+    {
+      "text": "Appfigures connector",
+      "url": "https://docs.databricks.com/aws/en/ingestion/lakeflow-connect/appfigures"
+    },
+    {
+      "text": "Beta",
+      "url": "https://docs.databricks.com/aws/en/release-notes/release-types"
+    },
+    {
+      "text": "Previews page",
+      "url": "https://docs.databricks.com/aws/en/admin/workspace-settings/manage-previews"
+    }
+  ],
+  "source": "rss",
+  "fetched_at": "2026-12-16T02:52:54.849333Z"
+}

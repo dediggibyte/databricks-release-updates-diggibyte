@@ -1,0 +1,17 @@
+{
+  "id": "2026-12-15-faster-sign-in-to-databricks",
+  "title": "Faster sign-in to Databricks",
+  "date": "2026-12-15",
+  "url": "https://docs.databricks.com/aws/en/release-notes/product/2026/december#faster-sign-in-to-databricks",
+  "cloud": "aws",
+  "category": "platform",
+  "body": "Signing in takes fewer steps. If only one sign-in method is available, you go straight to it. The login page lists your three most recent accounts, unless you opt out with **Remember my account login information**. After you sign in, you go to your last-accessed workspace. See [Sign-in with email or external accounts](/aws/en/security/auth/email-login).",
+  "ref_links": [
+    {
+      "text": "Sign-in with email or external accounts",
+      "url": "https://docs.databricks.com/aws/en/security/auth/email-login"
+    }
+  ],
+  "source": "rss",
+  "fetched_at": "2026-12-16T02:52:54.853865Z"
+}

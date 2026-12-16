@@ -1,0 +1,17 @@
+{
+  "id": "2026-12-17-lakehouse-rt-captures-table-lineage-public-preview",
+  "title": "Lakehouse//RT captures table lineage (Public Preview)",
+  "date": "2026-12-17",
+  "url": "https://docs.databricks.com/aws/en/release-notes/product/2026/december#lakehousert-captures-table-lineage-public-preview",
+  "cloud": "aws",
+  "category": "platform",
+  "body": "Unity Catalog captures table-level lineage for read queries on Lakehouse//RT warehouses, including reads through views and common table expressions (CTEs). The reads appear in Catalog Explorer and the lineage system tables. See [Data lineage](/aws/en/compute/sql-warehouse/real-time#lineage).",
+  "ref_links": [
+    {
+      "text": "Data lineage",
+      "url": "https://docs.databricks.com/aws/en/compute/sql-warehouse/real-time#lineage"
+    }
+  ],
+  "source": "rss",
+  "fetched_at": "2026-12-16T02:52:54.849867Z"
+}

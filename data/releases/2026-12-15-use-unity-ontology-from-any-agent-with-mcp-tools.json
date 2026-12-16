@@ -1,0 +1,17 @@
+{
+  "id": "2026-12-15-use-unity-ontology-from-any-agent-with-mcp-tools",
+  "title": "Use Unity Ontology from any agent with MCP tools",
+  "date": "2026-12-15",
+  "url": "https://docs.databricks.com/aws/en/release-notes/product/2026/december#use-unity-ontology-from-any-agent-with-mcp-tools",
+  "cloud": "aws",
+  "category": "platform",
+  "body": "Agents on any platform, such as ChatGPT, Claude, or agents you build, can retrieve business context from Unity Ontology and save new knowledge as draft Pages through Model Context Protocol (MCP) tools. Your agent does the reasoning with its own model and tools, and every call runs with the caller's permissions. See [Unity Ontology MCP tools](/aws/en/agents/mcp-tools/unity-ontology).",
+  "ref_links": [
+    {
+      "text": "Unity Ontology MCP tools",
+      "url": "https://docs.databricks.com/aws/en/agents/mcp-tools/unity-ontology"
+    }
+  ],
+  "source": "rss",
+  "fetched_at": "2026-12-16T02:52:54.856809Z"
+}

@@ -1,0 +1,17 @@
+{
+  "id": "2026-12-14-view-and-delete-genie-one-memories-on-the-memory-page",
+  "title": "View and delete Genie One memories on the Memory page",
+  "date": "2026-12-14",
+  "url": "https://docs.databricks.com/aws/en/ai-bi/release-notes/2026#view-and-delete-genie-one-memories-on-the-memory-page",
+  "cloud": "aws",
+  "category": "platform",
+  "body": "The Genie One **Memory** page is rolling out to workspaces. Use it to browse, search, and delete your memories. You can also open a memory cited in a response in the chat canvas. See [Review, update, and delete memories](/aws/en/genie-one/personalization#manage-memory).",
+  "ref_links": [
+    {
+      "text": "Review, update, and delete memories",
+      "url": "https://docs.databricks.com/aws/en/genie-one/personalization#manage-memory"
+    }
+  ],
+  "source": "rss",
+  "fetched_at": "2026-12-16T02:52:54.859924Z"
+}

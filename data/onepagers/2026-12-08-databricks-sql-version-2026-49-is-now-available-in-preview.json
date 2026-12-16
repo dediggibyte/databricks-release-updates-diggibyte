@@ -1,0 +1,41 @@
+{
+  "product": "Databricks SQL version 2026.49 is now available in Preview",
+  "tagline": "Databricks SQL version 2026.49 is now available in the Preview channel.",
+  "updated": "Dec 8, 2026",
+  "status_label": "GA",
+  "status": "ga",
+  "docs_url": "https://docs.databricks.com/aws/en/uc-semantics/metric-views",
+  "source_url": "https://docs.databricks.com/aws/en/sql/release-notes/2026#databricks-sql-version-202649-is-now-available-in-preview",
+  "what_it_does": "Databricks SQL version 2026.49 is now available in the Preview channel. Review the following section to learn about behavioral changes. Metric view measures read the view's own columns Measures in metric views now read the metric view's own columns.",
+  "why_it_matters": "+ Agent metadata in metric views + Add synonyms, display names, and formatting rules to improve agent accuracy and display consistent formats across tools.",
+  "plain_summary": "Databricks SQL version 2026.49 is now available in the Preview channel. Review the following section to learn about behavioral changes.",
+  "capabilities": [
+    {
+      "title": "Create a metric view",
+      "desc": "Create a metric view"
+    },
+    {
+      "title": "Define metric views using SQL",
+      "desc": "Define metric views using SQL DDL or the Catalog Explorer UI, with built-in YAML validation."
+    },
+    {
+      "title": "Query metric views",
+      "desc": "Query metric views"
+    },
+    {
+      "title": "Query metric views from SQL",
+      "desc": "Query metric views from SQL editors, notebooks, dashboards, Genie Agents, and alerts."
+    }
+  ],
+  "prerequisites": [],
+  "use_cases": [],
+  "limitations": [],
+  "architecture": [
+    "Databricks Platform",
+    "Platform"
+  ],
+  "steps": [],
+  "key_takeaway": "Databricks SQL version 2026.49 is now available in the Preview channel.",
+  "note_id": "2026-12-08-databricks-sql-version-2026-49-is-now-available-in-preview",
+  "category": "platform"
+}

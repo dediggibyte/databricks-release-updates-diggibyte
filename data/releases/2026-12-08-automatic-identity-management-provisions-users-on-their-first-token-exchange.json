@@ -1,0 +1,17 @@
+{
+  "id": "2026-12-08-automatic-identity-management-provisions-users-on-their-first-token-exchange",
+  "title": "Automatic identity management provisions users on their first token exchange",
+  "date": "2026-12-08",
+  "url": "https://docs.databricks.com/aws/en/release-notes/product/2026/december#automatic-identity-management-provisions-users-on-their-first-token-exchange",
+  "cloud": "aws",
+  "category": "platform",
+  "body": "When automatic identity management is enabled, users who have access only through a group from your identity provider are now provisioned on their first OAuth token exchange, without logging in through the browser first. See [Provision users on their first token exchange](/aws/en/admin/users-groups/automatic-identity-management#token-federation).",
+  "ref_links": [
+    {
+      "text": "Provision users on their first token exchange",
+      "url": "https://docs.databricks.com/aws/en/admin/users-groups/automatic-identity-management#token-federation"
+    }
+  ],
+  "source": "rss",
+  "fetched_at": "2026-12-16T02:52:54.896184Z"
+}

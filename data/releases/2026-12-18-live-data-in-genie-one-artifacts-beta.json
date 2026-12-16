@@ -1,0 +1,17 @@
+{
+  "id": "2026-12-18-live-data-in-genie-one-artifacts-beta",
+  "title": "Live data in Genie One artifacts (Beta)",
+  "date": "2026-12-18",
+  "url": "https://docs.databricks.com/aws/en/release-notes/product/2026/december#live-data-in-genie-one-artifacts-beta",
+  "cloud": "aws",
+  "category": "platform",
+  "body": "Genie One artifacts can now show live data. An artifact's local metric views run each time someone opens it, with that viewer's access. Genie picks live or snapshot data based on your prompt. See [Live data](/aws/en/genie-one/artifacts#live-data).",
+  "ref_links": [
+    {
+      "text": "Live data",
+      "url": "https://docs.databricks.com/aws/en/genie-one/artifacts#live-data"
+    }
+  ],
+  "source": "rss",
+  "fetched_at": "2026-12-16T02:52:54.848370Z"
+}

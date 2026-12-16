@@ -1,0 +1,21 @@
+{
+  "id": "2026-12-16-lakehouse-real-time-public-preview",
+  "title": "Lakehouse Real-Time (Public Preview)",
+  "date": "2026-12-16",
+  "url": "https://docs.databricks.com/aws/en/release-notes/product/2026/december#lakehouse-real-time-public-preview",
+  "cloud": "aws",
+  "category": "platform",
+  "body": "Lakehouse Real-Time (Lakehouse//RT) is now in [Public Preview](/aws/en/release-notes/release-types). Lakehouse//RT is a serverless SQL warehouse type built for low-latency, high-concurrency workloads, delivering sub-second SQL read queries against Unity Catalog tables. Use it to serve analytical data to applications, run operational analytics, and power dashboards for hundreds to thousands of concurrent users. Workspace admins can control access with the **Lakehouse RT** toggle on the **Previews** page. See [Lakehouse Real-Time](/aws/en/compute/sql-warehouse/real-time).",
+  "ref_links": [
+    {
+      "text": "Public Preview",
+      "url": "https://docs.databricks.com/aws/en/release-notes/release-types"
+    },
+    {
+      "text": "Lakehouse Real-Time",
+      "url": "https://docs.databricks.com/aws/en/compute/sql-warehouse/real-time"
+    }
+  ],
+  "source": "rss",
+  "fetched_at": "2026-12-16T02:52:54.850572Z"
+}

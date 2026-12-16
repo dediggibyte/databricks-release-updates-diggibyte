@@ -1,0 +1,24 @@
+{
+  "product": "AI Functions usage tracking",
+  "tagline": "The system.ai gateway.usage system table now records AI Functions usage, including who ran each function and request latency and failures.",
+  "updated": "Dec 15, 2026",
+  "status_label": "Update",
+  "status": "changed",
+  "docs_url": "https://docs.databricks.com/aws/en/ai-gateway/usage-tracking",
+  "source_url": "https://docs.databricks.com/aws/en/release-notes/product/2026/december#ai-functions-usage-tracking",
+  "what_it_does": "The system.ai gateway.usage system table now records AI Functions usage, including who ran each function and request latency and failures. For ai parse document, it also records succeeded and failed page counts. This page describes how to monitor usage for Unity Gateway services using the usage tracking system table.",
+  "why_it_matters": "The system.ai gateway.usage system table now records AI Functions usage, including who ran each function and request latency and failures.",
+  "plain_summary": "The system.ai gateway.usage system table now records AI Functions usage, including who ran each function and request latency and failures. For ai parse document, it also records succeeded and failed page counts.",
+  "capabilities": [],
+  "prerequisites": [],
+  "use_cases": [],
+  "limitations": [],
+  "architecture": [
+    "Databricks Platform",
+    "Platform"
+  ],
+  "steps": [],
+  "key_takeaway": "The system.ai gateway.usage system table now records AI Functions usage, including who ran each function and request latency and failures.",
+  "note_id": "2026-12-15-ai-functions-usage-tracking",
+  "category": "platform"
+}

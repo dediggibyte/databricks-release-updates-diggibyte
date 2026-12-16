@@ -1,0 +1,21 @@
+{
+  "id": "2026-12-15-genie-ontology-is-now-unity-ontology",
+  "title": "Genie Ontology is now Unity Ontology",
+  "date": "2026-12-15",
+  "url": "https://docs.databricks.com/aws/en/release-notes/product/2026/december#genie-ontology-is-now-unity-ontology",
+  "cloud": "aws",
+  "category": "platform",
+  "body": "Genie Ontology is now Unity Ontology, the context layer that gives AI agents, including Genie One, Genie Code, and agents built on other platforms, a business-aware map of your organization. The Unity Ontology docs have moved to their own section. See [Unity Ontology](/aws/en/unity-ontology).\n\nGenie Search is now Unity Search. See [Set up Unity Search](/aws/en/unity-ontology/search-index).",
+  "ref_links": [
+    {
+      "text": "Unity Ontology",
+      "url": "https://docs.databricks.com/aws/en/unity-ontology"
+    },
+    {
+      "text": "Set up Unity Search",
+      "url": "https://docs.databricks.com/aws/en/unity-ontology/search-index"
+    }
+  ],
+  "source": "rss",
+  "fetched_at": "2026-12-16T02:52:54.854457Z"
+}

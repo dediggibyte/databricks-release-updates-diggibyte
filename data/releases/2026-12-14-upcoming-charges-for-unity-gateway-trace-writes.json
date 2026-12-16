@@ -1,0 +1,21 @@
+{
+  "id": "2026-12-14-upcoming-charges-for-unity-gateway-trace-writes",
+  "title": "Upcoming charges for Unity Gateway trace writes",
+  "date": "2026-12-14",
+  "url": "https://docs.databricks.com/aws/en/release-notes/whats-coming#upcoming-charges-for-unity-gateway-trace-writes",
+  "cloud": "aws",
+  "category": "platform",
+  "body": "Databricks begins charging for Unity Gateway trace writes on or after January 5, 2027. Trace writes are billed as Unity Gateway usage with the feature type `UNIFIED_TRACING`, at the same SKUs as inference tables. Billed trace writes include calls to model services, MCP calls, spans ingested over OTLP, and feedback traces. Trace writes before that date aren't charged, and no charges apply retroactively.\n\nFor details, see [Unity Gateway trace billing](/aws/en/ai-gateway/unified-trace-table#billing). For rates, see [Unity Gateway pricing](https://www.databricks.com/product/pricing/ai-gateway).",
+  "ref_links": [
+    {
+      "text": "Unity Gateway trace billing",
+      "url": "https://docs.databricks.com/aws/en/ai-gateway/unified-trace-table#billing"
+    },
+    {
+      "text": "Unity Gateway pricing",
+      "url": "https://www.databricks.com/product/pricing/ai-gateway"
+    }
+  ],
+  "source": "rss",
+  "fetched_at": "2026-12-16T02:52:54.867009Z"
+}

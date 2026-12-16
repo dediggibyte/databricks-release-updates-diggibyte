@@ -1,0 +1,33 @@
+{
+  "product": "Upcoming requirement: network access controls for API access",
+  "tagline": "To reduce the risk from leaked or stolen credentials, Databricks is adding a requirement for network access controls on all API access.",
+  "updated": "Dec 14, 2026",
+  "status_label": "Update",
+  "status": "changed",
+  "docs_url": "https://docs.databricks.com/aws/en/security/network/front-end/context-based-ingress",
+  "source_url": "https://docs.databricks.com/aws/en/release-notes/whats-coming#upcoming-requirement-network-access-controls-for-api-access",
+  "what_it_does": "To reduce the risk from leaked or stolen credentials, Databricks is adding a requirement for network access controls on all API access. An API request must be governed by context based ingress, IP access lists, or frontend private connectivity with public access disabled. Databricks denies API requests that don't comply.",
+  "why_it_matters": "To reduce the risk from leaked or stolen credentials, Databricks is adding a requirement for network access controls on all API access.",
+  "plain_summary": "To reduce the risk from leaked or stolen credentials, Databricks is adding a requirement for network access controls on all API access. An API request must be governed by context based ingress, IP access lists, or frontend private connectivity with public…",
+  "capabilities": [
+    {
+      "title": "For traffic to be allowed",
+      "desc": "For traffic to be allowed, both the private access settings and context-based ingress must permit the endpoint. By default…"
+    },
+    {
+      "title": "For the account policy, context-based",
+      "desc": "For the account policy, context-based ingress is the single source of truth for private access policy."
+    }
+  ],
+  "prerequisites": [],
+  "use_cases": [],
+  "limitations": [],
+  "architecture": [
+    "Databricks Platform",
+    "Platform"
+  ],
+  "steps": [],
+  "key_takeaway": "To reduce the risk from leaked or stolen credentials, Databricks is adding a requirement for network access controls on all API access.",
+  "note_id": "2026-12-14-upcoming-requirement-network-access-controls-for-api-access",
+  "category": "platform"
+}

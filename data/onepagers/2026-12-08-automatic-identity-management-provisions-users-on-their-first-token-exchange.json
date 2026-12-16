@@ -1,0 +1,24 @@
+{
+  "product": "Automatic identity management provisions users on their first token exchange",
+  "tagline": "When automatic identity management is enabled, users who have access only through a group from your identity provider are now provisioned on their first OAuth token exchange, without logging in…",
+  "updated": "Dec 8, 2026",
+  "status_label": "Update",
+  "status": "changed",
+  "docs_url": "https://docs.databricks.com/aws/en/admin/users-groups/automatic-identity-management#token-federation",
+  "source_url": "https://docs.databricks.com/aws/en/release-notes/product/2026/december#automatic-identity-management-provisions-users-on-their-first-token-exchange",
+  "what_it_does": "When automatic identity management is enabled, users who have access only through a group from your identity provider are now provisioned on their first OAuth token exchange, without logging in through the browser first. Automatic identity management enables you to add users and groups from your identity provider into Databricks. When using Microsoft Entra ID, service principals and nested groups are also synced.",
+  "why_it_matters": "note With the Identity Attribute Control List feature preview enabled, automatic identity management also syncs a fixed set of identity attributes, such as title, department, and costCenter, from your identity provider to Databricks account users.",
+  "plain_summary": "When automatic identity management is enabled, users who have access only through a group from your identity provider are now provisioned on their first OAuth token exchange, without logging in through the browser first.",
+  "capabilities": [],
+  "prerequisites": [],
+  "use_cases": [],
+  "limitations": [],
+  "architecture": [
+    "Databricks Platform",
+    "Platform"
+  ],
+  "steps": [],
+  "key_takeaway": "When automatic identity management is enabled, users who have access only through a group from your identity provider are now provisioned on their first OAuth token exchange, without logging in…",
+  "note_id": "2026-12-08-automatic-identity-management-provisions-users-on-their-first-token-exchange",
+  "category": "platform"
+}

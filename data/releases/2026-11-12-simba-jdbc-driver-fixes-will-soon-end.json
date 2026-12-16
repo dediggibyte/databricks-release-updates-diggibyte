@@ -1,0 +1,21 @@
+{
+  "id": "2026-11-12-simba-jdbc-driver-fixes-will-soon-end",
+  "title": "Simba JDBC Driver fixes will soon end",
+  "date": "2026-11-12",
+  "url": "https://docs.databricks.com/aws/en/release-notes/whats-coming#simba-jdbc-driver-fixes-will-soon-end",
+  "cloud": "aws",
+  "category": "platform",
+  "body": "The [Simba JDBC Driver](/aws/en/integrations/jdbc), versions below 3.0, is deprecated. Until February 28, 2027, Databricks will publicly release only security and critical bug fixes for this driver. After February 28, 2027, Databricks will not publicly release new versions of this driver.\n\nThis change also applies to Databricks on AWS GovCloud.\n\nTo avoid unexpected behavior and to take advantage of new features, migrate to the [Databricks JDBC Driver](/aws/en/integrations/jdbc-oss), version 3.0 or above.",
+  "ref_links": [
+    {
+      "text": "Simba JDBC Driver",
+      "url": "https://docs.databricks.com/aws/en/integrations/jdbc"
+    },
+    {
+      "text": "Databricks JDBC Driver",
+      "url": "https://docs.databricks.com/aws/en/integrations/jdbc-oss"
+    }
+  ],
+  "source": "rss",
+  "fetched_at": "2026-12-16T02:52:55.032415Z"
+}

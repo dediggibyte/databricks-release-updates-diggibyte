@@ -1,0 +1,17 @@
+{
+  "id": "2026-12-09-ai-parse-document-quality-improvements-rotated-pages-and-digital-signatures",
+  "title": "ai_parse_document quality improvements: rotated pages and digital signatures",
+  "date": "2026-12-09",
+  "url": "https://docs.databricks.com/aws/en/release-notes/product/2026/december#ai_parse_document-quality-improvements-rotated-pages-and-digital-signatures",
+  "cloud": "aws",
+  "category": "platform",
+  "body": "`ai_parse_document` now delivers improved results on rotated document content, including text and tables in scanned documents, and extends signature detection to typed and electronic signatures. See [`ai_parse_document` function](/aws/en/sql/language-manual/functions/ai_parse_document).",
+  "ref_links": [
+    {
+      "text": "ai_parse_document function",
+      "url": "https://docs.databricks.com/aws/en/sql/language-manual/functions/ai_parse_document"
+    }
+  ],
+  "source": "rss",
+  "fetched_at": "2026-12-16T02:52:54.886071Z"
+}

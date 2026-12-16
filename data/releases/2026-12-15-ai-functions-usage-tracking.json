@@ -1,0 +1,17 @@
+{
+  "id": "2026-12-15-ai-functions-usage-tracking",
+  "title": "AI Functions usage tracking",
+  "date": "2026-12-15",
+  "url": "https://docs.databricks.com/aws/en/release-notes/product/2026/december#ai-functions-usage-tracking",
+  "cloud": "aws",
+  "category": "platform",
+  "body": "The `system.ai_gateway.usage` system table now records AI Functions usage, including who ran each function and request latency and failures. For `ai_parse_document`, it also records succeeded and failed page counts. See [Track model usage](/aws/en/ai-gateway/usage-tracking).",
+  "ref_links": [
+    {
+      "text": "Track model usage",
+      "url": "https://docs.databricks.com/aws/en/ai-gateway/usage-tracking"
+    }
+  ],
+  "source": "rss",
+  "fetched_at": "2026-12-16T02:52:54.852591Z"
+}
