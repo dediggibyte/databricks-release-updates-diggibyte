@@ -1,0 +1,24 @@
+{
+  "product": "Search optimization is now generally available",
+  "tagline": "Search optimization speeds up search substring, search word, contains, LIKE, and ILIKE on Unity Catalog managed tables on Databricks Runtime 19 and above.",
+  "updated": "Dec 17, 2026",
+  "status_label": "GA",
+  "status": "ga",
+  "docs_url": "https://docs.databricks.com/aws/en/optimizations/search-optimization",
+  "source_url": "https://docs.databricks.com/aws/en/release-notes/product/2026/december#search-optimization-is-now-generally-available",
+  "what_it_does": "Search optimization speeds up search substring, search word, contains, LIKE, and ILIKE on Unity Catalog managed tables on Databricks Runtime 19 and above. CREATE SEARCH INDEX and the search and isearch functions are deprecated. Search optimization speeds up selective word and substring lookups in text columns of managed Delta Lake and Iceberg tables, such as searching log messages for an error code.",
+  "why_it_matters": "Databricks skips files that can't contain matching rows, reducing the amount of data scanned.",
+  "plain_summary": "Search optimization speeds up search substring, search word, contains, LIKE, and ILIKE on Unity Catalog managed tables on Databricks Runtime 19 and above. CREATE SEARCH INDEX and the search and isearch functions are deprecated.",
+  "capabilities": [],
+  "prerequisites": [],
+  "use_cases": [],
+  "limitations": [],
+  "architecture": [
+    "Databricks Platform",
+    "Platform"
+  ],
+  "steps": [],
+  "key_takeaway": "Search optimization speeds up search substring, search word, contains, LIKE, and ILIKE on Unity Catalog managed tables on Databricks Runtime 19 and above.",
+  "note_id": "2026-12-17-search-optimization-is-now-generally-available",
+  "category": "platform"
+}

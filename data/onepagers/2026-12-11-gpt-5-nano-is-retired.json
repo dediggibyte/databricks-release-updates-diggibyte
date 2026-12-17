@@ -1,0 +1,24 @@
+{
+  "product": "GPT-5 nano is retired",
+  "tagline": "OpenAI GPT 5 nano is retired and no longer available.",
+  "updated": "Dec 11, 2026",
+  "status_label": "Update",
+  "status": "changed",
+  "docs_url": "https://docs.databricks.com/aws/en/machine-learning/retired-models-policy#retired",
+  "source_url": "https://docs.databricks.com/aws/en/release-notes/product/2026/december#gpt-5-nano-is-retired",
+  "what_it_does": "OpenAI GPT 5 nano is retired and no longer available. API calls to GPT 5 nano are not redirected. OpenAI GPT 6 Luna is the recommended replacement.",
+  "why_it_matters": "Reduces operational overhead and unlocks new capabilities for data teams on Databricks.",
+  "plain_summary": "OpenAI GPT 5 nano is retired and no longer available. API calls to GPT 5 nano are not redirected.",
+  "capabilities": [],
+  "prerequisites": [],
+  "use_cases": [],
+  "limitations": [],
+  "architecture": [
+    "Databricks Platform",
+    "Platform"
+  ],
+  "steps": [],
+  "key_takeaway": "OpenAI GPT 5 nano is retired and no longer available.",
+  "note_id": "2026-12-11-gpt-5-nano-is-retired",
+  "category": "platform"
+}

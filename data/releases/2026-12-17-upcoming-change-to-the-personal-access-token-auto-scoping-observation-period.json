@@ -1,0 +1,17 @@
+{
+  "id": "2026-12-17-upcoming-change-to-the-personal-access-token-auto-scoping-observation-period",
+  "title": "Upcoming change to the personal access token auto-scoping observation period",
+  "date": "2026-12-17",
+  "url": "https://docs.databricks.com/aws/en/release-notes/whats-coming#upcoming-change-to-the-personal-access-token-auto-scoping-observation-period",
+  "cloud": "aws",
+  "category": "platform",
+  "body": "Starting January 15, 2027, auto-scoping for personal access tokens will observe a token's API usage for 14 days instead of 30 before it applies the inferred scopes, and the reminder email will arrive 3 days before enforcement instead of 7. Databricks will roll out this change gradually, based on each user's rollout cohort, so your tokens might keep the 30-day observation period for some time after January 15. See [Auto-scoping for personal access tokens](/aws/en/dev-tools/auth/pat#autoscoping).",
+  "ref_links": [
+    {
+      "text": "Auto-scoping for personal access tokens",
+      "url": "https://docs.databricks.com/aws/en/dev-tools/auth/pat#autoscoping"
+    }
+  ],
+  "source": "rss",
+  "fetched_at": "2026-12-17T14:06:09.560535Z"
+}

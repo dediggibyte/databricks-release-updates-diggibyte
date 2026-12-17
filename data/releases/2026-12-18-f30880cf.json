@@ -1,0 +1,21 @@
+{
+  "id": "2026-12-18-f30880cf",
+  "title": "Personalized starter questions in Genie One will soon be enabled by default for workspaces with the compliance security profile enabled",
+  "date": "2026-12-18",
+  "url": "https://docs.databricks.com/aws/en/release-notes/whats-coming#personalized-starter-questions-in-genie-one-will-soon-be-enabled-by-default-for-workspaces-with-the-compliance-security-profile-enabled",
+  "cloud": "aws",
+  "category": "platform",
+  "body": "Starting on or after January 18, 2027, personalized starter questions in Genie One will be enabled by default for eligible workspaces with the [compliance security profile](/aws/en/security/privacy/security-profile) enabled.\n\nGenie One suggests questions based on your recent activity, including assets you frequently use, recently viewed, or marked as favorites. If you have little recent activity, it suggests questions based on assets that are popular across your workspace. Suggestions reference only assets you have permission to access.\n\nSee [Personalized starter questions](/aws/en/genie-one/personalization#starter-questions).",
+  "ref_links": [
+    {
+      "text": "compliance security profile",
+      "url": "https://docs.databricks.com/aws/en/security/privacy/security-profile"
+    },
+    {
+      "text": "Personalized starter questions",
+      "url": "https://docs.databricks.com/aws/en/genie-one/personalization#starter-questions"
+    }
+  ],
+  "source": "rss",
+  "fetched_at": "2026-12-17T14:06:09.556974Z"
+}

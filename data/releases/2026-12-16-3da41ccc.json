@@ -1,0 +1,29 @@
+{
+  "id": "2026-12-16-3da41ccc",
+  "title": "Web search in Genie Code and Genie One will soon be on by default for HIPAA-only workspaces",
+  "date": "2026-12-16",
+  "url": "https://docs.databricks.com/aws/en/release-notes/whats-coming#web-search-in-genie-code-and-genie-one-will-soon-be-on-by-default-for-hipaa-only-workspaces",
+  "cloud": "aws",
+  "category": "platform",
+  "body": "Starting on or after January 15, 2027, web search in Genie Code and Genie One will be on by default for workspaces that have the [compliance security profile](/aws/en/security/privacy/security-profile) enabled with HIPAA as their only compliance standard. Today, web search is off by default for these workspaces, and a workspace admin can turn it on.\n\nWith web search, Genie Code and Genie One can search the public web for current information, such as release notes, third-party documentation, or news, and cite the sources they use. Workspaces with any other compliance standard still can't use web search.\n\nWorkspace admins can turn web search on or off at any time with the **Web search in Genie Code and Genie One** setting on the **Previews** page. See [Manage Databricks previews](/aws/en/admin/workspace-settings/manage-previews). To keep web search off after this change, turn the setting on and then off before January 15, 2027. A setting that an admin has turned off stays off.\n\nSee [Search the web with Genie Code](/aws/en/genie-code/web-search) and [Search the web](/aws/en/genie-one/chat#web-search).",
+  "ref_links": [
+    {
+      "text": "compliance security profile",
+      "url": "https://docs.databricks.com/aws/en/security/privacy/security-profile"
+    },
+    {
+      "text": "Manage Databricks previews",
+      "url": "https://docs.databricks.com/aws/en/admin/workspace-settings/manage-previews"
+    },
+    {
+      "text": "Search the web with Genie Code",
+      "url": "https://docs.databricks.com/aws/en/genie-code/web-search"
+    },
+    {
+      "text": "Search the web",
+      "url": "https://docs.databricks.com/aws/en/genie-one/chat#web-search"
+    }
+  ],
+  "source": "rss",
+  "fetched_at": "2026-12-17T14:06:09.567059Z"
+}

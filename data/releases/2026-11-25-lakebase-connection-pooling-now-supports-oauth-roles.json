@@ -1,0 +1,17 @@
+{
+  "id": "2026-11-25-lakebase-connection-pooling-now-supports-oauth-roles",
+  "title": "Lakebase connection pooling now supports OAuth roles",
+  "date": "2026-11-25",
+  "url": "https://docs.databricks.com/aws/en/release-notes/lakebase#lakebase-connection-pooling-now-supports-oauth-roles",
+  "cloud": "aws",
+  "category": "platform",
+  "body": "Databricks users and service principals can now connect through the connection pooler with an OAuth token. Previously, only native Postgres password roles could use the pooler. To get a pooled connection string, turn on **Connection pooling** in the **Connect** dialog. Computes that were already running need a restart before they accept pooled OAuth connections. See [OAuth roles](/aws/en/oltp/projects/connection-pooling#oauth).",
+  "ref_links": [
+    {
+      "text": "OAuth roles",
+      "url": "https://docs.databricks.com/aws/en/oltp/projects/connection-pooling#oauth"
+    }
+  ],
+  "source": "rss",
+  "fetched_at": "2026-12-17T14:06:09.644192Z"
+}

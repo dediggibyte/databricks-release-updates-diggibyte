@@ -1,0 +1,24 @@
+{
+  "product": "Request-level cost tracking (Beta)",
+  "tagline": "Use system.ai gateway.cost to analyze request level spend through Unity Gateway, including charges for Databricks hosted models and estimated external model spend.",
+  "updated": "Dec 17, 2026",
+  "status_label": "Beta",
+  "status": "beta",
+  "docs_url": "https://docs.databricks.com/aws/en/ai-gateway/cost-table",
+  "source_url": "https://docs.databricks.com/aws/en/release-notes/product/2026/december#request-level-cost-tracking-beta",
+  "what_it_does": "Use system.ai gateway.cost to analyze request level spend through Unity Gateway, including charges for Databricks hosted models and estimated external model spend. Join costs with usage records and traces to investigate spend by model, user, or coding agent session. Use system.ai gateway.cost to see which model calls drive inference spend, including spend that counts toward your Unity Gateway budgets.",
+  "why_it_matters": "Use system.ai gateway.cost to analyze request level spend through Unity Gateway, including charges for Databricks hosted models and estimated external model spend.",
+  "plain_summary": "Use system.ai gateway.cost to analyze request level spend through Unity Gateway, including charges for Databricks hosted models and estimated external model spend. Join costs with usage records and traces to investigate spend by model, user, or coding agent…",
+  "capabilities": [],
+  "prerequisites": [],
+  "use_cases": [],
+  "limitations": [],
+  "architecture": [
+    "Databricks Platform",
+    "Platform"
+  ],
+  "steps": [],
+  "key_takeaway": "Use system.ai gateway.cost to analyze request level spend through Unity Gateway, including charges for Databricks hosted models and estimated external model spend.",
+  "note_id": "2026-12-17-request-level-cost-tracking-beta",
+  "category": "platform"
+}

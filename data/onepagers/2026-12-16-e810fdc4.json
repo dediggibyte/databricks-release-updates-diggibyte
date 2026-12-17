@@ -1,0 +1,33 @@
+{
+  "product": "Pages are now available by default for workspaces with the compliance security…",
+  "tagline": "Pages are now available by default for workspaces with the compliance security profile enabled.",
+  "updated": "Dec 16, 2026",
+  "status_label": "GA",
+  "status": "ga",
+  "docs_url": "https://docs.databricks.com/aws/en/security/privacy/security-profile",
+  "source_url": "https://docs.databricks.com/aws/en/release-notes/product/2026/december#pages-are-now-available-by-default-for-workspaces-with-the-compliance-security-profile-enabled",
+  "what_it_does": "Pages are now available by default for workspaces with the compliance security profile enabled. This applies to workspaces with no compliance standard selected or with the HIPAA, PCI DSS, C5, TISAX, or HITRUST compliance standard selected. Workspaces with any other compliance standard can't use Pages.",
+  "why_it_matters": "Pages are now available by default for workspaces with the compliance security profile enabled.",
+  "plain_summary": "Pages are now available by default for workspaces with the compliance security profile enabled. This applies to workspaces with no compliance standard selected or with the HIPAA, PCI DSS, C5, TISAX, or HITRUST compliance standard selected.",
+  "capabilities": [
+    {
+      "title": "A CIS Level 1 hardened",
+      "desc": "A CIS Level 1 hardened image"
+    },
+    {
+      "title": "FIPS 140 validated encryption modules",
+      "desc": "FIPS 140 validated encryption modules Automatic cluster updates, ensuring clusters have the latest updates by periodically…"
+    }
+  ],
+  "prerequisites": [],
+  "use_cases": [],
+  "limitations": [],
+  "architecture": [
+    "Databricks Platform",
+    "Platform"
+  ],
+  "steps": [],
+  "key_takeaway": "Pages are now available by default for workspaces with the compliance security profile enabled.",
+  "note_id": "2026-12-16-e810fdc4",
+  "category": "platform"
+}

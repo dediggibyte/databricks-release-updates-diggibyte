@@ -1,0 +1,17 @@
+{
+  "id": "2026-12-16-lakewatch-scheduled-detection-rule-time-limits-follow-the-schedule",
+  "title": "Lakewatch scheduled detection rule time limits follow the schedule",
+  "date": "2026-12-16",
+  "url": "https://docs.databricks.com/aws/en/release-notes/lakewatch#lakewatch-scheduled-detection-rule-time-limits-follow-the-schedule",
+  "cloud": "aws",
+  "category": "platform",
+  "body": "The time limit for each SQL statement in a Lakewatch scheduled detection rule now follows the rule's schedule interval, with a minimum of 10 minutes. For example, a rule that runs every hour can run its query for up to 1 hour. Previously, the limit was 10 minutes for every rule. See [Execution time limits](/aws/en/lakewatch/detections/scheduled-detection-rules#execution-time-limits).",
+  "ref_links": [
+    {
+      "text": "Execution time limits",
+      "url": "https://docs.databricks.com/aws/en/lakewatch/detections/scheduled-detection-rules#execution-time-limits"
+    }
+  ],
+  "source": "rss",
+  "fetched_at": "2026-12-17T14:06:09.560871Z"
+}

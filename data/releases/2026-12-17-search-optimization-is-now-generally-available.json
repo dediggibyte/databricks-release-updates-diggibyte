@@ -1,0 +1,17 @@
+{
+  "id": "2026-12-17-search-optimization-is-now-generally-available",
+  "title": "Search optimization is now generally available",
+  "date": "2026-12-17",
+  "url": "https://docs.databricks.com/aws/en/release-notes/product/2026/december#search-optimization-is-now-generally-available",
+  "cloud": "aws",
+  "category": "platform",
+  "body": "Search optimization speeds up `search_substring`, `search_word`, `contains`, `LIKE`, and `ILIKE` on Unity Catalog managed tables on Databricks Runtime 19 and above. `CREATE SEARCH INDEX` and the `search` and `isearch` functions are deprecated. See [Search optimization for Unity Catalog managed tables](/aws/en/optimizations/search-optimization).",
+  "ref_links": [
+    {
+      "text": "Search optimization for Unity Catalog managed tables",
+      "url": "https://docs.databricks.com/aws/en/optimizations/search-optimization"
+    }
+  ],
+  "source": "rss",
+  "fetched_at": "2026-12-17T14:06:09.559312Z"
+}

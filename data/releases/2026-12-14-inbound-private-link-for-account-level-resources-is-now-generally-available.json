@@ -1,0 +1,17 @@
+{
+  "id": "2026-12-14-inbound-private-link-for-account-level-resources-is-now-generally-available",
+  "title": "Inbound Private Link for account-level resources is now generally available",
+  "date": "2026-12-14",
+  "url": "https://docs.databricks.com/aws/en/release-notes/product/2026/december#inbound-private-link-for-account-level-resources-is-now-generally-available",
+  "cloud": "aws",
+  "category": "platform",
+  "body": "Inbound Private Link for account-level resources is now generally available. Users in your private networks can reach the account console and account APIs without using the public internet. See [Configure inbound Private Link for account-level resources](/aws/en/security/network/front-end/front-end-private-connect-account).",
+  "ref_links": [
+    {
+      "text": "Configure inbound Private Link for account-level resources",
+      "url": "https://docs.databricks.com/aws/en/security/network/front-end/front-end-private-connect-account"
+    }
+  ],
+  "source": "rss",
+  "fetched_at": "2026-12-17T14:06:09.575671Z"
+}

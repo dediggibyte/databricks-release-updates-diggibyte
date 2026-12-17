@@ -1,0 +1,17 @@
+{
+  "id": "2026-12-17-request-level-cost-tracking-beta",
+  "title": "Request-level cost tracking (Beta)",
+  "date": "2026-12-17",
+  "url": "https://docs.databricks.com/aws/en/release-notes/product/2026/december#request-level-cost-tracking-beta",
+  "cloud": "aws",
+  "category": "platform",
+  "body": "Use `system.ai_gateway.cost` to analyze request-level spend through Unity Gateway, including charges for Databricks-hosted models and estimated external model spend. Join costs with usage records and traces to investigate spend by model, user, or coding agent session. See [Unity Gateway cost system table](/aws/en/ai-gateway/cost-table).",
+  "ref_links": [
+    {
+      "text": "Unity Gateway cost system table",
+      "url": "https://docs.databricks.com/aws/en/ai-gateway/cost-table"
+    }
+  ],
+  "source": "rss",
+  "fetched_at": "2026-12-17T14:06:09.558600Z"
+}

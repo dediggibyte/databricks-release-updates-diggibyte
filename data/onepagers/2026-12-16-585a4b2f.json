@@ -1,0 +1,24 @@
+{
+  "product": "Immutable deployments for Declarative Automation Bundles are now in Public…",
+  "tagline": "Set workspace.sync mode to immutable to deploy bundle files to a read only snapshot.",
+  "updated": "Dec 16, 2026",
+  "status_label": "Public Preview",
+  "status": "public-preview",
+  "docs_url": "https://docs.databricks.com/aws/en/dev-tools/bundles/reference#immutable-folder",
+  "source_url": "https://docs.databricks.com/aws/en/release-notes/product/2026/december#immutable-deployments-for-declarative-automation-bundles-are-now-in-public-preview",
+  "what_it_does": "Set workspace.sync mode to immutable to deploy bundle files to a read only snapshot. A deployment can't change the files of a job run that is in progress. This page provides reference for keys supported by Declarative Automation Bundles (formerly known as Databricks Asset Bundles) configuration (YAML).",
+  "why_it_matters": "Reduces operational overhead and unlocks new capabilities for data teams on Databricks.",
+  "plain_summary": "Set workspace.sync mode to immutable to deploy bundle files to a read only snapshot. A deployment can't change the files of a job run that is in progress.",
+  "capabilities": [],
+  "prerequisites": [],
+  "use_cases": [],
+  "limitations": [],
+  "architecture": [
+    "Databricks Platform",
+    "Platform"
+  ],
+  "steps": [],
+  "key_takeaway": "Set workspace.sync mode to immutable to deploy bundle files to a read only snapshot.",
+  "note_id": "2026-12-16-585a4b2f",
+  "category": "platform"
+}

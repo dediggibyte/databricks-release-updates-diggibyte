@@ -1,0 +1,17 @@
+{
+  "id": "2026-12-17-the-deprecated-all-apis-scope-is-no-longer-offered-in-the-ui",
+  "title": "The deprecated all-apis scope is no longer offered in the UI",
+  "date": "2026-12-17",
+  "url": "https://docs.databricks.com/aws/en/release-notes/product/2026/december#the-deprecated-all-apis-scope-is-no-longer-offered-in-the-ui",
+  "cloud": "aws",
+  "category": "platform",
+  "body": "The UI no longer offers the `all-apis` scope for personal access tokens, OAuth secrets, or app connections. Select specific scopes, or auto-scope tokens. Existing `all-apis` credentials keep working, and the APIs still accept it. See [Auto-scoping for personal access tokens](/aws/en/dev-tools/auth/pat#autoscoping).",
+  "ref_links": [
+    {
+      "text": "Auto-scoping for personal access tokens",
+      "url": "https://docs.databricks.com/aws/en/dev-tools/auth/pat#autoscoping"
+    }
+  ],
+  "source": "rss",
+  "fetched_at": "2026-12-17T14:06:09.559802Z"
+}

@@ -1,0 +1,24 @@
+{
+  "product": "Upcoming change to the personal access token auto-scoping observation period",
+  "tagline": "Starting January 15, 2027, auto scoping for personal access tokens will observe a token's API usage for 14 days instead of 30 before it applies the inferred scopes, and the reminder email will…",
+  "updated": "Dec 17, 2026",
+  "status_label": "Update",
+  "status": "changed",
+  "docs_url": "https://docs.databricks.com/aws/en/dev-tools/auth/pat#autoscoping",
+  "source_url": "https://docs.databricks.com/aws/en/release-notes/whats-coming#upcoming-change-to-the-personal-access-token-auto-scoping-observation-period",
+  "what_it_does": "Starting January 15, 2027, auto scoping for personal access tokens will observe a token's API usage for 14 days instead of 30 before it applies the inferred scopes, and the reminder email will arrive 3 days before enforcement instead of 7. Databricks will roll out this change gradually, based on each user's rollout cohort, so your tokens might keep the 30 day observation period for some time after January 15. Databricks personal access tokens (PATs) let you authenticate to resources and APIs at the workspace level.",
+  "why_it_matters": "important Where possible, Databricks recommends using OAuth instead of PATs for user account authentication because OAuth provides stronger security.",
+  "plain_summary": "Starting January 15, 2027, auto scoping for personal access tokens will observe a token's API usage for 14 days instead of 30 before it applies the inferred scopes, and the reminder email will arrive 3 days before enforcement instead of 7. Databricks will…",
+  "capabilities": [],
+  "prerequisites": [],
+  "use_cases": [],
+  "limitations": [],
+  "architecture": [
+    "Databricks Platform",
+    "Platform"
+  ],
+  "steps": [],
+  "key_takeaway": "Starting January 15, 2027, auto scoping for personal access tokens will observe a token's API usage for 14 days instead of 30 before it applies the inferred scopes, and the reminder email will…",
+  "note_id": "2026-12-17-upcoming-change-to-the-personal-access-token-auto-scoping-observation-period",
+  "category": "platform"
+}

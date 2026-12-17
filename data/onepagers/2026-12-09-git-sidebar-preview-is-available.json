@@ -1,0 +1,24 @@
+{
+  "product": "Git sidebar (Preview) is available",
+  "tagline": "The Git sidebar (Preview) brings Git operations into the editor, alongside the notebooks and files you’re working on.",
+  "updated": "Dec 9, 2026",
+  "status_label": "Update",
+  "status": "changed",
+  "docs_url": "https://docs.databricks.com/aws/en/repos/git-operations-with-repos",
+  "source_url": "https://docs.databricks.com/aws/en/release-notes/product/2026/december#git-sidebar-preview-is-available",
+  "what_it_does": "The Git sidebar (Preview) brings Git operations into the editor, alongside the notebooks and files you’re working on. Open a notebook or file in a Git folder and select Git in the editor sidebar to review changed files and diffs, choose files for a commit, create or switch branches, pull, and commit and push. The full Git dialog remains available.",
+  "why_it_matters": "Reduces operational overhead and unlocks new capabilities for data teams on Databricks.",
+  "plain_summary": "The Git sidebar (Preview) brings Git operations into the editor, alongside the notebooks and files you’re working on. Open a notebook or file in a Git folder and select Git in the editor sidebar to review changed files and diffs, choose files for a commit…",
+  "capabilities": [],
+  "prerequisites": [],
+  "use_cases": [],
+  "limitations": [],
+  "architecture": [
+    "Databricks Platform",
+    "Platform"
+  ],
+  "steps": [],
+  "key_takeaway": "The Git sidebar (Preview) brings Git operations into the editor, alongside the notebooks and files you’re working on.",
+  "note_id": "2026-12-09-git-sidebar-preview-is-available",
+  "category": "platform"
+}

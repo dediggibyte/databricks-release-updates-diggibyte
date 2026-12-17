@@ -1,0 +1,25 @@
+{
+  "id": "2026-12-15-jar-cluster-libraries-will-appear-only-in-list-jars-in-databricks-runtime-20",
+  "title": "JAR cluster libraries will appear only in LIST JARS in Databricks Runtime 20",
+  "date": "2026-12-15",
+  "url": "https://docs.databricks.com/aws/en/release-notes/whats-coming#jar-cluster-libraries-will-appear-only-in-list-jars-in-databricks-runtime-20",
+  "cloud": "aws",
+  "category": "platform",
+  "body": "In Databricks Runtime 20, JAR cluster libraries on classic compute will be registered with `SparkContext.addJar` only and will no longer be registered with `SparkContext.addFile`. This will eliminate duplicate JAR downloads on executors.\n\nAs a result, JAR cluster libraries will appear only in [LIST JAR](/aws/en/sql/language-manual/sql-ref-syntax-aux-resource-mgmt-list-jar) (`LIST JARS`) and Scala `sc.listJars()`, and will no longer appear in [LIST FILE](/aws/en/sql/language-manual/sql-ref-syntax-aux-resource-mgmt-list-file) (`LIST FILES`) or Scala `sc.listFiles()`. You will need to update workloads that inspect attached JARs with `LIST FILES` or `sc.listFiles()` to use `LIST JARS` instead. In Python, use `spark.sql(\"LIST JARS\").collect()`. In Scala, on compute where `SparkContext` is available, you can also use `sc.listJars()`.\n\n`SparkFiles.get()`, Java and Scala class loading, Python imports from JARs, and non-JAR cluster libraries will continue to work.\n\nSee [Compute-scoped libraries](/aws/en/libraries/cluster-libraries).",
+  "ref_links": [
+    {
+      "text": "LIST JAR",
+      "url": "https://docs.databricks.com/aws/en/sql/language-manual/sql-ref-syntax-aux-resource-mgmt-list-jar"
+    },
+    {
+      "text": "LIST FILE",
+      "url": "https://docs.databricks.com/aws/en/sql/language-manual/sql-ref-syntax-aux-resource-mgmt-list-file"
+    },
+    {
+      "text": "Compute-scoped libraries",
+      "url": "https://docs.databricks.com/aws/en/libraries/cluster-libraries"
+    }
+  ],
+  "source": "rss",
+  "fetched_at": "2026-12-17T14:06:09.574588Z"
+}

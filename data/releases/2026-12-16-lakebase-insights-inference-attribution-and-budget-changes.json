@@ -1,0 +1,17 @@
+{
+  "id": "2026-12-16-lakebase-insights-inference-attribution-and-budget-changes",
+  "title": "Lakebase Insights inference attribution and budget changes",
+  "date": "2026-12-16",
+  "url": "https://docs.databricks.com/aws/en/release-notes/whats-coming#lakebase-insights-inference-attribution-and-budget-changes",
+  "cloud": "aws",
+  "category": "platform",
+  "body": "Starting on or after December 17, 2026, Lakebase Insights inference usage will be attributed to Lakebase rather than Genie. Model and token rates remain unchanged.\n\nExisting Genie budgets, including Block usage actions, will no longer stop Insights inference. Analyses may continue after those budgets are exhausted, increasing total spend.\n\nBefore the change:\n\n* Update cost reports and alerts that group Insights inference under Genie to track it under Lakebase, while retaining historical usage.\n* Review project schedules. To stop scheduled analyses, set **Analysis frequency** to **No schedule, trigger manually**. Manual analyses remain possible and billable. All-resources budget alerts do not block usage.\n\nSee [Detect issues with Insights](/aws/en/oltp/projects/observability-ai-insights).",
+  "ref_links": [
+    {
+      "text": "Detect issues with Insights",
+      "url": "https://docs.databricks.com/aws/en/oltp/projects/observability-ai-insights"
+    }
+  ],
+  "source": "rss",
+  "fetched_at": "2026-12-17T14:06:09.566198Z"
+}

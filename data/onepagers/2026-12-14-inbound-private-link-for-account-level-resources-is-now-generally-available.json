@@ -1,0 +1,24 @@
+{
+  "product": "Inbound Private Link for account-level resources is now generally available",
+  "tagline": "Inbound Private Link for account level resources is now generally available.",
+  "updated": "Dec 14, 2026",
+  "status_label": "GA",
+  "status": "ga",
+  "docs_url": "https://docs.databricks.com/aws/en/security/network/front-end/front-end-private-connect-account",
+  "source_url": "https://docs.databricks.com/aws/en/release-notes/product/2026/december#inbound-private-link-for-account-level-resources-is-now-generally-available",
+  "what_it_does": "Inbound Private Link for account level resources is now generally available. Users in your private networks can reach the account console and account APIs without using the public internet. Preview Inbound Private Link for account level resources is in Beta.",
+  "why_it_matters": "In the Security groups section, select a security group that allows inbound traffic on port 443 from the IP ranges that need to access the account level resources.",
+  "plain_summary": "Inbound Private Link for account level resources is now generally available. Users in your private networks can reach the account console and account APIs without using the public internet.",
+  "capabilities": [],
+  "prerequisites": [],
+  "use_cases": [],
+  "limitations": [],
+  "architecture": [
+    "Databricks Platform",
+    "Platform"
+  ],
+  "steps": [],
+  "key_takeaway": "Inbound Private Link for account level resources is now generally available.",
+  "note_id": "2026-12-14-inbound-private-link-for-account-level-resources-is-now-generally-available",
+  "category": "platform"
+}

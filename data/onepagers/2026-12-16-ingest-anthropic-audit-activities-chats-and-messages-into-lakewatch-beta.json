@@ -1,0 +1,24 @@
+{
+  "product": "Ingest Anthropic audit activities, chats, and messages into Lakewatch (Beta)",
+  "tagline": "You can now use the Anthropic connector to ingest audit activities, chats, and messages from the Anthropic Compliance API into Lakewatch.",
+  "updated": "Dec 16, 2026",
+  "status_label": "Beta",
+  "status": "beta",
+  "docs_url": "https://docs.databricks.com/aws/en/lakewatch/ingest-data/supported-logs/anthropic",
+  "source_url": "https://docs.databricks.com/aws/en/release-notes/product/2026/december#ingest-anthropic-audit-activities-chats-and-messages-into-lakewatch-beta",
+  "what_it_does": "You can now use the Anthropic connector to ingest audit activities, chats, and messages from the Anthropic Compliance API into Lakewatch. Beta Lakewatch is in Beta. Workspace admins can control access to this feature from the Previews page.",
+  "why_it_matters": "You can now use the Anthropic connector to ingest audit activities, chats, and messages from the Anthropic Compliance API into Lakewatch.",
+  "plain_summary": "You can now use the Anthropic connector to ingest audit activities, chats, and messages from the Anthropic Compliance API into Lakewatch.",
+  "capabilities": [],
+  "prerequisites": [],
+  "use_cases": [],
+  "limitations": [],
+  "architecture": [
+    "Databricks Platform",
+    "Platform"
+  ],
+  "steps": [],
+  "key_takeaway": "You can now use the Anthropic connector to ingest audit activities, chats, and messages from the Anthropic Compliance API into Lakewatch.",
+  "note_id": "2026-12-16-ingest-anthropic-audit-activities-chats-and-messages-into-lakewatch-beta",
+  "category": "platform"
+}

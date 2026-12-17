@@ -1,0 +1,24 @@
+{
+  "product": "JAR cluster libraries will appear only in LIST JARS in Databricks Runtime 20",
+  "tagline": "In Databricks Runtime 20, JAR cluster libraries on classic compute will be registered with SparkContext.addJar only and will no longer be registered with SparkContext.addFile.",
+  "updated": "Dec 15, 2026",
+  "status_label": "Update",
+  "status": "changed",
+  "docs_url": "https://docs.databricks.com/aws/en/libraries/cluster-libraries",
+  "source_url": "https://docs.databricks.com/aws/en/release-notes/whats-coming#jar-cluster-libraries-will-appear-only-in-list-jars-in-databricks-runtime-20",
+  "what_it_does": "In Databricks Runtime 20, JAR cluster libraries on classic compute will be registered with SparkContext.addJar only and will no longer be registered with SparkContext.addFile. This will eliminate duplicate JAR downloads on executors. As a result, JAR cluster libraries will appear only in LIST JAR (LIST JARS) and Scala sc.listJars(), and will no longer appear in LIST FILE (LIST FILES) or Scala sc.listFiles().",
+  "why_it_matters": "To improve the security of libraries in a Databricks workspace, storing library files in the DBFS root is deprecated and disabled by default in Databricks Runtime 15.1 and above.",
+  "plain_summary": "In Databricks Runtime 20, JAR cluster libraries on classic compute will be registered with SparkContext.addJar only and will no longer be registered with SparkContext.addFile. This will eliminate duplicate JAR downloads on executors.",
+  "capabilities": [],
+  "prerequisites": [],
+  "use_cases": [],
+  "limitations": [],
+  "architecture": [
+    "Databricks Platform",
+    "Platform"
+  ],
+  "steps": [],
+  "key_takeaway": "In Databricks Runtime 20, JAR cluster libraries on classic compute will be registered with SparkContext.addJar only and will no longer be registered with SparkContext.addFile.",
+  "note_id": "2026-12-15-jar-cluster-libraries-will-appear-only-in-list-jars-in-databricks-runtime-20",
+  "category": "platform"
+}

@@ -1,0 +1,24 @@
+{
+  "product": "Web search in Genie Code and Genie One will soon be on by default for…",
+  "tagline": "Starting on or after January 15, 2027, web search in Genie Code and Genie One will be on by default for workspaces that have the compliance security profile enabled with HIPAA as their only…",
+  "updated": "Dec 16, 2026",
+  "status_label": "Update",
+  "status": "changed",
+  "docs_url": "https://docs.databricks.com/aws/en/genie-one/chat#web-search",
+  "source_url": "https://docs.databricks.com/aws/en/release-notes/whats-coming#web-search-in-genie-code-and-genie-one-will-soon-be-on-by-default-for-hipaa-only-workspaces",
+  "what_it_does": "Starting on or after January 15, 2027, web search in Genie Code and Genie One will be on by default for workspaces that have the compliance security profile enabled with HIPAA as their only compliance standard. Today, web search is off by default for these workspaces, and a workspace admin can turn it on. With web search, Genie Code and Genie One can search the public web for current information, such as release notes, third party documentation, or news, and cite the sources they use.",
+  "why_it_matters": "Starting on or after January 15, 2027, web search in Genie Code and Genie One will be on by default for workspaces that have the compliance security profile enabled with HIPAA as their only compliance standard.",
+  "plain_summary": "Starting on or after January 15, 2027, web search in Genie Code and Genie One will be on by default for workspaces that have the compliance security profile enabled with HIPAA as their only compliance standard. Today, web search is off by default for these…",
+  "capabilities": [],
+  "prerequisites": [],
+  "use_cases": [],
+  "limitations": [],
+  "architecture": [
+    "Databricks Platform",
+    "Platform"
+  ],
+  "steps": [],
+  "key_takeaway": "Starting on or after January 15, 2027, web search in Genie Code and Genie One will be on by default for workspaces that have the compliance security profile enabled with HIPAA as their only…",
+  "note_id": "2026-12-16-3da41ccc",
+  "category": "platform"
+}

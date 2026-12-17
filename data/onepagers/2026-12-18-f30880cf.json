@@ -1,0 +1,24 @@
+{
+  "product": "Personalized starter questions in Genie One will soon be enabled by default…",
+  "tagline": "Starting on or after January 18, 2027, personalized starter questions in Genie One will be enabled by default for eligible workspaces with the compliance security profile enabled.",
+  "updated": "Dec 18, 2026",
+  "status_label": "Update",
+  "status": "changed",
+  "docs_url": "https://docs.databricks.com/aws/en/genie-one/personalization#starter-questions",
+  "source_url": "https://docs.databricks.com/aws/en/release-notes/whats-coming#personalized-starter-questions-in-genie-one-will-soon-be-enabled-by-default-for-workspaces-with-the-compliance-security-profile-enabled",
+  "what_it_does": "Starting on or after January 18, 2027, personalized starter questions in Genie One will be enabled by default for eligible workspaces with the compliance security profile enabled. Genie One suggests questions based on your recent activity, including assets you frequently use, recently viewed, or marked as favorites. If you have little recent activity, it suggests questions based on assets that are popular across your workspace.",
+  "why_it_matters": "Starting on or after January 18, 2027, personalized starter questions in Genie One will be enabled by default for eligible workspaces with the compliance security profile enabled.",
+  "plain_summary": "Starting on or after January 18, 2027, personalized starter questions in Genie One will be enabled by default for eligible workspaces with the compliance security profile enabled. Genie One suggests questions based on your recent activity, including assets…",
+  "capabilities": [],
+  "prerequisites": [],
+  "use_cases": [],
+  "limitations": [],
+  "architecture": [
+    "Databricks Platform",
+    "Platform"
+  ],
+  "steps": [],
+  "key_takeaway": "Starting on or after January 18, 2027, personalized starter questions in Genie One will be enabled by default for eligible workspaces with the compliance security profile enabled.",
+  "note_id": "2026-12-18-f30880cf",
+  "category": "platform"
+}

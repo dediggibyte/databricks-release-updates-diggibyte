@@ -1,0 +1,17 @@
+{
+  "id": "2026-12-09-git-sidebar-preview-is-available",
+  "title": "Git sidebar (Preview) is available",
+  "date": "2026-12-09",
+  "url": "https://docs.databricks.com/aws/en/release-notes/product/2026/december#git-sidebar-preview-is-available",
+  "cloud": "aws",
+  "category": "platform",
+  "body": "The Git sidebar (Preview) brings Git operations into the editor, alongside the notebooks and files you’re working on. Open a notebook or file in a Git folder and select **Git** in the editor sidebar to review changed files and diffs, choose files for a commit, create or switch branches, pull, and commit and push. The full Git dialog remains available.\n\nAs the Preview rolls out to your workspace, enable **Git sidebar (Preview)** under **Settings** > **Developer** > **Experimental features**, or select it from the sidebar introduction. You can turn it off in Settings. See [Create and manage Git folders](/aws/en/repos/git-operations-with-repos).",
+  "ref_links": [
+    {
+      "text": "Create and manage Git folders",
+      "url": "https://docs.databricks.com/aws/en/repos/git-operations-with-repos"
+    }
+  ],
+  "source": "rss",
+  "fetched_at": "2026-12-17T14:06:09.596681Z"
+}

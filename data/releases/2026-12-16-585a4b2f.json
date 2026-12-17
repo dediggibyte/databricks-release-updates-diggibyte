@@ -1,0 +1,17 @@
+{
+  "id": "2026-12-16-585a4b2f",
+  "title": "Immutable deployments for Declarative Automation Bundles are now in Public Preview",
+  "date": "2026-12-16",
+  "url": "https://docs.databricks.com/aws/en/release-notes/product/2026/december#immutable-deployments-for-declarative-automation-bundles-are-now-in-public-preview",
+  "cloud": "aws",
+  "category": "platform",
+  "body": "Set `workspace.sync_mode` to `immutable` to deploy bundle files to a read-only snapshot. A deployment can't change the files of a job run that is in progress. See [Immutable deployments](/aws/en/dev-tools/bundles/reference#immutable-folder).",
+  "ref_links": [
+    {
+      "text": "Immutable deployments",
+      "url": "https://docs.databricks.com/aws/en/dev-tools/bundles/reference#immutable-folder"
+    }
+  ],
+  "source": "rss",
+  "fetched_at": "2026-12-17T14:06:09.561734Z"
+}

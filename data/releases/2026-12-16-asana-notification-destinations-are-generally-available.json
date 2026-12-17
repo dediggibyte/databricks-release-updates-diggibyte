@@ -1,0 +1,17 @@
+{
+  "id": "2026-12-16-asana-notification-destinations-are-generally-available",
+  "title": "Asana notification destinations are generally available",
+  "date": "2026-12-16",
+  "url": "https://docs.databricks.com/aws/en/release-notes/product/2026/december#asana-notification-destinations-are-generally-available",
+  "cloud": "aws",
+  "category": "platform",
+  "body": "Send notifications, such as job run failures and SQL alerts, to Asana. Each notification creates a task in an Asana project or triggers an Asana rule. See [Asana destination](/aws/en/admin/workspace-settings/notification-destinations#asana-destination).",
+  "ref_links": [
+    {
+      "text": "Asana destination",
+      "url": "https://docs.databricks.com/aws/en/admin/workspace-settings/notification-destinations#asana-destination"
+    }
+  ],
+  "source": "rss",
+  "fetched_at": "2026-12-17T14:06:09.561195Z"
+}

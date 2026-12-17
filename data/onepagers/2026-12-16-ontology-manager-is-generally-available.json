@@ -1,0 +1,24 @@
+{
+  "product": "Ontology Manager is generally available",
+  "tagline": "Ontology Manager is generally available.",
+  "updated": "Dec 16, 2026",
+  "status_label": "GA",
+  "status": "ga",
+  "docs_url": "https://docs.databricks.com/aws/en/discover/discover-page",
+  "source_url": "https://docs.databricks.com/aws/en/release-notes/product/2026/december#ontology-manager-is-generally-available",
+  "what_it_does": "Ontology Manager is generally available. Use the Ontology tab on the Discover page to explore your organization's Unity Ontology by domain, build domains and Pages directly or with Genie Code, track how Genie conversations use each domain, and review suggested improvements. Public Preview This feature is in Public Preview.",
+  "why_it_matters": "Use the Ontology tab on the Discover page to explore your organization's Unity Ontology by domain, build domains and Pages directly or with Genie Code, track how Genie conversations use each domain, and review suggested improvements.",
+  "plain_summary": "Ontology Manager is generally available. Use the Ontology tab on the Discover page to explore your organization's Unity Ontology by domain, build domains and Pages directly or with Genie Code, track how Genie conversations use each domain, and review…",
+  "capabilities": [],
+  "prerequisites": [],
+  "use_cases": [],
+  "limitations": [],
+  "architecture": [
+    "Databricks Platform",
+    "Platform"
+  ],
+  "steps": [],
+  "key_takeaway": "Ontology Manager is generally available.",
+  "note_id": "2026-12-16-ontology-manager-is-generally-available",
+  "category": "platform"
+}

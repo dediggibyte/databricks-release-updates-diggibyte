@@ -1,0 +1,17 @@
+{
+  "id": "2026-12-16-servicenow-notification-destinations-are-generally-available",
+  "title": "ServiceNow notification destinations are generally available",
+  "date": "2026-12-16",
+  "url": "https://docs.databricks.com/aws/en/release-notes/product/2026/december#servicenow-notification-destinations-are-generally-available",
+  "cloud": "aws",
+  "category": "platform",
+  "body": "Send notifications, such as job run failures and SQL alerts, to a ServiceNow table. Databricks authenticates with OAuth 2.0 client credentials. See [ServiceNow destination](/aws/en/admin/workspace-settings/notification-destinations#servicenow-destination).",
+  "ref_links": [
+    {
+      "text": "ServiceNow destination",
+      "url": "https://docs.databricks.com/aws/en/admin/workspace-settings/notification-destinations#servicenow-destination"
+    }
+  ],
+  "source": "rss",
+  "fetched_at": "2026-12-17T14:06:09.564308Z"
+}

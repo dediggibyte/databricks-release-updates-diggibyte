@@ -1,0 +1,24 @@
+{
+  "product": "The deprecated all-apis scope is no longer offered in the UI",
+  "tagline": "The UI no longer offers the all apis scope for personal access tokens, OAuth secrets, or app connections.",
+  "updated": "Dec 17, 2026",
+  "status_label": "Update",
+  "status": "changed",
+  "docs_url": "https://docs.databricks.com/aws/en/dev-tools/auth/pat#autoscoping",
+  "source_url": "https://docs.databricks.com/aws/en/release-notes/product/2026/december#the-deprecated-all-apis-scope-is-no-longer-offered-in-the-ui",
+  "what_it_does": "The UI no longer offers the all apis scope for personal access tokens, OAuth secrets, or app connections. Select specific scopes, or auto scope tokens. Existing all apis credentials keep working, and the APIs still accept it.",
+  "why_it_matters": "important Where possible, Databricks recommends using OAuth instead of PATs for user account authentication because OAuth provides stronger security.",
+  "plain_summary": "The UI no longer offers the all apis scope for personal access tokens, OAuth secrets, or app connections. Select specific scopes, or auto scope tokens.",
+  "capabilities": [],
+  "prerequisites": [],
+  "use_cases": [],
+  "limitations": [],
+  "architecture": [
+    "Databricks Platform",
+    "Platform"
+  ],
+  "steps": [],
+  "key_takeaway": "The UI no longer offers the all apis scope for personal access tokens, OAuth secrets, or app connections.",
+  "note_id": "2026-12-17-the-deprecated-all-apis-scope-is-no-longer-offered-in-the-ui",
+  "category": "platform"
+}

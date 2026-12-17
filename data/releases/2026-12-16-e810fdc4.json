@@ -1,0 +1,21 @@
+{
+  "id": "2026-12-16-e810fdc4",
+  "title": "Pages are now available by default for workspaces with the compliance security profile enabled",
+  "date": "2026-12-16",
+  "url": "https://docs.databricks.com/aws/en/release-notes/product/2026/december#pages-are-now-available-by-default-for-workspaces-with-the-compliance-security-profile-enabled",
+  "cloud": "aws",
+  "category": "platform",
+  "body": "[Pages](/aws/en/uc-semantics/pages) are now available by default for workspaces with the [compliance security profile](/aws/en/security/privacy/security-profile) enabled. This applies to workspaces with no compliance standard selected or with the HIPAA, PCI-DSS, C5, TISAX, or HITRUST compliance standard selected. Workspaces with any other compliance standard can't use Pages.\n\nPages are governed definitions of business concepts, such as critical terms, entities, and acronyms, organized by domain on the **Discover** page. Genie One prioritizes Page definitions over context it infers automatically and cites the Page in its answers.\n\nSee [Pages](/aws/en/uc-semantics/pages).",
+  "ref_links": [
+    {
+      "text": "Pages",
+      "url": "https://docs.databricks.com/aws/en/uc-semantics/pages"
+    },
+    {
+      "text": "compliance security profile",
+      "url": "https://docs.databricks.com/aws/en/security/privacy/security-profile"
+    }
+  ],
+  "source": "rss",
+  "fetched_at": "2026-12-17T14:06:09.563885Z"
+}
