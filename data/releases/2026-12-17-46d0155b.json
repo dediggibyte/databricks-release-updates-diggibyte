@@ -1,0 +1,21 @@
+{
+  "id": "2026-12-17-46d0155b",
+  "title": "Improved Lakeflow Performance Observability is now on by default for workspaces with the compliance security profile enabled",
+  "date": "2026-12-17",
+  "url": "https://docs.databricks.com/aws/en/release-notes/product/2026/december#improved-lakeflow-performance-observability-is-now-on-by-default-for-workspaces-with-the-compliance-security-profile-enabled",
+  "cloud": "aws",
+  "category": "platform",
+  "body": "Improved Lakeflow Performance Observability is now on by default for eligible workspaces with the [compliance security profile](/aws/en/security/privacy/security-profile) enabled.\n\nSee [View query performance metrics for serverless jobs](/aws/en/jobs/diagnose-job-performance#query-performance-metrics).",
+  "ref_links": [
+    {
+      "text": "compliance security profile",
+      "url": "https://docs.databricks.com/aws/en/security/privacy/security-profile"
+    },
+    {
+      "text": "View query performance metrics for serverless jobs",
+      "url": "https://docs.databricks.com/aws/en/jobs/diagnose-job-performance#query-performance-metrics"
+    }
+  ],
+  "source": "rss",
+  "fetched_at": "2026-12-18T13:44:28.171282Z"
+}

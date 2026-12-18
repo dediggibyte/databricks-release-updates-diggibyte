@@ -1,0 +1,24 @@
+{
+  "product": "Power BI task for jobs is generally available with incremental refresh",
+  "tagline": "The Power BI task in Databricks Jobs is generally available.",
+  "updated": "Dec 15, 2026",
+  "status_label": "GA",
+  "status": "ga",
+  "docs_url": "https://docs.databricks.com/aws/en/jobs/tasks/powerbi",
+  "source_url": "https://docs.databricks.com/aws/en/release-notes/product/2026/december#power-bi-task-for-jobs-is-generally-available-with-incremental-refresh",
+  "what_it_does": "The Power BI task in Databricks Jobs is generally available. The task type now supports incremental refresh for Import models. While you can publish to Microsoft Power BI online manually from your Databricks workspace, you can use a Power BI task to orchestrate your Power BI semantic models automatically.",
+  "why_it_matters": "For the best practices, see Best practices for jobs governance.",
+  "plain_summary": "The Power BI task in Databricks Jobs is generally available. The task type now supports incremental refresh for Import models.",
+  "capabilities": [],
+  "prerequisites": [],
+  "use_cases": [],
+  "limitations": [],
+  "architecture": [
+    "Databricks Platform",
+    "Platform"
+  ],
+  "steps": [],
+  "key_takeaway": "The Power BI task in Databricks Jobs is generally available.",
+  "note_id": "2026-12-15-power-bi-task-for-jobs-is-generally-available-with-incremental-refresh",
+  "category": "platform"
+}

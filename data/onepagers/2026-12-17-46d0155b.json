@@ -1,0 +1,24 @@
+{
+  "product": "Improved Lakeflow Performance Observability is now on by default for…",
+  "tagline": "Improved Lakeflow Performance Observability is now on by default for eligible workspaces with the compliance security profile enabled.",
+  "updated": "Dec 17, 2026",
+  "status_label": "Update",
+  "status": "changed",
+  "docs_url": "https://docs.databricks.com/aws/en/jobs/diagnose-job-performance#query-performance-metrics",
+  "source_url": "https://docs.databricks.com/aws/en/release-notes/product/2026/december#improved-lakeflow-performance-observability-is-now-on-by-default-for-workspaces-with-the-compliance-security-profile-enabled",
+  "what_it_does": "Improved Lakeflow Performance Observability is now on by default for eligible workspaces with the compliance security profile enabled. When a job or task takes longer than expected, use the Jobs UI to understand where time is spent and what you can do to reduce it. The Jobs UI shows the run breakdown, streaming task metrics, and query performance metrics for serverless jobs.",
+  "why_it_matters": "Improved Lakeflow Performance Observability is now on by default for eligible workspaces with the compliance security profile enabled.",
+  "plain_summary": "Improved Lakeflow Performance Observability is now on by default for eligible workspaces with the compliance security profile enabled.",
+  "capabilities": [],
+  "prerequisites": [],
+  "use_cases": [],
+  "limitations": [],
+  "architecture": [
+    "Databricks Platform",
+    "Platform"
+  ],
+  "steps": [],
+  "key_takeaway": "Improved Lakeflow Performance Observability is now on by default for eligible workspaces with the compliance security profile enabled.",
+  "note_id": "2026-12-17-46d0155b",
+  "category": "platform"
+}

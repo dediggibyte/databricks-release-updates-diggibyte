@@ -1,0 +1,24 @@
+{
+  "product": "Ingest SentinelOne activity logs with Lakewatch (Beta)",
+  "tagline": "You can now ingest SentinelOne management console activities into Lakewatch with an API connector.",
+  "updated": "Dec 17, 2026",
+  "status_label": "Beta",
+  "status": "beta",
+  "docs_url": "https://docs.databricks.com/aws/en/lakewatch/ingest-data/supported-logs/sentinelone",
+  "source_url": "https://docs.databricks.com/aws/en/release-notes/product/2026/december#ingest-sentinelone-activity-logs-with-lakewatch-beta",
+  "what_it_does": "You can now ingest SentinelOne management console activities into Lakewatch with an API connector. Beta Lakewatch is in Beta. Workspace admins can control access to this feature from the Previews page.",
+  "why_it_matters": "This page covers prerequisites, configuration instructions, the connector schema, and security observables.",
+  "plain_summary": "You can now ingest SentinelOne management console activities into Lakewatch with an API connector.",
+  "capabilities": [],
+  "prerequisites": [],
+  "use_cases": [],
+  "limitations": [],
+  "architecture": [
+    "Databricks Platform",
+    "Platform"
+  ],
+  "steps": [],
+  "key_takeaway": "You can now ingest SentinelOne management console activities into Lakewatch with an API connector.",
+  "note_id": "2026-12-17-ingest-sentinelone-activity-logs-with-lakewatch-beta",
+  "category": "platform"
+}

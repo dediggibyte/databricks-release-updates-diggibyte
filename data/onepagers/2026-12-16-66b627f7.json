@@ -1,0 +1,24 @@
+{
+  "product": "External access to views through the Iceberg REST catalog is generally available",
+  "tagline": "You can use Apache Spark and other compatible engines to query Unity Catalog views over Iceberg compatible tables in commercial regions.",
+  "updated": "Dec 16, 2026",
+  "status_label": "GA",
+  "status": "ga",
+  "docs_url": "https://docs.databricks.com/aws/en/external-access/views",
+  "source_url": "https://docs.databricks.com/aws/en/release-notes/product/2026/december#external-access-to-views-through-the-iceberg-rest-catalog-is-generally-available",
+  "what_it_does": "You can use Apache Spark and other compatible engines to query Unity Catalog views over Iceberg compatible tables in commercial regions. Beta External access to views through the Iceberg REST catalog is in Beta. Accessing views through the Unity REST API is generally available.",
+  "why_it_matters": "Reduces operational overhead and unlocks new capabilities for data teams on Databricks.",
+  "plain_summary": "You can use Apache Spark and other compatible engines to query Unity Catalog views over Iceberg compatible tables in commercial regions.",
+  "capabilities": [],
+  "prerequisites": [],
+  "use_cases": [],
+  "limitations": [],
+  "architecture": [
+    "Databricks Platform",
+    "Platform"
+  ],
+  "steps": [],
+  "key_takeaway": "You can use Apache Spark and other compatible engines to query Unity Catalog views over Iceberg compatible tables in commercial regions.",
+  "note_id": "2026-12-16-66b627f7",
+  "category": "platform"
+}

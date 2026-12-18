@@ -1,0 +1,17 @@
+{
+  "id": "2026-12-15-power-bi-task-for-jobs-is-generally-available-with-incremental-refresh",
+  "title": "Power BI task for jobs is generally available with incremental refresh",
+  "date": "2026-12-15",
+  "url": "https://docs.databricks.com/aws/en/release-notes/product/2026/december#power-bi-task-for-jobs-is-generally-available-with-incremental-refresh",
+  "cloud": "aws",
+  "category": "platform",
+  "body": "The Power BI task in Databricks Jobs is generally available. The task type now supports incremental refresh for Import models. See [Power BI task for jobs](/aws/en/jobs/tasks/powerbi).",
+  "ref_links": [
+    {
+      "text": "Power BI task for jobs",
+      "url": "https://docs.databricks.com/aws/en/jobs/tasks/powerbi"
+    }
+  ],
+  "source": "rss",
+  "fetched_at": "2026-12-18T13:44:28.187089Z"
+}

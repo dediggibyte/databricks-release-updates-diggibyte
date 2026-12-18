@@ -1,0 +1,24 @@
+{
+  "product": "Manage MCP connector access through Okta",
+  "tagline": "You can now manage access to supported Model Context Protocol (MCP) connectors through Okta with enterprise managed authorization.",
+  "updated": "Dec 17, 2026",
+  "status_label": "Update",
+  "status": "changed",
+  "docs_url": "https://docs.databricks.com/aws/en/agents/mcp-tools/admin-managed-authentication",
+  "source_url": "https://docs.databricks.com/aws/en/release-notes/product/2026/december#manage-mcp-connector-access-through-okta",
+  "what_it_does": "You can now manage access to supported Model Context Protocol (MCP) connectors through Okta with enterprise managed authorization. Users sign in with their work account in Genie One and Genie Code. Admin managed authentication lets admins configure authentication for supported Model Context Protocol (MCP) connectors in Genie One and Genie Code.",
+  "why_it_matters": "important Saving the configuration enables EMA for users of the MCP service's underlying connection, including other services that share that connection.",
+  "plain_summary": "You can now manage access to supported Model Context Protocol (MCP) connectors through Okta with enterprise managed authorization. Users sign in with their work account in Genie One and Genie Code.",
+  "capabilities": [],
+  "prerequisites": [],
+  "use_cases": [],
+  "limitations": [],
+  "architecture": [
+    "Databricks Platform",
+    "Platform"
+  ],
+  "steps": [],
+  "key_takeaway": "You can now manage access to supported Model Context Protocol (MCP) connectors through Okta with enterprise managed authorization.",
+  "note_id": "2026-12-17-manage-mcp-connector-access-through-okta",
+  "category": "platform"
+}
