@@ -1,0 +1,17 @@
+{
+  "id": "2026-12-18-zero-downtime-deployments-are-now-the-default-for-new-databricks-apps",
+  "title": "Zero-downtime deployments are now the default for new Databricks apps",
+  "date": "2026-12-18",
+  "url": "https://docs.databricks.com/aws/en/release-notes/product/2026/december#zero-downtime-deployments-are-now-the-default-for-new-databricks-apps",
+  "cloud": "aws",
+  "category": "platform",
+  "body": "New Databricks apps now use zero-downtime deployments, so your app keeps serving traffic until a new deployment starts successfully. New apps don't include pre-installed Python libraries, so declare all dependencies. You can also turn on zero-downtime deployments for existing apps.\n\nSee [Zero-downtime deployments for Databricks apps](/aws/en/dev-tools/databricks-apps/zero-downtime-deployments).",
+  "ref_links": [
+    {
+      "text": "Zero-downtime deployments for Databricks apps",
+      "url": "https://docs.databricks.com/aws/en/dev-tools/databricks-apps/zero-downtime-deployments"
+    }
+  ],
+  "source": "rss",
+  "fetched_at": "2026-12-19T13:02:48.620469Z"
+}

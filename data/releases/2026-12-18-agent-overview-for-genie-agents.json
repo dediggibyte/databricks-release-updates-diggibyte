@@ -1,0 +1,17 @@
+{
+  "id": "2026-12-18-agent-overview-for-genie-agents",
+  "title": "Agent Overview for Genie Agents",
+  "date": "2026-12-18",
+  "url": "https://docs.databricks.com/aws/en/ai-bi/release-notes/2026#agent-overview-for-genie-agents",
+  "cloud": "aws",
+  "category": "platform",
+  "body": "Agent Overview shows Genie Agent authors what's left to do before an agent is ready to share, and recommends next steps, such as running benchmarks. See [Check readiness with Agent Overview](/aws/en/genie-agents/set-up#agent-overview).",
+  "ref_links": [
+    {
+      "text": "Check readiness with Agent Overview",
+      "url": "https://docs.databricks.com/aws/en/genie-agents/set-up#agent-overview"
+    }
+  ],
+  "source": "rss",
+  "fetched_at": "2026-12-19T13:02:48.614463Z"
+}

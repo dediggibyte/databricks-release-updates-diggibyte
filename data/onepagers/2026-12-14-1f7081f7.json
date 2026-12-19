@@ -1,0 +1,24 @@
+{
+  "product": "TLS 1.0, TLS 1.1, and TLS_RSA_* cipher suites will be disabled in Databricks…",
+  "tagline": "Starting with Databricks Runtime 20, TLS 1.0, TLS 1.1, and the TLS RSA cipher suites will be disabled, following the defaults of JDK 21, which Databricks Runtime 20 uses.",
+  "updated": "Dec 14, 2026",
+  "status_label": "Update",
+  "status": "changed",
+  "docs_url": "https://docs.databricks.com/aws/en/release-notes/whats-coming#tls-10-tls-11-and-tls_rsa_-cipher-suites-will-be-disabled-in-databricks-runtime-20-and-above",
+  "source_url": "https://docs.databricks.com/aws/en/release-notes/whats-coming#tls-10-tls-11-and-tls_rsa_-cipher-suites-will-be-disabled-in-databricks-runtime-20-and-above",
+  "what_it_does": "Starting with Databricks Runtime 20, TLS 1.0, TLS 1.1, and the TLS RSA cipher suites will be disabled, following the defaults of JDK 21, which Databricks Runtime 20 uses. TLS 1.0 and 1.1 are deprecated, and the TLS RSA suites lack forward secrecy. The change applies to TLS connections from the JVM, such as connections from Spark, Scala, Java, and JDBC drivers.",
+  "why_it_matters": "Reduces operational overhead and unlocks new capabilities for data teams on Databricks.",
+  "plain_summary": "Starting with Databricks Runtime 20, TLS 1.0, TLS 1.1, and the TLS RSA cipher suites will be disabled, following the defaults of JDK 21, which Databricks Runtime 20 uses. TLS 1.0 and 1.1 are deprecated, and the TLS RSA suites lack forward secrecy.",
+  "capabilities": [],
+  "prerequisites": [],
+  "use_cases": [],
+  "limitations": [],
+  "architecture": [
+    "Databricks Platform",
+    "Platform"
+  ],
+  "steps": [],
+  "key_takeaway": "Starting with Databricks Runtime 20, TLS 1.0, TLS 1.1, and the TLS RSA cipher suites will be disabled, following the defaults of JDK 21, which Databricks Runtime 20 uses.",
+  "note_id": "2026-12-14-1f7081f7",
+  "category": "platform"
+}

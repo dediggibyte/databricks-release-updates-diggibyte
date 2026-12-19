@@ -1,0 +1,12 @@
+{
+  "id": "2026-12-14-1f7081f7",
+  "title": "TLS 1.0, TLS 1.1, and TLS_RSA_* cipher suites will be disabled in Databricks Runtime 20 and above",
+  "date": "2026-12-14",
+  "url": "https://docs.databricks.com/aws/en/release-notes/whats-coming#tls-10-tls-11-and-tls_rsa_-cipher-suites-will-be-disabled-in-databricks-runtime-20-and-above",
+  "cloud": "aws",
+  "category": "platform",
+  "body": "Starting with Databricks Runtime 20, TLS 1.0, TLS 1.1, and the `TLS_RSA_*` cipher suites will be disabled, following the defaults of JDK 21, which Databricks Runtime 20 uses. TLS 1.0 and 1.1 are deprecated, and the `TLS_RSA_*` suites lack forward secrecy.\n\nThe change applies to TLS connections from the JVM, such as connections from Spark, Scala, Java, and JDBC drivers. Connections that don't go through the JVM, such as those from Python libraries like `requests`, aren't affected.\n\nOn Databricks Runtime 20 and above, JVM connections to servers that support only TLS 1.0 or 1.1, or only `TLS_RSA_*` suites, will fail with `javax.net.ssl.SSLHandshakeException`. Adding TLS 1.0 or 1.1 to a client's protocol list doesn't re-enable them. Some JDBC drivers, such as the MariaDB JDBC driver, will also fail if their cipher list includes a `TLS_RSA_*` suite, even next to ECDHE suites.\n\nBefore you upgrade, make sure that the servers your workloads connect to support TLS 1.2 or above and ECDHE cipher suites (`TLS_ECDHE_*`), and remove `TLS_RSA_*` suites from client cipher lists. Clients that use the JVM's default protocol and cipher lists connect normally.",
+  "ref_links": [],
+  "source": "rss",
+  "fetched_at": "2026-12-19T13:02:48.647002Z"
+}

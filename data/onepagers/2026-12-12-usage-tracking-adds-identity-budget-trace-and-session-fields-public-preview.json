@@ -1,0 +1,24 @@
+{
+  "product": "Usage tracking adds identity, budget, trace, and session fields (Public Preview)",
+  "tagline": "The system.ai gateway.usage system table now includes request identities (run by and run as), budget decisions, trace and span IDs, MCP service policy results, and coding agent interaction mode and…",
+  "updated": "Dec 12, 2026",
+  "status_label": "Public Preview",
+  "status": "public-preview",
+  "docs_url": "https://docs.databricks.com/aws/en/ai-gateway/usage-tracking",
+  "source_url": "https://docs.databricks.com/aws/en/release-notes/product/2026/december#usage-tracking-adds-identity-budget-trace-and-session-fields-public-preview",
+  "what_it_does": "The system.ai gateway.usage system table now includes request identities (run by and run as), budget decisions, trace and span IDs, MCP service policy results, and coding agent interaction mode and default model. This page describes how to monitor usage for Unity Gateway services using the usage tracking system table. The usage tracking table captures request and response details for model services, model provider services, and MCP services.",
+  "why_it_matters": "For model requests, it records metrics such as token usage and latency.",
+  "plain_summary": "The system.ai gateway.usage system table now includes request identities (run by and run as), budget decisions, trace and span IDs, MCP service policy results, and coding agent interaction mode and default model.",
+  "capabilities": [],
+  "prerequisites": [],
+  "use_cases": [],
+  "limitations": [],
+  "architecture": [
+    "Databricks Platform",
+    "Platform"
+  ],
+  "steps": [],
+  "key_takeaway": "The system.ai gateway.usage system table now includes request identities (run by and run as), budget decisions, trace and span IDs, MCP service policy results, and coding agent interaction mode and…",
+  "note_id": "2026-12-12-usage-tracking-adds-identity-budget-trace-and-session-fields-public-preview",
+  "category": "platform"
+}

@@ -1,0 +1,17 @@
+{
+  "id": "2026-12-18-suspend-and-resume-unity-gateway-services",
+  "title": "Suspend and resume Unity Gateway services",
+  "date": "2026-12-18",
+  "url": "https://docs.databricks.com/aws/en/release-notes/product/2026/december#suspend-and-resume-unity-gateway-services",
+  "cloud": "aws",
+  "category": "platform",
+  "body": "You can now suspend an MCP, model, or model provider service to block new requests during an incident, without changing its permissions or configuration, and resume it. Requires metastore admin, ownership, or `MANAGE` on the service. See [Suspend and resume a service](/aws/en/ai-gateway/suspend-services).",
+  "ref_links": [
+    {
+      "text": "Suspend and resume a service",
+      "url": "https://docs.databricks.com/aws/en/ai-gateway/suspend-services"
+    }
+  ],
+  "source": "rss",
+  "fetched_at": "2026-12-19T13:02:48.620123Z"
+}

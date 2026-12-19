@@ -1,0 +1,24 @@
+{
+  "product": "Suspend and resume Unity Gateway services",
+  "tagline": "You can now suspend an MCP, model, or model provider service to block new requests during an incident, without changing its permissions or configuration, and resume it.",
+  "updated": "Dec 18, 2026",
+  "status_label": "Update",
+  "status": "changed",
+  "docs_url": "https://docs.databricks.com/aws/en/ai-gateway/suspend-services",
+  "source_url": "https://docs.databricks.com/aws/en/release-notes/product/2026/december#suspend-and-resume-unity-gateway-services",
+  "what_it_does": "You can now suspend an MCP, model, or model provider service to block new requests during an incident, without changing its permissions or configuration, and resume it. Requires metastore admin, ownership, or MANAGE on the service. Suspend a Unity Gateway service to stop it from accepting new requests while you investigate an incident, such as an agent that misbehaves or an MCP server that is flagged as compromised.",
+  "why_it_matters": "To suspend an MCP service from an account level identity without a workspace, for example from an external security tool, use the account level API.",
+  "plain_summary": "You can now suspend an MCP, model, or model provider service to block new requests during an incident, without changing its permissions or configuration, and resume it. Requires metastore admin, ownership, or MANAGE on the service.",
+  "capabilities": [],
+  "prerequisites": [],
+  "use_cases": [],
+  "limitations": [],
+  "architecture": [
+    "Databricks Platform",
+    "Platform"
+  ],
+  "steps": [],
+  "key_takeaway": "You can now suspend an MCP, model, or model provider service to block new requests during an incident, without changing its permissions or configuration, and resume it.",
+  "note_id": "2026-12-18-suspend-and-resume-unity-gateway-services",
+  "category": "platform"
+}

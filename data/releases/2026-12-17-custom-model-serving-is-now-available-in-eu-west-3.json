@@ -1,0 +1,17 @@
+{
+  "id": "2026-12-17-custom-model-serving-is-now-available-in-eu-west-3",
+  "title": "Custom Model Serving is now available in eu-west-3",
+  "date": "2026-12-17",
+  "url": "https://docs.databricks.com/aws/en/release-notes/product/2026/december#custom-model-serving-is-now-available-in-eu-west-3",
+  "cloud": "aws",
+  "category": "platform",
+  "body": "You can now create Custom Model Serving endpoints with CPU serving in the `eu-west-3` (Paris) region. See [Model serving features availability](/aws/en/resources/feature-region-support#model-serving-aws).",
+  "ref_links": [
+    {
+      "text": "Model serving features availability",
+      "url": "https://docs.databricks.com/aws/en/resources/feature-region-support#model-serving-aws"
+    }
+  ],
+  "source": "rss",
+  "fetched_at": "2026-12-19T13:02:48.623472Z"
+}

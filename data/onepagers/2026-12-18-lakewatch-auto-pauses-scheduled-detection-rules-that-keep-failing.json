@@ -1,0 +1,41 @@
+{
+  "product": "Lakewatch auto-pauses scheduled detection rules that keep failing",
+  "tagline": "Lakewatch now pauses a scheduled detection rule after many consecutive scheduled runs fail, so a broken rule stops using SQL warehouse compute.",
+  "updated": "Dec 18, 2026",
+  "status_label": "Update",
+  "status": "changed",
+  "docs_url": "https://docs.databricks.com/aws/en/lakewatch/detections/manage-detection-rules#auto-paused-rules",
+  "source_url": "https://docs.databricks.com/aws/en/release-notes/lakewatch#lakewatch-auto-pauses-scheduled-detection-rules-that-keep-failing",
+  "what_it_does": "Lakewatch now pauses a scheduled detection rule after many consecutive scheduled runs fail, so a broken rule stops using SQL warehouse compute. The rule shows Auto paused, and Lakewatch opens a system error for it. After you fix the cause, resume the rule from its details page or the rule list, or save a change to how it runs.",
+  "why_it_matters": "The ATT&CK knowledge base is used as a foundation for the development of specific threat models and methodologies in the private sector, in government, and in the cybersecurity product and service community.",
+  "plain_summary": "Lakewatch now pauses a scheduled detection rule after many consecutive scheduled runs fail, so a broken rule stops using SQL warehouse compute. The rule shows Auto paused, and Lakewatch opens a system error for it.",
+  "capabilities": [
+    {
+      "title": "Static Signature - For rules",
+      "desc": "Static Signature - For rules matching exact patterns (e.g., known malware hashes)"
+    },
+    {
+      "title": "Fuzzy Signature - For pattern",
+      "desc": "Fuzzy Signature - For pattern matching with variation tolerance (e.g., similar phishing subjects)"
+    },
+    {
+      "title": "Behavioral - For action-based detection",
+      "desc": "Behavioral - For action-based detection (e.g., privilege escalation sequences)"
+    },
+    {
+      "title": "Statistical - For threshold-based detection",
+      "desc": "Statistical - For threshold-based detection (e.g., unusual login volume)"
+    }
+  ],
+  "prerequisites": [],
+  "use_cases": [],
+  "limitations": [],
+  "architecture": [
+    "Databricks Platform",
+    "Platform"
+  ],
+  "steps": [],
+  "key_takeaway": "Lakewatch now pauses a scheduled detection rule after many consecutive scheduled runs fail, so a broken rule stops using SQL warehouse compute.",
+  "note_id": "2026-12-18-lakewatch-auto-pauses-scheduled-detection-rules-that-keep-failing",
+  "category": "platform"
+}

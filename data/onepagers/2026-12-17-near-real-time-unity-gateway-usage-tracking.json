@@ -1,0 +1,24 @@
+{
+  "product": "Near real-time Unity Gateway usage tracking",
+  "tagline": "The system.ai gateway.usage system table now records usage in near real time.",
+  "updated": "Dec 17, 2026",
+  "status_label": "Update",
+  "status": "changed",
+  "docs_url": "https://docs.databricks.com/aws/en/ai-gateway/usage-tracking",
+  "source_url": "https://docs.databricks.com/aws/en/release-notes/product/2026/december#near-real-time-unity-gateway-usage-tracking",
+  "what_it_does": "The system.ai gateway.usage system table now records usage in near real time. Records are typically available within a few minutes of each request, instead of within one hour. This page describes how to monitor usage for Unity Gateway services using the usage tracking system table.",
+  "why_it_matters": "For model requests, it records metrics such as token usage and latency.",
+  "plain_summary": "The system.ai gateway.usage system table now records usage in near real time. Records are typically available within a few minutes of each request, instead of within one hour.",
+  "capabilities": [],
+  "prerequisites": [],
+  "use_cases": [],
+  "limitations": [],
+  "architecture": [
+    "Databricks Platform",
+    "Platform"
+  ],
+  "steps": [],
+  "key_takeaway": "The system.ai gateway.usage system table now records usage in near real time.",
+  "note_id": "2026-12-17-near-real-time-unity-gateway-usage-tracking",
+  "category": "platform"
+}

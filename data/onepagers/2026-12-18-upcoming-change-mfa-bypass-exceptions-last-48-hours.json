@@ -1,0 +1,24 @@
+{
+  "product": "Upcoming change: MFA bypass exceptions last 48 hours",
+  "tagline": "Starting March 15, 2027, a temporary multifactor authentication (MFA) bypass exception that an account admin grants to a user lasts 48 hours instead of 14 days.",
+  "updated": "Dec 18, 2026",
+  "status_label": "Update",
+  "status": "changed",
+  "docs_url": "https://docs.databricks.com/aws/en/security/auth/mfa#grant-a-user-an-exception-to-bypass-mfa",
+  "source_url": "https://docs.databricks.com/aws/en/release-notes/whats-coming#upcoming-change-mfa-bypass-exceptions-last-48-hours",
+  "what_it_does": "Starting March 15, 2027, a temporary multifactor authentication (MFA) bypass exception that an account admin grants to a user lasts 48 hours instead of 14 days. This change shortens the time that someone can use an account without a second factor. Exceptions granted before March 15, 2027, keep their original 14 day expiration.",
+  "why_it_matters": "Emergency access requires MFA using a passkey or security key, including when single sign on is enabled.",
+  "plain_summary": "Starting March 15, 2027, a temporary multifactor authentication (MFA) bypass exception that an account admin grants to a user lasts 48 hours instead of 14 days. This change shortens the time that someone can use an account without a second factor.",
+  "capabilities": [],
+  "prerequisites": [],
+  "use_cases": [],
+  "limitations": [],
+  "architecture": [
+    "Databricks Platform",
+    "Platform"
+  ],
+  "steps": [],
+  "key_takeaway": "Starting March 15, 2027, a temporary multifactor authentication (MFA) bypass exception that an account admin grants to a user lasts 48 hours instead of 14 days.",
+  "note_id": "2026-12-18-upcoming-change-mfa-bypass-exceptions-last-48-hours",
+  "category": "platform"
+}

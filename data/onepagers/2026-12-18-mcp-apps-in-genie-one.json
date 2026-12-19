@@ -1,0 +1,24 @@
+{
+  "product": "MCP Apps in Genie One",
+  "tagline": "Genie One can now display interactive MCP Apps from custom MCP services in chat.",
+  "updated": "Dec 18, 2026",
+  "status_label": "Update",
+  "status": "changed",
+  "docs_url": "https://docs.databricks.com/aws/en/genie-one/external-sources#mcp-apps",
+  "source_url": "https://docs.databricks.com/aws/en/release-notes/product/2026/december#mcp-apps-in-genie-one",
+  "what_it_does": "Genie One can now display interactive MCP Apps from custom MCP services in chat. When a tool returns an App, Genie One shows it in the conversation, below the tool call. This page covers MCP connectors.",
+  "why_it_matters": "For compliance guidance for connected applications, see External provider requirements.",
+  "plain_summary": "Genie One can now display interactive MCP Apps from custom MCP services in chat. When a tool returns an App, Genie One shows it in the conversation, below the tool call.",
+  "capabilities": [],
+  "prerequisites": [],
+  "use_cases": [],
+  "limitations": [],
+  "architecture": [
+    "Databricks Platform",
+    "Platform"
+  ],
+  "steps": [],
+  "key_takeaway": "Genie One can now display interactive MCP Apps from custom MCP services in chat.",
+  "note_id": "2026-12-18-mcp-apps-in-genie-one",
+  "category": "platform"
+}

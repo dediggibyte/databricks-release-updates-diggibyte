@@ -1,0 +1,24 @@
+{
+  "product": "Agent Overview for Genie Agents",
+  "tagline": "Agent Overview shows Genie Agent authors what's left to do before an agent is ready to share, and recommends next steps, such as running benchmarks.",
+  "updated": "Dec 18, 2026",
+  "status_label": "Update",
+  "status": "changed",
+  "docs_url": "https://docs.databricks.com/aws/en/genie-agents/set-up#agent-overview",
+  "source_url": "https://docs.databricks.com/aws/en/ai-bi/release-notes/2026#agent-overview-for-genie-agents",
+  "what_it_does": "Agent Overview shows Genie Agent authors what's left to do before an agent is ready to share, and recommends next steps, such as running benchmarks. Create, share, and manage a Genie Agent, the natural language chat interface where business users ask questions of their data in Databricks. Data analysts configure each agent with Unity Catalog, example SQL queries, instructions, and trusted assets; business users query it through the chat UI.",
+  "why_it_matters": "Before sharing the agent with users, Databricks recommends adding example SQL queries, instructions, and knowledge store configurations to improve response accuracy.",
+  "plain_summary": "Agent Overview shows Genie Agent authors what's left to do before an agent is ready to share, and recommends next steps, such as running benchmarks.",
+  "capabilities": [],
+  "prerequisites": [],
+  "use_cases": [],
+  "limitations": [],
+  "architecture": [
+    "Databricks Platform",
+    "Platform"
+  ],
+  "steps": [],
+  "key_takeaway": "Agent Overview shows Genie Agent authors what's left to do before an agent is ready to share, and recommends next steps, such as running benchmarks.",
+  "note_id": "2026-12-18-agent-overview-for-genie-agents",
+  "category": "platform"
+}

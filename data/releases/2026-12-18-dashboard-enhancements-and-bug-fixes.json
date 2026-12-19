@@ -1,0 +1,25 @@
+{
+  "id": "2026-12-18-dashboard-enhancements-and-bug-fixes",
+  "title": "Dashboard enhancements and bug fixes",
+  "date": "2026-12-18",
+  "url": "https://docs.databricks.com/aws/en/ai-bi/release-notes/2026#dashboard-enhancements-and-bug-fixes",
+  "cloud": "aws",
+  "category": "platform",
+  "body": "* **Drill down by date in charts**: Viewers can now drill into a chart's date axis, for example, from years to months.\n* **Legend cross-filtering for combo charts**: Selecting an item in the legend of a layered combo chart now cross-filters the dashboard, the same way it does on other charts. See [Apply cross-filtering](/aws/en/dashboards/manage/filters#cross-filter).\n* **Sort tables by fields that no column shows**: You can now sort a table by any dataset field, even one that no column displays. See [Sort rows](/aws/en/dashboards/manage/visualizations/tables#row-order).\n* **Share pivot table views**: Sorts and row header widths that viewers set on a pivot table are now saved in the dashboard URL, so a shared link opens the same view. See [Resize the row headers](/aws/en/dashboards/manage/visualizations/tables#pivot-row-header-width).\n* **Sorted table columns in dark mode**: Sorted columns in table widgets now keep a dark background and readable text in dark mode.",
+  "ref_links": [
+    {
+      "text": "Apply cross-filtering",
+      "url": "https://docs.databricks.com/aws/en/dashboards/manage/filters#cross-filter"
+    },
+    {
+      "text": "Sort rows",
+      "url": "https://docs.databricks.com/aws/en/dashboards/manage/visualizations/tables#row-order"
+    },
+    {
+      "text": "Resize the row headers",
+      "url": "https://docs.databricks.com/aws/en/dashboards/manage/visualizations/tables#pivot-row-header-width"
+    }
+  ],
+  "source": "rss",
+  "fetched_at": "2026-12-19T13:02:48.615509Z"
+}

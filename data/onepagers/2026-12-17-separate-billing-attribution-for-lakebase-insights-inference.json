@@ -1,0 +1,24 @@
+{
+  "product": "Separate billing attribution for Lakebase Insights inference",
+  "tagline": "Lakebase Insights inference usage is now attributed to Lakebase rather than Genie, with unchanged model and token rates.",
+  "updated": "Dec 17, 2026",
+  "status_label": "Update",
+  "status": "changed",
+  "docs_url": "https://docs.databricks.com/aws/en/oltp/projects/observability-ai-insights",
+  "source_url": "https://docs.databricks.com/aws/en/release-notes/lakebase#separate-billing-attribution-for-lakebase-insights-inference",
+  "what_it_does": "Lakebase Insights inference usage is now attributed to Lakebase rather than Genie, with unchanged model and token rates. Update cost reports and alerts that group this usage under Genie, while retaining historical usage. Genie budgets, including Block usage actions, no longer stop Insights inference.",
+  "why_it_matters": "Update cost reports and alerts that group this usage under Genie, while retaining historical usage.",
+  "plain_summary": "Lakebase Insights inference usage is now attributed to Lakebase rather than Genie, with unchanged model and token rates. Update cost reports and alerts that group this usage under Genie, while retaining historical usage.",
+  "capabilities": [],
+  "prerequisites": [],
+  "use_cases": [],
+  "limitations": [],
+  "architecture": [
+    "Databricks Platform",
+    "Platform"
+  ],
+  "steps": [],
+  "key_takeaway": "Lakebase Insights inference usage is now attributed to Lakebase rather than Genie, with unchanged model and token rates.",
+  "note_id": "2026-12-17-separate-billing-attribution-for-lakebase-insights-inference",
+  "category": "platform"
+}

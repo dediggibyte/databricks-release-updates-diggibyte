@@ -1,0 +1,17 @@
+{
+  "id": "2026-12-18-mcp-apps-in-genie-one",
+  "title": "MCP Apps in Genie One",
+  "date": "2026-12-18",
+  "url": "https://docs.databricks.com/aws/en/release-notes/product/2026/december#mcp-apps-in-genie-one",
+  "cloud": "aws",
+  "category": "platform",
+  "body": "Genie One can now display interactive MCP Apps from custom MCP services in chat. When a tool returns an App, Genie One shows it in the conversation, below the tool call. See [MCP Apps](/aws/en/genie-one/external-sources#mcp-apps).",
+  "ref_links": [
+    {
+      "text": "MCP Apps",
+      "url": "https://docs.databricks.com/aws/en/genie-one/external-sources#mcp-apps"
+    }
+  ],
+  "source": "rss",
+  "fetched_at": "2026-12-19T13:02:48.619765Z"
+}

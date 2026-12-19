@@ -1,0 +1,17 @@
+{
+  "id": "2026-12-18-lakewatch-auto-pauses-scheduled-detection-rules-that-keep-failing",
+  "title": "Lakewatch auto-pauses scheduled detection rules that keep failing",
+  "date": "2026-12-18",
+  "url": "https://docs.databricks.com/aws/en/release-notes/lakewatch#lakewatch-auto-pauses-scheduled-detection-rules-that-keep-failing",
+  "cloud": "aws",
+  "category": "platform",
+  "body": "Lakewatch now pauses a scheduled detection rule after many consecutive scheduled runs fail, so a broken rule stops using SQL warehouse compute. The rule shows **Auto-paused**, and Lakewatch opens a system error for it. After you fix the cause, resume the rule from its details page or the rule list, or save a change to how it runs. See [Auto-paused rules](/aws/en/lakewatch/detections/manage-detection-rules#auto-paused-rules).",
+  "ref_links": [
+    {
+      "text": "Auto-paused rules",
+      "url": "https://docs.databricks.com/aws/en/lakewatch/detections/manage-detection-rules#auto-paused-rules"
+    }
+  ],
+  "source": "rss",
+  "fetched_at": "2026-12-19T13:02:48.617841Z"
+}

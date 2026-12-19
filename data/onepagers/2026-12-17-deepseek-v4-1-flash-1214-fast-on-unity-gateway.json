@@ -1,0 +1,24 @@
+{
+  "product": "DeepSeek V4.1 Flash 1214 Fast on Unity Gateway",
+  "tagline": "You can now query DeepSeek V4.1 Flash 1214 Fast on Unity Gateway in us east 1.",
+  "updated": "Dec 17, 2026",
+  "status_label": "Update",
+  "status": "changed",
+  "docs_url": "https://docs.databricks.com/aws/en/machine-learning/model-serving/acceptable-use-models",
+  "source_url": "https://docs.databricks.com/aws/en/release-notes/product/2026/december#deepseek-v41-flash-1214-fast-on-unity-gateway",
+  "what_it_does": "You can now query DeepSeek V4.1 Flash 1214 Fast on Unity Gateway in us east 1. This separate pay per token endpoint serves the same 1214 model and supports text and image inputs, adjustable reasoning effort, and tool calls. This document lists models in the Databricks Services that are subject to separate model terms, in addition to your underlying agreement with Databricks.",
+  "why_it_matters": "You are responsible for ensuring compliance with applicable model terms and any applicable use policies.",
+  "plain_summary": "You can now query DeepSeek V4.1 Flash 1214 Fast on Unity Gateway in us east 1. This separate pay per token endpoint serves the same 1214 model and supports text and image inputs, adjustable reasoning effort, and tool calls.",
+  "capabilities": [],
+  "prerequisites": [],
+  "use_cases": [],
+  "limitations": [],
+  "architecture": [
+    "Databricks Platform",
+    "Platform"
+  ],
+  "steps": [],
+  "key_takeaway": "You can now query DeepSeek V4.1 Flash 1214 Fast on Unity Gateway in us east 1.",
+  "note_id": "2026-12-17-deepseek-v4-1-flash-1214-fast-on-unity-gateway",
+  "category": "platform"
+}

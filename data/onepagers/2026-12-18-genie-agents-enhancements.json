@@ -1,0 +1,41 @@
+{
+  "product": "Genie Agents enhancements",
+  "tagline": "Genie Agents API is generally available: The Genie Agents API, which lets you create, get, update, and delete Genie Agents, is now generally available.",
+  "updated": "Dec 18, 2026",
+  "status_label": "GA",
+  "status": "ga",
+  "docs_url": "https://docs.databricks.com/aws/en/genie-agents/talk-to-genie#agent-mode",
+  "source_url": "https://docs.databricks.com/aws/en/ai-bi/release-notes/2026#genie-agents-enhancements",
+  "what_it_does": "Genie Agents API is generally available: The Genie Agents API, which lets you create, get, update, and delete Genie Agents, is now generally available. You can also manage Genie Agents with the databricks genie agent Terraform resource. Databricks provided MCP connectors: Genie Agents can now use Databricks provided MCP connectors, such as Tableau, Moody's, and FactSet.",
+  "why_it_matters": "Think of Genie as a new employee who improves with clear guidance and consistent feedback.",
+  "plain_summary": "Genie Agents API is generally available: The Genie Agents API, which lets you create, get, update, and delete Genie Agents, is now generally available. You can also manage Genie Agents with the databricks genie agent Terraform resource.",
+  "capabilities": [
+    {
+      "title": "About: Owner, tags, description, and",
+      "desc": "About: Owner, tags, description, and common questions."
+    },
+    {
+      "title": "Data: Tables selected for the",
+      "desc": "Data: Tables selected for the agent. Expand each table to view column names and descriptions. Click the  button to view table…"
+    },
+    {
+      "title": "Instructions: Text instructions, joins, common",
+      "desc": "Instructions: Text instructions, joins, common SQL expressions, and SQL queries and functions. Share: Get a shareable link to a…"
+    },
+    {
+      "title": "Understanding the question: Shows how",
+      "desc": "Understanding the question: Shows how Genie interpreted your question and the key terms it identified."
+    }
+  ],
+  "prerequisites": [],
+  "use_cases": [],
+  "limitations": [],
+  "architecture": [
+    "Databricks Platform",
+    "Platform"
+  ],
+  "steps": [],
+  "key_takeaway": "Genie Agents API is generally available: The Genie Agents API, which lets you create, get, update, and delete Genie Agents, is now generally available.",
+  "note_id": "2026-12-18-genie-agents-enhancements",
+  "category": "platform"
+}

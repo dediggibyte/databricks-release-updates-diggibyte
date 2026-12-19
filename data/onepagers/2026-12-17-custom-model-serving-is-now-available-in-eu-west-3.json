@@ -1,0 +1,24 @@
+{
+  "product": "Custom Model Serving is now available in eu-west-3",
+  "tagline": "You can now create Custom Model Serving endpoints with CPU serving in the eu west 3 (Paris) region.",
+  "updated": "Dec 17, 2026",
+  "status_label": "GA",
+  "status": "ga",
+  "docs_url": "https://docs.databricks.com/aws/en/resources/feature-region-support#model-serving-aws",
+  "source_url": "https://docs.databricks.com/aws/en/release-notes/product/2026/december#custom-model-serving-is-now-available-in-eu-west-3",
+  "what_it_does": "You can now create Custom Model Serving endpoints with CPU serving in the eu west 3 (Paris) region. This article lists features with availability differences by region. note Some features are not included in the tables below.",
+  "why_it_matters": "Security features availability The following table shows supported regions for these security features that have limited availability: Customer managed keys (CMK) AWS PrivateLink (classic) Firewall enablement for serverless compute Configure inbound PrivateLink for performance intensive services Serverless private connectivity to S3 FIPS endpoints ←✕ Availability zone restrictions for performance intensive services Some AWS regions support inbound PrivateLink for performance intensive services only in specific availability zones.",
+  "plain_summary": "You can now create Custom Model Serving endpoints with CPU serving in the eu west 3 (Paris) region.",
+  "capabilities": [],
+  "prerequisites": [],
+  "use_cases": [],
+  "limitations": [],
+  "architecture": [
+    "Databricks Platform",
+    "Platform"
+  ],
+  "steps": [],
+  "key_takeaway": "You can now create Custom Model Serving endpoints with CPU serving in the eu west 3 (Paris) region.",
+  "note_id": "2026-12-17-custom-model-serving-is-now-available-in-eu-west-3",
+  "category": "platform"
+}

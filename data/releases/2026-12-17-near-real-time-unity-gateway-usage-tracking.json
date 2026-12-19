@@ -1,0 +1,17 @@
+{
+  "id": "2026-12-17-near-real-time-unity-gateway-usage-tracking",
+  "title": "Near real-time Unity Gateway usage tracking",
+  "date": "2026-12-17",
+  "url": "https://docs.databricks.com/aws/en/release-notes/product/2026/december#near-real-time-unity-gateway-usage-tracking",
+  "cloud": "aws",
+  "category": "platform",
+  "body": "The `system.ai_gateway.usage` system table now records usage in near real time. Records are typically available within a few minutes of each request, instead of within one hour. See [Track model usage](/aws/en/ai-gateway/usage-tracking).",
+  "ref_links": [
+    {
+      "text": "Track model usage",
+      "url": "https://docs.databricks.com/aws/en/ai-gateway/usage-tracking"
+    }
+  ],
+  "source": "rss",
+  "fetched_at": "2026-12-19T13:02:48.626130Z"
+}

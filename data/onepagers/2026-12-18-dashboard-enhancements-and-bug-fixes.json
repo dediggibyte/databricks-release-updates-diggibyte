@@ -1,0 +1,41 @@
+{
+  "product": "Dashboard enhancements and bug fixes",
+  "tagline": "Drill down by date in charts: Viewers can now drill into a chart's date axis, for example, from years to months.",
+  "updated": "Dec 18, 2026",
+  "status_label": "Update",
+  "status": "changed",
+  "docs_url": "https://docs.databricks.com/aws/en/dashboards/manage/visualizations/tables#pivot-row-header-width",
+  "source_url": "https://docs.databricks.com/aws/en/ai-bi/release-notes/2026#dashboard-enhancements-and-bug-fixes",
+  "what_it_does": "Drill down by date in charts: Viewers can now drill into a chart's date axis, for example, from years to months. Legend cross filtering for combo charts: Selecting an item in the legend of a layered combo chart now cross filters the dashboard, the same way it does on other charts. Sort tables by fields that no column shows: You can now sort a table by any dataset field, even one that no column displays.",
+  "why_it_matters": "Color scale: Applies a continuous color gradient based on cell values.",
+  "plain_summary": "Drill down by date in charts: Viewers can now drill into a chart's date axis, for example, from years to months. Legend cross filtering for combo charts: Selecting an item in the legend of a layered combo chart now cross filters the dashboard, the same way…",
+  "capabilities": [
+    {
+      "title": "Banded rows: Alternates row background",
+      "desc": "Banded rows: Alternates row background colors. When enabled, specify background and font colors for alternating rows."
+    },
+    {
+      "title": "Header height: Specifies the header",
+      "desc": "Header height: Specifies the header height in pixels. Header text wraps to fill the specified height. Overflow text is truncated."
+    },
+    {
+      "title": "Default style: Set font color",
+      "desc": "Default style: Set font color, background color, and text formatting (bold, italic, underline) for all column headers."
+    },
+    {
+      "title": "Basic (default): Renders values as",
+      "desc": "Basic (default): Renders values as text. Additional formatting options include font colors, font styles, background colors, and…"
+    }
+  ],
+  "prerequisites": [],
+  "use_cases": [],
+  "limitations": [],
+  "architecture": [
+    "Databricks Platform",
+    "Platform"
+  ],
+  "steps": [],
+  "key_takeaway": "Drill down by date in charts: Viewers can now drill into a chart's date axis, for example, from years to months.",
+  "note_id": "2026-12-18-dashboard-enhancements-and-bug-fixes",
+  "category": "platform"
+}

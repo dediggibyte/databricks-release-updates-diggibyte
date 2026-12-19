@@ -1,0 +1,17 @@
+{
+  "id": "2026-12-12-usage-tracking-adds-identity-budget-trace-and-session-fields-public-preview",
+  "title": "Usage tracking adds identity, budget, trace, and session fields (Public Preview)",
+  "date": "2026-12-12",
+  "url": "https://docs.databricks.com/aws/en/release-notes/product/2026/december#usage-tracking-adds-identity-budget-trace-and-session-fields-public-preview",
+  "cloud": "aws",
+  "category": "platform",
+  "body": "The `system.ai_gateway.usage` system table now includes request identities (`run_by` and `run_as`), budget decisions, trace and span IDs, MCP service policy results, and coding-agent interaction mode and default model. See [Track model usage](/aws/en/ai-gateway/usage-tracking).",
+  "ref_links": [
+    {
+      "text": "Track model usage",
+      "url": "https://docs.databricks.com/aws/en/ai-gateway/usage-tracking"
+    }
+  ],
+  "source": "rss",
+  "fetched_at": "2026-12-19T13:02:48.649656Z"
+}

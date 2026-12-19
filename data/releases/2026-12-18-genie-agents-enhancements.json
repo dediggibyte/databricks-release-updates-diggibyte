@@ -1,0 +1,25 @@
+{
+  "id": "2026-12-18-genie-agents-enhancements",
+  "title": "Genie Agents enhancements",
+  "date": "2026-12-18",
+  "url": "https://docs.databricks.com/aws/en/ai-bi/release-notes/2026#genie-agents-enhancements",
+  "cloud": "aws",
+  "category": "platform",
+  "body": "* **Genie Agents API is generally available**: The Genie Agents API, which lets you create, get, update, and delete Genie Agents, is now generally available. You can also manage Genie Agents with the `databricks_genie_agent` Terraform resource. See [Manage Genie Agents using the API](/aws/en/genie-agents/manage-using-api).\n* **Databricks-provided MCP connectors**: Genie Agents can now use Databricks-provided MCP connectors, such as Tableau, Moody's, and FactSet. These are the same connectors that Genie One offers. See [Add connectors to a Genie Agent](/aws/en/genie-agents/external-tools#add-connectors).\n* **Shared MCP tool approval preferences**: Genie Agents now follow the MCP tool approval preferences that you set in Genie One, that control which of a connector's tools can run without asking you first. To change them from a Genie Agent, click **Change approval preferences** in a tool approval prompt.\n* **Steer a response in Agent mode**: In Agent mode, you can now send a message while a Genie Agent is still working on a response to change its direction. See [Use Agent mode](/aws/en/genie-agents/talk-to-genie#agent-mode).",
+  "ref_links": [
+    {
+      "text": "Manage Genie Agents using the API",
+      "url": "https://docs.databricks.com/aws/en/genie-agents/manage-using-api"
+    },
+    {
+      "text": "Add connectors to a Genie Agent",
+      "url": "https://docs.databricks.com/aws/en/genie-agents/external-tools#add-connectors"
+    },
+    {
+      "text": "Use Agent mode",
+      "url": "https://docs.databricks.com/aws/en/genie-agents/talk-to-genie#agent-mode"
+    }
+  ],
+  "source": "rss",
+  "fetched_at": "2026-12-19T13:02:48.617008Z"
+}

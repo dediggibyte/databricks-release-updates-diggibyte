@@ -1,0 +1,24 @@
+{
+  "product": "Manage MCPs with account-level APIs",
+  "tagline": "Services that authenticate with an account level identity can now list and get the MCPs in a Unity Catalog metastore, and suspend or resume them, through account level REST APIs.",
+  "updated": "Dec 18, 2026",
+  "status_label": "Update",
+  "status": "changed",
+  "docs_url": "https://docs.databricks.com/aws/en/ai-gateway/mcp-service-reference#account-level-apis",
+  "source_url": "https://docs.databricks.com/aws/en/release-notes/product/2026/december#manage-mcps-with-account-level-apis",
+  "what_it_does": "Services that authenticate with an account level identity can now list and get the MCPs in a Unity Catalog metastore, and suspend or resume them, through account level REST APIs. No workspace is needed. Use these examples to automate MCP setup.",
+  "why_it_matters": "For access controls and policies, see Govern an MCP.",
+  "plain_summary": "Services that authenticate with an account level identity can now list and get the MCPs in a Unity Catalog metastore, and suspend or resume them, through account level REST APIs. No workspace is needed.",
+  "capabilities": [],
+  "prerequisites": [],
+  "use_cases": [],
+  "limitations": [],
+  "architecture": [
+    "Databricks Platform",
+    "Platform"
+  ],
+  "steps": [],
+  "key_takeaway": "Services that authenticate with an account level identity can now list and get the MCPs in a Unity Catalog metastore, and suspend or resume them, through account level REST APIs.",
+  "note_id": "2026-12-18-manage-mcps-with-account-level-apis",
+  "category": "platform"
+}

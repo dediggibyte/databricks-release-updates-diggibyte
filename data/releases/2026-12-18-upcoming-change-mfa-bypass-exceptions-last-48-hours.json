@@ -1,0 +1,17 @@
+{
+  "id": "2026-12-18-upcoming-change-mfa-bypass-exceptions-last-48-hours",
+  "title": "Upcoming change: MFA bypass exceptions last 48 hours",
+  "date": "2026-12-18",
+  "url": "https://docs.databricks.com/aws/en/release-notes/whats-coming#upcoming-change-mfa-bypass-exceptions-last-48-hours",
+  "cloud": "aws",
+  "category": "platform",
+  "body": "Starting March 15, 2027, a temporary multifactor authentication (MFA) bypass exception that an account admin grants to a user lasts 48 hours instead of 14 days. This change shortens the time that someone can use an account without a second factor.\n\nExceptions granted before March 15, 2027, keep their original 14-day expiration. The 2-week snooze for MFA registration under the **Recommended** MFA setting doesn't change.\n\nAfter you grant an exception, ask the user to log in and register a new MFA method within 48 hours. If the exception expires before the user registers a new method, grant a new exception. See [Grant a user an exception to bypass MFA](/aws/en/security/auth/mfa#grant-a-user-an-exception-to-bypass-mfa).",
+  "ref_links": [
+    {
+      "text": "Grant a user an exception to bypass MFA",
+      "url": "https://docs.databricks.com/aws/en/security/auth/mfa#grant-a-user-an-exception-to-bypass-mfa"
+    }
+  ],
+  "source": "rss",
+  "fetched_at": "2026-12-19T13:02:48.621417Z"
+}
