@@ -1,0 +1,37 @@
+{
+  "product": "Register and unregister Iceberg tables in Unity Catalog (Beta)",
+  "tagline": "You can now register an existing Apache Iceberg table as a Unity Catalog managed Iceberg table without copying data, and unregister a managed Iceberg table so another catalog can take it over.",
+  "updated": "Dec 18, 2026",
+  "status_label": "Beta",
+  "status": "beta",
+  "docs_url": "https://docs.databricks.com/aws/en/iceberg/register-unregister",
+  "source_url": "https://docs.databricks.com/aws/en/release-notes/product/2026/december#register-and-unregister-iceberg-tables-in-unity-catalog-beta",
+  "what_it_does": "You can now register an existing Apache Iceberg table as a Unity Catalog managed Iceberg table without copying data, and unregister a managed Iceberg table so another catalog can take it over. Workspace admins can turn on the Register Iceberg Tables as Unity Catalog Managed Iceberg Tables and Unregister Managed Iceberg Tables from Unity Catalog previews from the Previews page. This feature is in Beta.",
+  "why_it_matters": "Reduces operational overhead and unlocks new capabilities for data teams on Databricks.",
+  "plain_summary": "You can now register an existing Apache Iceberg table as a Unity Catalog managed Iceberg table without copying data, and unregister a managed Iceberg table so another catalog can take it over. Workspace admins can turn on the Register Iceberg Tables as Unity…",
+  "capabilities": [
+    {
+      "title": "USE CATALOG on the catalog",
+      "desc": "USE CATALOG on the catalog, and USE SCHEMA and CREATE TABLE on the target schema."
+    },
+    {
+      "title": "USE PATH on the external",
+      "desc": "USE PATH on the external location."
+    },
+    {
+      "title": "EXTERNAL USE SCHEMA on the",
+      "desc": "EXTERNAL USE SCHEMA on the schema, if an external engine reads or writes the table after registration. Without it, registration…"
+    }
+  ],
+  "prerequisites": [],
+  "use_cases": [],
+  "limitations": [],
+  "architecture": [
+    "Databricks Platform",
+    "Platform"
+  ],
+  "steps": [],
+  "key_takeaway": "You can now register an existing Apache Iceberg table as a Unity Catalog managed Iceberg table without copying data, and unregister a managed Iceberg table so another catalog can take it over.",
+  "note_id": "2026-12-18-register-and-unregister-iceberg-tables-in-unity-catalog-beta",
+  "category": "platform"
+}

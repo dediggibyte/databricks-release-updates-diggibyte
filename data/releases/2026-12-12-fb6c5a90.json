@@ -1,0 +1,17 @@
+{
+  "id": "2026-12-12-fb6c5a90",
+  "title": "Meta Llama 3.3 70B Instruct is scheduled for retirement in Europe and Asia Pacific regions",
+  "date": "2026-12-12",
+  "url": "https://docs.databricks.com/aws/en/release-notes/product/2026/december#meta-llama-33-70b-instruct-is-scheduled-for-retirement-in-europe-and-asia-pacific-regions",
+  "cloud": "aws",
+  "category": "platform",
+  "body": "Meta Llama 3.3 70B Instruct is scheduled for retirement in Europe and Asia Pacific on January 31, 2027, and remains available in other regions. In Asia Pacific, batch inference for this model is also retired on the same date. Migrate to OpenAI GPT OSS 120B or GPT OSS 20B. See [Legacy, deprecated, and retired models](/aws/en/machine-learning/retired-models-policy#retired) for guidance.",
+  "ref_links": [
+    {
+      "text": "Legacy, deprecated, and retired models",
+      "url": "https://docs.databricks.com/aws/en/machine-learning/retired-models-policy#retired"
+    }
+  ],
+  "source": "rss",
+  "fetched_at": "2026-12-22T14:53:09.908204Z"
+}

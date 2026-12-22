@@ -1,0 +1,29 @@
+{
+  "product": "Deployment jobs are now generally available",
+  "tagline": "Deployment jobs are now generally available.",
+  "updated": "Dec 18, 2026",
+  "status_label": "GA",
+  "status": "ga",
+  "docs_url": "https://docs.databricks.com/aws/en/mlflow/deployment-job",
+  "source_url": "https://docs.databricks.com/aws/en/release-notes/product/2026/december#deployment-jobs-are-now-generally-available",
+  "what_it_does": "Deployment jobs are now generally available. They run tasks like evaluation, approval, and deployment whenever a new model version is created in Unity Catalog. Preview This feature is in Public Preview.",
+  "why_it_matters": "These jobs simplify the setup of model deployment pipelines, incorporate human in the loop approvals, and provide governed workflows with clear visibility into progress and historical context for each model version.",
+  "plain_summary": "Deployment jobs are now generally available. They run tasks like evaluation, approval, and deployment whenever a new model version is created in Unity Catalog.",
+  "capabilities": [
+    {
+      "title": "NOTE: This deployment job field",
+      "desc": "NOTE: This deployment job field can also be updated on the model by someone with MANAGE or higher permissions. In this case…"
+    }
+  ],
+  "prerequisites": [],
+  "use_cases": [],
+  "limitations": [],
+  "architecture": [
+    "Databricks Platform",
+    "Platform"
+  ],
+  "steps": [],
+  "key_takeaway": "Deployment jobs are now generally available.",
+  "note_id": "2026-12-18-deployment-jobs-are-now-generally-available",
+  "category": "platform"
+}

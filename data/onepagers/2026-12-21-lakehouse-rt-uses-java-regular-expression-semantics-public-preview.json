@@ -1,0 +1,24 @@
+{
+  "product": "Lakehouse//RT uses Java regular expression semantics (Public Preview)",
+  "tagline": "Lakehouse//RT now evaluates regular expressions with Java semantics instead of RE2, to match Databricks SQL and Databricks Runtime.",
+  "updated": "Dec 21, 2026",
+  "status_label": "Public Preview",
+  "status": "public-preview",
+  "docs_url": "https://docs.databricks.com/aws/en/compute/sql-warehouse/real-time#regular-expressions",
+  "source_url": "https://docs.databricks.com/aws/en/release-notes/product/2026/december#lakehousert-uses-java-regular-expression-semantics-public-preview",
+  "what_it_does": "Lakehouse//RT now evaluates regular expressions with Java semantics instead of RE2, to match Databricks SQL and Databricks Runtime. Lookarounds and backreferences now work, and some patterns and results change. This change is rolling out gradually.",
+  "why_it_matters": "Performance characteristics and the supported feature set can change.",
+  "plain_summary": "Lakehouse//RT now evaluates regular expressions with Java semantics instead of RE2, to match Databricks SQL and Databricks Runtime. Lookarounds and backreferences now work, and some patterns and results change.",
+  "capabilities": [],
+  "prerequisites": [],
+  "use_cases": [],
+  "limitations": [],
+  "architecture": [
+    "Databricks Platform",
+    "Platform"
+  ],
+  "steps": [],
+  "key_takeaway": "Lakehouse//RT now evaluates regular expressions with Java semantics instead of RE2, to match Databricks SQL and Databricks Runtime.",
+  "note_id": "2026-12-21-lakehouse-rt-uses-java-regular-expression-semantics-public-preview",
+  "category": "platform"
+}

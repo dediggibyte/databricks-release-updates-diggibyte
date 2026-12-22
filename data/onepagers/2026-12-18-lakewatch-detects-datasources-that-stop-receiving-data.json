@@ -1,0 +1,24 @@
+{
+  "product": "Lakewatch detects datasources that stop receiving data",
+  "tagline": "Lakewatch datasources now have a no data check.",
+  "updated": "Dec 18, 2026",
+  "status_label": "Update",
+  "status": "changed",
+  "docs_url": "https://docs.databricks.com/aws/en/lakewatch/ingest-data/datasources#no-data-check",
+  "source_url": "https://docs.databricks.com/aws/en/release-notes/lakewatch#lakewatch-detects-datasources-that-stop-receiving-data",
+  "what_it_does": "Lakewatch datasources now have a no data check. Every hour, the check opens a Critical system error when a datasource receives no new data for longer than its threshold, and a Medium system error when the check can't run. The check is on by default for new API connector, cloud storage, and existing table datasources, with a threshold of 24 hours that you can change from 1 to 720 hours.",
+  "why_it_matters": "A Lakewatch datasource is a configured pipeline that ingests raw security data and writes it to schematized, governed Unity Catalog tables ready for security analysis.",
+  "plain_summary": "Lakewatch datasources now have a no data check. Every hour, the check opens a Critical system error when a datasource receives no new data for longer than its threshold, and a Medium system error when the check can't run.",
+  "capabilities": [],
+  "prerequisites": [],
+  "use_cases": [],
+  "limitations": [],
+  "architecture": [
+    "Databricks Platform",
+    "Platform"
+  ],
+  "steps": [],
+  "key_takeaway": "Lakewatch datasources now have a no data check.",
+  "note_id": "2026-12-18-lakewatch-detects-datasources-that-stop-receiving-data",
+  "category": "platform"
+}

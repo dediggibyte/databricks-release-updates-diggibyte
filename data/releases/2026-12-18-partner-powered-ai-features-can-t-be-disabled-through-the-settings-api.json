@@ -1,0 +1,17 @@
+{
+  "id": "2026-12-18-partner-powered-ai-features-can-t-be-disabled-through-the-settings-api",
+  "title": "Partner-powered AI features can't be disabled through the Settings API",
+  "date": "2026-12-18",
+  "url": "https://docs.databricks.com/aws/en/release-notes/whats-coming#partner-powered-ai-features-cant-be-disabled-through-the-settings-api",
+  "cloud": "aws",
+  "category": "platform",
+  "body": "Databricks is rolling out a change to the Settings API for the [partner-powered AI features](/aws/en/databricks-ai/partner-powered) setting. After the change reaches your account, the API rejects requests that set the value to `false` at the account or workspace level, and requests that reset a workspace's setting so that it inherits the account value. You can still read the setting and enable it. Existing setting values don't change. To disable the setting, contact your Databricks account team.\n\nIf your automation, such as Terraform or a script, sets this value to `false`, remove the setting from that automation.\n\nSee [Partner-powered AI features](/aws/en/databricks-ai/partner-powered).",
+  "ref_links": [
+    {
+      "text": "partner-powered AI features",
+      "url": "https://docs.databricks.com/aws/en/databricks-ai/partner-powered"
+    }
+  ],
+  "source": "rss",
+  "fetched_at": "2026-12-22T14:53:09.850462Z"
+}

@@ -1,0 +1,24 @@
+{
+  "product": "Partner-powered AI features can no longer be disabled through the Settings API",
+  "tagline": "The Settings API is starting to reject requests to disable the partner powered AI features setting.",
+  "updated": "Dec 18, 2026",
+  "status_label": "Update",
+  "status": "changed",
+  "docs_url": "https://docs.databricks.com/aws/en/databricks-ai/partner-powered",
+  "source_url": "https://docs.databricks.com/aws/en/release-notes/product/2026/december#partner-powered-ai-features-can-no-longer-be-disabled-through-the-settings-api",
+  "what_it_does": "The Settings API is starting to reject requests to disable the partner powered AI features setting. This change is rolling out gradually. After it reaches your account, requests that set the value to false at the account or workspace level return HTTP 400 with INVALID PARAMETER VALUE.",
+  "why_it_matters": "By default, this setting is enabled for all workspaces that do not have a compliance security profile (CSP) enabled.",
+  "plain_summary": "The Settings API is starting to reject requests to disable the partner powered AI features setting. This change is rolling out gradually.",
+  "capabilities": [],
+  "prerequisites": [],
+  "use_cases": [],
+  "limitations": [],
+  "architecture": [
+    "Databricks Platform",
+    "Platform"
+  ],
+  "steps": [],
+  "key_takeaway": "The Settings API is starting to reject requests to disable the partner powered AI features setting.",
+  "note_id": "2026-12-18-partner-powered-ai-features-can-no-longer-be-disabled-through-the-settings-api",
+  "category": "platform"
+}

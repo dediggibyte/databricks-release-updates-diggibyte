@@ -1,0 +1,21 @@
+{
+  "id": "2026-12-11-genie-migrate-notebooks-target-and-migration-groups-are-now-generally-available",
+  "title": "Genie Migrate Notebooks target and migration groups are now generally available",
+  "date": "2026-12-11",
+  "url": "https://docs.databricks.com/aws/en/release-notes/product/2026/december#genie-migrate-notebooks-target-and-migration-groups-are-now-generally-available",
+  "cloud": "aws",
+  "category": "platform",
+  "body": "Notebooks and migration groups are now generally available in Genie Migrate. Groups no longer need the Migration Projects Experimental Features preview. See [Supported source dialects and target frameworks](/aws/en/migration/genie-migrate/convert#supported-sources) and [Plan the migration in groups](/aws/en/migration/genie-migrate/projects#groups).",
+  "ref_links": [
+    {
+      "text": "Supported source dialects and target frameworks",
+      "url": "https://docs.databricks.com/aws/en/migration/genie-migrate/convert#supported-sources"
+    },
+    {
+      "text": "Plan the migration in groups",
+      "url": "https://docs.databricks.com/aws/en/migration/genie-migrate/projects#groups"
+    }
+  ],
+  "source": "rss",
+  "fetched_at": "2026-12-22T14:53:09.917432Z"
+}

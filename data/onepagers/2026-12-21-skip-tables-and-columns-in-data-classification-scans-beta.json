@@ -1,0 +1,41 @@
+{
+  "product": "Skip tables and columns in Data Classification scans (Beta)",
+  "tagline": "Data Classification scans now skip tables and columns that have the system.data classification scan strategy system tag set to skip.",
+  "updated": "Dec 21, 2026",
+  "status_label": "Beta",
+  "status": "beta",
+  "docs_url": "https://docs.databricks.com/aws/en/data-governance/unity-catalog/data-classification#skip-scanning",
+  "source_url": "https://docs.databricks.com/aws/en/release-notes/data-classification#skip-tables-and-columns-in-data-classification-scans-beta",
+  "what_it_does": "Data Classification scans now skip tables and columns that have the system.data classification scan strategy system tag set to skip. You can assign the tag to a table, column, schema, or catalog. Skipped tables and columns aren't scanned or classified, and their existing results are kept.",
+  "why_it_matters": "It is critical for data teams to understand what kind of sensitive data exists in each table so that they can both govern and democratize access to this data.",
+  "plain_summary": "Data Classification scans now skip tables and columns that have the system.data classification scan strategy system tag set to skip. You can assign the tag to a table, column, schema, or catalog.",
+  "capabilities": [
+    {
+      "title": "MANAGE",
+      "desc": "MANAGE"
+    },
+    {
+      "title": "READ METADATA",
+      "desc": "READ METADATA"
+    },
+    {
+      "title": "USE CATALOG, USE SCHEMA, and",
+      "desc": "USE CATALOG, USE SCHEMA, and SELECT"
+    },
+    {
+      "title": "MANAGE",
+      "desc": "MANAGE"
+    }
+  ],
+  "prerequisites": [],
+  "use_cases": [],
+  "limitations": [],
+  "architecture": [
+    "Databricks Platform",
+    "Platform"
+  ],
+  "steps": [],
+  "key_takeaway": "Data Classification scans now skip tables and columns that have the system.data classification scan strategy system tag set to skip.",
+  "note_id": "2026-12-21-skip-tables-and-columns-in-data-classification-scans-beta",
+  "category": "platform"
+}

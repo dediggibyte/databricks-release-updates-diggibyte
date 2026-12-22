@@ -1,0 +1,24 @@
+{
+  "product": "Lakewatch keeps records it can't parse in an Event Recovery Queue",
+  "tagline": "Lakewatch datasources now have an Event Recovery Queue.",
+  "updated": "Dec 18, 2026",
+  "status_label": "Update",
+  "status": "changed",
+  "docs_url": "https://docs.databricks.com/aws/en/lakewatch/ingest-data/datasources/event-recovery-queue",
+  "source_url": "https://docs.databricks.com/aws/en/release-notes/lakewatch#lakewatch-keeps-records-it-cant-parse-in-an-event-recovery-queue",
+  "what_it_does": "Lakewatch datasources now have an Event Recovery Queue. Instead of dropping records that no parser matches, records the source reader can't parse, and envelopes that can't be unwrapped, Lakewatch keeps them in a recovery table for the datasource. Review them on the datasource's Event Recovery Queue tab, or query the recovery table with SQL.",
+  "why_it_matters": "Reduces operational overhead and unlocks new capabilities for data teams on Databricks.",
+  "plain_summary": "Lakewatch datasources now have an Event Recovery Queue. Instead of dropping records that no parser matches, records the source reader can't parse, and envelopes that can't be unwrapped, Lakewatch keeps them in a recovery table for the datasource.",
+  "capabilities": [],
+  "prerequisites": [],
+  "use_cases": [],
+  "limitations": [],
+  "architecture": [
+    "Databricks Platform",
+    "Platform"
+  ],
+  "steps": [],
+  "key_takeaway": "Lakewatch datasources now have an Event Recovery Queue.",
+  "note_id": "2026-12-18-lakewatch-keeps-records-it-can-t-parse-in-an-event-recovery-queue",
+  "category": "platform"
+}

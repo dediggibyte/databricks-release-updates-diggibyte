@@ -1,0 +1,17 @@
+{
+  "id": "2026-12-21-view-the-stats-of-a-single-lakewatch-datasource-run",
+  "title": "View the stats of a single Lakewatch datasource run",
+  "date": "2026-12-21",
+  "url": "https://docs.databricks.com/aws/en/release-notes/lakewatch#view-the-stats-of-a-single-lakewatch-datasource-run",
+  "cloud": "aws",
+  "category": "platform",
+  "body": "The **Run history** tab of a Lakewatch cloud storage or existing-table datasource now has a **Stats** column. It opens the **Run Stats** panel, which shows what one run read and wrote: its row and byte totals, a trend across the run's writes, and its parsed rows for each parser. See [View a run's stats](/aws/en/lakewatch/ingest-data/datasources#view-run-stats).",
+  "ref_links": [
+    {
+      "text": "View a run's stats",
+      "url": "https://docs.databricks.com/aws/en/lakewatch/ingest-data/datasources#view-run-stats"
+    }
+  ],
+  "source": "rss",
+  "fetched_at": "2026-12-22T14:53:09.822700Z"
+}

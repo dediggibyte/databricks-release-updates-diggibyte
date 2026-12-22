@@ -1,0 +1,24 @@
+{
+  "product": "Choose a Lakewatch run-as identity with search and eligibility reasons",
+  "tagline": "The Choose run as dialog for Lakewatch datasources and detection rules now lists your own identity and the service principals you can use, and you can search for other users, groups, and service…",
+  "updated": "Dec 14, 2026",
+  "status_label": "Update",
+  "status": "changed",
+  "docs_url": "https://docs.databricks.com/aws/en/lakewatch/ingest-data/datasources#set-the-run-as-identity",
+  "source_url": "https://docs.databricks.com/aws/en/release-notes/lakewatch#choose-a-lakewatch-run-as-identity-with-search-and-eligibility-reasons",
+  "what_it_does": "The Choose run as dialog for Lakewatch datasources and detection rules now lists your own identity and the service principals you can use, and you can search for other users, groups, and service principals in your account. When you can't use an identity, the dialog shows why, for example, that a service principal isn't added to the workspace or that you're missing the USE permission. Beta Lakewatch is in Beta.",
+  "why_it_matters": "A Lakewatch datasource is a configured pipeline that ingests raw security data and writes it to schematized, governed Unity Catalog tables ready for security analysis.",
+  "plain_summary": "The Choose run as dialog for Lakewatch datasources and detection rules now lists your own identity and the service principals you can use, and you can search for other users, groups, and service principals in your account. When you can't use an identity, the…",
+  "capabilities": [],
+  "prerequisites": [],
+  "use_cases": [],
+  "limitations": [],
+  "architecture": [
+    "Databricks Platform",
+    "Platform"
+  ],
+  "steps": [],
+  "key_takeaway": "The Choose run as dialog for Lakewatch datasources and detection rules now lists your own identity and the service principals you can use, and you can search for other users, groups, and service…",
+  "note_id": "2026-12-14-choose-a-lakewatch-run-as-identity-with-search-and-eligibility-reasons",
+  "category": "platform"
+}

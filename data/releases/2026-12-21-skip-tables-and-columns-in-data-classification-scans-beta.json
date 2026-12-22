@@ -1,0 +1,21 @@
+{
+  "id": "2026-12-21-skip-tables-and-columns-in-data-classification-scans-beta",
+  "title": "Skip tables and columns in Data Classification scans (Beta)",
+  "date": "2026-12-21",
+  "url": "https://docs.databricks.com/aws/en/release-notes/data-classification#skip-tables-and-columns-in-data-classification-scans-beta",
+  "cloud": "aws",
+  "category": "platform",
+  "body": "Data Classification scans now skip tables and columns that have the `system.data_classification_scan_strategy` system tag set to `skip`. You can assign the tag to a table, column, schema, or catalog. Skipped tables and columns aren't scanned or classified, and their existing results are kept. This is a [Beta](/aws/en/release-notes/release-types) feature. See [Skip tables and columns in scans](/aws/en/data-governance/unity-catalog/data-classification#skip-scanning).",
+  "ref_links": [
+    {
+      "text": "Beta",
+      "url": "https://docs.databricks.com/aws/en/release-notes/release-types"
+    },
+    {
+      "text": "Skip tables and columns in scans",
+      "url": "https://docs.databricks.com/aws/en/data-governance/unity-catalog/data-classification#skip-scanning"
+    }
+  ],
+  "source": "rss",
+  "fetched_at": "2026-12-22T14:53:09.821581Z"
+}

@@ -1,0 +1,17 @@
+{
+  "id": "2026-12-21-send-model-serving-endpoint-metrics-to-datadog-or-new-relic",
+  "title": "Send Model Serving endpoint metrics to Datadog or New Relic",
+  "date": "2026-12-21",
+  "url": "https://docs.databricks.com/aws/en/release-notes/product/2026/december#send-model-serving-endpoint-metrics-to-datadog-or-new-relic",
+  "cloud": "aws",
+  "category": "platform",
+  "body": "Model Serving endpoints can now send their health metrics, such as request counts and latency, directly to Datadog or New Relic. You store the vendor's key in a Unity Catalog connection. See [Export endpoint metrics to Datadog or New Relic](/aws/en/machine-learning/model-serving/metrics-export-datadog-new-relic).",
+  "ref_links": [
+    {
+      "text": "Export endpoint metrics to Datadog or New Relic",
+      "url": "https://docs.databricks.com/aws/en/machine-learning/model-serving/metrics-export-datadog-new-relic"
+    }
+  ],
+  "source": "rss",
+  "fetched_at": "2026-12-22T14:53:09.826297Z"
+}

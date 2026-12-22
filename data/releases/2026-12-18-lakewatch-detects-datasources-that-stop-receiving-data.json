@@ -1,0 +1,17 @@
+{
+  "id": "2026-12-18-lakewatch-detects-datasources-that-stop-receiving-data",
+  "title": "Lakewatch detects datasources that stop receiving data",
+  "date": "2026-12-18",
+  "url": "https://docs.databricks.com/aws/en/release-notes/lakewatch#lakewatch-detects-datasources-that-stop-receiving-data",
+  "cloud": "aws",
+  "category": "platform",
+  "body": "Lakewatch datasources now have a no-data check. Every hour, the check opens a Critical system error when a datasource receives no new data for longer than its threshold, and a Medium system error when the check can't run. The check is on by default for new API connector, cloud storage, and existing-table datasources, with a threshold of 24 hours that you can change from 1 to 720 hours. See [Detect when a datasource stops receiving data](/aws/en/lakewatch/ingest-data/datasources#no-data-check).",
+  "ref_links": [
+    {
+      "text": "Detect when a datasource stops receiving data",
+      "url": "https://docs.databricks.com/aws/en/lakewatch/ingest-data/datasources#no-data-check"
+    }
+  ],
+  "source": "rss",
+  "fetched_at": "2026-12-22T14:53:09.839985Z"
+}

@@ -1,0 +1,24 @@
+{
+  "product": "Genie Migrate Notebooks target and migration groups are now generally available",
+  "tagline": "Notebooks and migration groups are now generally available in Genie Migrate.",
+  "updated": "Dec 11, 2026",
+  "status_label": "GA",
+  "status": "ga",
+  "docs_url": "https://docs.databricks.com/aws/en/migration/genie-migrate/projects#groups",
+  "source_url": "https://docs.databricks.com/aws/en/release-notes/product/2026/december#genie-migrate-notebooks-target-and-migration-groups-are-now-generally-available",
+  "what_it_does": "Notebooks and migration groups are now generally available in Genie Migrate. Groups no longer need the Migration Projects Experimental Features preview. A migration project holds the source files that you migrate with Genie Migrate.",
+  "why_it_matters": "Reduces operational overhead and unlocks new capabilities for data teams on Databricks.",
+  "plain_summary": "Notebooks and migration groups are now generally available in Genie Migrate. Groups no longer need the Migration Projects Experimental Features preview.",
+  "capabilities": [],
+  "prerequisites": [],
+  "use_cases": [],
+  "limitations": [],
+  "architecture": [
+    "Databricks Platform",
+    "Platform"
+  ],
+  "steps": [],
+  "key_takeaway": "Notebooks and migration groups are now generally available in Genie Migrate.",
+  "note_id": "2026-12-11-genie-migrate-notebooks-target-and-migration-groups-are-now-generally-available",
+  "category": "platform"
+}
