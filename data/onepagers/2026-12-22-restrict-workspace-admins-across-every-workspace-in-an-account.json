@@ -1,0 +1,24 @@
+{
+  "product": "Restrict workspace admins across every workspace in an account",
+  "tagline": "Account admins can now set the RestrictWorkspaceAdmins setting at the account level to apply it to every workspace in the account, including new workspaces.",
+  "updated": "Dec 22, 2026",
+  "status_label": "Public Preview",
+  "status": "public-preview",
+  "docs_url": "https://docs.databricks.com/aws/en/admin/workspace-settings/restrict-workspace-admins#prevent-workspace-admins-from-creating-domains",
+  "source_url": "https://docs.databricks.com/aws/en/release-notes/product/2026/december#restrict-workspace-admins-across-every-workspace-in-an-account",
+  "what_it_does": "Account admins can now set the RestrictWorkspaceAdmins setting at the account level to apply it to every workspace in the account, including new workspaces. The setting can also prevent workspace admins from creating domains, in Public Preview. The RestrictWorkspaceAdmins setting lets account admins restrict workspace admin permissions.",
+  "why_it_matters": "disable gov tag creation: Prevents workspace admins from creating governed tags.",
+  "plain_summary": "Account admins can now set the RestrictWorkspaceAdmins setting at the account level to apply it to every workspace in the account, including new workspaces. The setting can also prevent workspace admins from creating domains, in Public Preview.",
+  "capabilities": [],
+  "prerequisites": [],
+  "use_cases": [],
+  "limitations": [],
+  "architecture": [
+    "Databricks Platform",
+    "Platform"
+  ],
+  "steps": [],
+  "key_takeaway": "Account admins can now set the RestrictWorkspaceAdmins setting at the account level to apply it to every workspace in the account, including new workspaces.",
+  "note_id": "2026-12-22-restrict-workspace-admins-across-every-workspace-in-an-account",
+  "category": "platform"
+}

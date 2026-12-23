@@ -1,0 +1,17 @@
+{
+  "id": "2026-12-17-ai-parse-document-returns-word-level-bounding-boxes",
+  "title": "ai_parse_document returns word-level bounding boxes",
+  "date": "2026-12-17",
+  "url": "https://docs.databricks.com/aws/en/release-notes/product/2026/december#ai_parse_document-returns-word-level-bounding-boxes",
+  "cloud": "aws",
+  "category": "platform",
+  "body": "`ai_parse_document` can now return the text and bounding box of each word, alongside element bounding boxes. Use word boxes to highlight or cite source text. Set the `enableWordBoxes` option to `'true'`. See [`ai_parse_document` function](/aws/en/sql/language-manual/functions/ai_parse_document).",
+  "ref_links": [
+    {
+      "text": "ai_parse_document function",
+      "url": "https://docs.databricks.com/aws/en/sql/language-manual/functions/ai_parse_document"
+    }
+  ],
+  "source": "rss",
+  "fetched_at": "2026-12-23T14:45:30.133801Z"
+}

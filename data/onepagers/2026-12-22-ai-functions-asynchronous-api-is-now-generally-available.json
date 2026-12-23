@@ -1,0 +1,41 @@
+{
+  "product": "AI Functions Asynchronous API is now generally available",
+  "tagline": "The AI Functions Asynchronous API is now generally available and supports ai decide.",
+  "updated": "Dec 22, 2026",
+  "status_label": "Beta",
+  "status": "beta",
+  "docs_url": "https://docs.databricks.com/aws/en/jobs/tasks/ai-functions",
+  "source_url": "https://docs.databricks.com/aws/en/release-notes/product/2026/december#ai-functions-asynchronous-api-is-now-generally-available",
+  "what_it_does": "The AI Functions Asynchronous API is now generally available and supports ai decide. Use it to run batch workloads from external applications and orchestrators. For batch pipelines on Databricks, Databricks recommends AI Function tasks (Beta) in Lakeflow Jobs for ai parse document, ai extract, and ai classify.",
+  "why_it_matters": "File events aren't required, but the task finds new and changed files faster with them.",
+  "plain_summary": "The AI Functions Asynchronous API is now generally available and supports ai decide. Use it to run batch workloads from external applications and orchestrators.",
+  "capabilities": [
+    {
+      "title": "USE CATALOG and USE SCHEMA",
+      "desc": "USE CATALOG and USE SCHEMA on the catalogs and schemas of the input and output."
+    },
+    {
+      "title": "SELECT on the input table",
+      "desc": "SELECT on the input table, or READ VOLUME on the input volume."
+    },
+    {
+      "title": "CREATE TABLE on the output",
+      "desc": "CREATE TABLE on the output schema, for the run that creates the output table."
+    },
+    {
+      "title": "MODIFY on the output table",
+      "desc": "MODIFY on the output table, for later runs."
+    }
+  ],
+  "prerequisites": [],
+  "use_cases": [],
+  "limitations": [],
+  "architecture": [
+    "Databricks Platform",
+    "Platform"
+  ],
+  "steps": [],
+  "key_takeaway": "The AI Functions Asynchronous API is now generally available and supports ai decide.",
+  "note_id": "2026-12-22-ai-functions-asynchronous-api-is-now-generally-available",
+  "category": "platform"
+}

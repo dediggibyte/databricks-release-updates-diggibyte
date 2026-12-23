@@ -1,0 +1,21 @@
+{
+  "id": "2026-12-22-restrict-workspace-admins-across-every-workspace-in-an-account",
+  "title": "Restrict workspace admins across every workspace in an account",
+  "date": "2026-12-22",
+  "url": "https://docs.databricks.com/aws/en/release-notes/product/2026/december#restrict-workspace-admins-across-every-workspace-in-an-account",
+  "cloud": "aws",
+  "category": "platform",
+  "body": "Account admins can now set the `RestrictWorkspaceAdmins` setting at the account level to apply it to every workspace in the account, including new workspaces. See [Apply the setting to the whole account](/aws/en/admin/workspace-settings/restrict-workspace-admins#apply-the-setting-to-the-whole-account). The setting can also prevent workspace admins from creating domains, in Public Preview. See [Prevent workspace admins from creating domains](/aws/en/admin/workspace-settings/restrict-workspace-admins#prevent-workspace-admins-from-creating-domains).",
+  "ref_links": [
+    {
+      "text": "Apply the setting to the whole account",
+      "url": "https://docs.databricks.com/aws/en/admin/workspace-settings/restrict-workspace-admins#apply-the-setting-to-the-whole-account"
+    },
+    {
+      "text": "Prevent workspace admins from creating domains",
+      "url": "https://docs.databricks.com/aws/en/admin/workspace-settings/restrict-workspace-admins#prevent-workspace-admins-from-creating-domains"
+    }
+  ],
+  "source": "rss",
+  "fetched_at": "2026-12-23T14:45:30.110123Z"
+}

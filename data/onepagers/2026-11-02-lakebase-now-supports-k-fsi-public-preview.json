@@ -1,0 +1,24 @@
+{
+  "product": "Lakebase now supports K-FSI (Public Preview)",
+  "tagline": "Lakebase is now available in ap northeast 2 for workspaces that use the compliance security profile with the Korean Financial Security Institute (K FSI) standard.",
+  "updated": "Nov 2, 2026",
+  "status_label": "Public Preview",
+  "status": "public-preview",
+  "docs_url": "https://docs.databricks.com/aws/en/oltp/projects/data-protection#compliance",
+  "source_url": "https://docs.databricks.com/aws/en/release-notes/lakebase#lakebase-now-supports-k-fsi-public-preview",
+  "what_it_does": "Lakebase is now available in ap northeast 2 for workspaces that use the compliance security profile with the Korean Financial Security Institute (K FSI) standard. A workspace admin can enable it from the Previews page. Disaster recovery isn't available under K FSI.",
+  "why_it_matters": "Lakebase is now available in ap northeast 2 for workspaces that use the compliance security profile with the Korean Financial Security Institute (K FSI) standard.",
+  "plain_summary": "Lakebase is now available in ap northeast 2 for workspaces that use the compliance security profile with the Korean Financial Security Institute (K FSI) standard. A workspace admin can enable it from the Previews page.",
+  "capabilities": [],
+  "prerequisites": [],
+  "use_cases": [],
+  "limitations": [],
+  "architecture": [
+    "Databricks Platform",
+    "Platform"
+  ],
+  "steps": [],
+  "key_takeaway": "Lakebase is now available in ap northeast 2 for workspaces that use the compliance security profile with the Korean Financial Security Institute (K FSI) standard.",
+  "note_id": "2026-11-02-lakebase-now-supports-k-fsi-public-preview",
+  "category": "platform"
+}

@@ -1,0 +1,25 @@
+{
+  "id": "2026-12-22-ai-functions-asynchronous-api-is-now-generally-available",
+  "title": "AI Functions Asynchronous API is now generally available",
+  "date": "2026-12-22",
+  "url": "https://docs.databricks.com/aws/en/release-notes/product/2026/december#ai-functions-asynchronous-api-is-now-generally-available",
+  "cloud": "aws",
+  "category": "platform",
+  "body": "The [AI Functions Asynchronous API](https://docs.databricks.com/api/ai-functions/v1/batch) is now generally available and supports [`ai_decide`](/aws/en/sql/language-manual/functions/ai_decide). Use it to run batch workloads from external applications and orchestrators. For batch pipelines on Databricks, Databricks recommends [AI Function tasks](/aws/en/jobs/tasks/ai-functions) (Beta) in Lakeflow Jobs for `ai_parse_document`, `ai_extract`, and `ai_classify`. Tasks read from and write to Delta tables and handle batching for you.",
+  "ref_links": [
+    {
+      "text": "AI Functions Asynchronous API",
+      "url": "https://docs.databricks.com/api/ai-functions/v1/batch"
+    },
+    {
+      "text": "ai_decide",
+      "url": "https://docs.databricks.com/aws/en/sql/language-manual/functions/ai_decide"
+    },
+    {
+      "text": "AI Function tasks",
+      "url": "https://docs.databricks.com/aws/en/jobs/tasks/ai-functions"
+    }
+  ],
+  "source": "rss",
+  "fetched_at": "2026-12-23T14:45:30.108229Z"
+}

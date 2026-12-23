@@ -1,0 +1,25 @@
+{
+  "id": "2026-12-22-e372e695",
+  "title": "Upcoming change: The AI Functions Asynchronous API will no longer accept text and path row keys",
+  "date": "2026-12-22",
+  "url": "https://docs.databricks.com/aws/en/release-notes/whats-coming#upcoming-change-the-ai-functions-asynchronous-api-will-no-longer-accept-text-and-path-row-keys",
+  "cloud": "aws",
+  "category": "platform",
+  "body": "Starting January 31, 2027, the AI Functions Asynchronous API will no longer accept the `text` row key for `ai_classify` and `ai_extract` or the `path` row key for `ai_parse_document`.\n\nTo prepare, rename the `text` or `path` key in the `body` of each line of your JSONL input files to `content`, which matches the SQL argument name. For example, change `{\"text\": \"...\"}` to `{\"content\": \"...\"}`. Batches of `ai_parse_document` that read a volume directory instead of an input file don't use row keys and need no changes.\n\nSee [document parsing](/aws/en/agents/agent-bricks/document-parsing#asynchronous-api), [information extraction](/aws/en/agents/agent-bricks/info-extraction#asynchronous-api), and [classification](/aws/en/agents/agent-bricks/classification#asynchronous-api).",
+  "ref_links": [
+    {
+      "text": "document parsing",
+      "url": "https://docs.databricks.com/aws/en/agents/agent-bricks/document-parsing#asynchronous-api"
+    },
+    {
+      "text": "information extraction",
+      "url": "https://docs.databricks.com/aws/en/agents/agent-bricks/info-extraction#asynchronous-api"
+    },
+    {
+      "text": "classification",
+      "url": "https://docs.databricks.com/aws/en/agents/agent-bricks/classification#asynchronous-api"
+    }
+  ],
+  "source": "rss",
+  "fetched_at": "2026-12-23T14:45:30.112099Z"
+}

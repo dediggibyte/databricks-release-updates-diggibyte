@@ -1,0 +1,24 @@
+{
+  "product": "DeepSeek V4.1 Flash (1017) will be retired on February 19, 2027",
+  "tagline": "DeepSeek V4.1 Flash (1017) will be retired on February 19, 2027.",
+  "updated": "Dec 22, 2026",
+  "status_label": "Update",
+  "status": "changed",
+  "docs_url": "https://docs.databricks.com/aws/en/machine-learning/retired-models-policy#retired",
+  "source_url": "https://docs.databricks.com/aws/en/release-notes/product/2026/december#deepseek-v41-flash-1017-will-be-retired-on-february-19-2027",
+  "what_it_does": "DeepSeek V4.1 Flash (1017) will be retired on February 19, 2027. DeepSeek V4.1 Flash (1214) is the recommended replacement. This page describes the model maintenance policy for the Foundation Model APIs pay per token, Foundation Model APIs provisioned throughput, Batch Inference with ai query, and Foundation Model Fine tuning offerings.",
+  "why_it_matters": "Reduces operational overhead and unlocks new capabilities for data teams on Databricks.",
+  "plain_summary": "DeepSeek V4.1 Flash (1017) will be retired on February 19, 2027. DeepSeek V4.1 Flash (1214) is the recommended replacement.",
+  "capabilities": [],
+  "prerequisites": [],
+  "use_cases": [],
+  "limitations": [],
+  "architecture": [
+    "Databricks Platform",
+    "Platform"
+  ],
+  "steps": [],
+  "key_takeaway": "DeepSeek V4.1 Flash (1017) will be retired on February 19, 2027.",
+  "note_id": "2026-12-22-deepseek-v4-1-flash-1017-will-be-retired-on-february-19-2027",
+  "category": "platform"
+}

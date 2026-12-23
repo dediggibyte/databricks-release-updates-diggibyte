@@ -1,0 +1,41 @@
+{
+  "product": "Zerobus Ingest persistent streams are in Beta",
+  "tagline": "Persistent streams for Zerobus Ingest in Lakeflow Connect are in Beta.",
+  "updated": "Dec 23, 2026",
+  "status_label": "Beta",
+  "status": "beta",
+  "docs_url": "https://docs.databricks.com/aws/en/ingestion/zerobus-persistent-streams",
+  "source_url": "https://docs.databricks.com/aws/en/release-notes/product/2026/december#zerobus-ingest-persistent-streams-are-in-beta",
+  "what_it_does": "Persistent streams for Zerobus Ingest in Lakeflow Connect are in Beta. They support exactly once semantics and let your client resume ingestion after a failure. Beta This feature is in Beta.",
+  "why_it_matters": "Reduces operational overhead and unlocks new capabilities for data teams on Databricks.",
+  "plain_summary": "Persistent streams for Zerobus Ingest in Lakeflow Connect are in Beta. They support exactly once semantics and let your client resume ingestion after a failure.",
+  "capabilities": [
+    {
+      "title": "Python SDK 1.11.0 and above",
+      "desc": "Python SDK 1.11.0 and above"
+    },
+    {
+      "title": "Rust SDK 2.12.0 and above",
+      "desc": "Rust SDK 2.12.0 and above, with the eos Cargo feature"
+    },
+    {
+      "title": "Java SDK 1.10.0 and above",
+      "desc": "Java SDK 1.10.0 and above"
+    },
+    {
+      "title": "Go SDK 1.9.0 and above",
+      "desc": "Go SDK 1.9.0 and above The records use JSON or compiled Protocol Buffers. The client authenticates with OAuth or a custom…"
+    }
+  ],
+  "prerequisites": [],
+  "use_cases": [],
+  "limitations": [],
+  "architecture": [
+    "Databricks Platform",
+    "Platform"
+  ],
+  "steps": [],
+  "key_takeaway": "Persistent streams for Zerobus Ingest in Lakeflow Connect are in Beta.",
+  "note_id": "2026-12-23-zerobus-ingest-persistent-streams-are-in-beta",
+  "category": "platform"
+}

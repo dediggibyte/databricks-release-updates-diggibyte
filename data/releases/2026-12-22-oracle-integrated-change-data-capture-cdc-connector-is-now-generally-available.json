@@ -1,0 +1,17 @@
+{
+  "id": "2026-12-22-oracle-integrated-change-data-capture-cdc-connector-is-now-generally-available",
+  "title": "Oracle integrated change data capture (CDC) connector is now generally available",
+  "date": "2026-12-22",
+  "url": "https://docs.databricks.com/aws/en/release-notes/product/2026/december#oracle-integrated-change-data-capture-cdc-connector-is-now-generally-available",
+  "cloud": "aws",
+  "category": "platform",
+  "body": "The Oracle integrated CDC connector in Lakeflow Connect is now generally available. It reads changes from Oracle with LogMiner and applies them to Unity Catalog tables in one pipeline. See [Oracle integrated CDC connector](/aws/en/ingestion/lakeflow-connect/oracle-integrated-overview).",
+  "ref_links": [
+    {
+      "text": "Oracle integrated CDC connector",
+      "url": "https://docs.databricks.com/aws/en/ingestion/lakeflow-connect/oracle-integrated-overview"
+    }
+  ],
+  "source": "rss",
+  "fetched_at": "2026-12-23T14:45:30.109591Z"
+}

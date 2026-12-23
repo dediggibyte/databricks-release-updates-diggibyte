@@ -1,0 +1,21 @@
+{
+  "id": "2026-12-23-zerobus-ingest-persistent-streams-are-in-beta",
+  "title": "Zerobus Ingest persistent streams are in Beta",
+  "date": "2026-12-23",
+  "url": "https://docs.databricks.com/aws/en/release-notes/product/2026/december#zerobus-ingest-persistent-streams-are-in-beta",
+  "cloud": "aws",
+  "category": "platform",
+  "body": "Persistent streams for Zerobus Ingest in Lakeflow Connect are in [Beta](/aws/en/release-notes/release-types). They support exactly-once semantics and let your client resume ingestion after a failure. See [Persistent streams](/aws/en/ingestion/zerobus-persistent-streams).",
+  "ref_links": [
+    {
+      "text": "Beta",
+      "url": "https://docs.databricks.com/aws/en/release-notes/release-types"
+    },
+    {
+      "text": "Persistent streams",
+      "url": "https://docs.databricks.com/aws/en/ingestion/zerobus-persistent-streams"
+    }
+  ],
+  "source": "rss",
+  "fetched_at": "2026-12-23T14:45:30.106510Z"
+}

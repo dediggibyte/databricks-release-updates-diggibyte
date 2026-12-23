@@ -1,0 +1,17 @@
+{
+  "id": "2026-12-15-bin-by-clause-aligns-time-ranges-to-fixed-width-time-bins",
+  "title": "BIN BY clause aligns time ranges to fixed-width time bins",
+  "date": "2026-12-15",
+  "url": "https://docs.databricks.com/aws/en/release-notes/product/2026/december#bin-by-clause-aligns-time-ranges-to-fixed-width-time-bins",
+  "cloud": "aws",
+  "category": "platform",
+  "body": "In Databricks SQL and Databricks Runtime 19 and above, the `BIN BY` clause splits rows that have a time range into fixed-width time bins and distributes numeric values across the bins. Use it to put measurements with different time ranges on a common grid.\n\nSee [BIN BY clause](/aws/en/sql/language-manual/sql-ref-syntax-qry-select-bin-by).",
+  "ref_links": [
+    {
+      "text": "BIN BY clause",
+      "url": "https://docs.databricks.com/aws/en/sql/language-manual/sql-ref-syntax-qry-select-bin-by"
+    }
+  ],
+  "source": "rss",
+  "fetched_at": "2026-12-23T14:45:30.152279Z"
+}

@@ -1,0 +1,24 @@
+{
+  "product": "Send Lakewatch alerts to Microsoft Teams and PagerDuty",
+  "tagline": "Lakewatch can now send alerts and system errors to Microsoft Teams and PagerDuty through a workspace notification destination.",
+  "updated": "Dec 22, 2026",
+  "status_label": "Update",
+  "status": "changed",
+  "docs_url": "https://docs.databricks.com/aws/en/lakewatch/alerts/alert-destinations/pagerduty",
+  "source_url": "https://docs.databricks.com/aws/en/release-notes/lakewatch#send-lakewatch-alerts-to-microsoft-teams-and-pagerduty",
+  "what_it_does": "Lakewatch can now send alerts and system errors to Microsoft Teams and PagerDuty through a workspace notification destination. In Lakewatch Settings Alerts, set Alert destination to Databricks notification destination, and then choose a Microsoft Teams or PagerDuty notification destination. Lakewatch posts at most one Teams card for each new alert, and opens one PagerDuty incident for each new alert.",
+  "why_it_matters": "note PagerDuty destinations aren't available in FedRAMP, GovCloud, PCI, or workspaces with the compliance security profile enabled.",
+  "plain_summary": "Lakewatch can now send alerts and system errors to Microsoft Teams and PagerDuty through a workspace notification destination. In Lakewatch Settings Alerts, set Alert destination to Databricks notification destination, and then choose a Microsoft Teams or…",
+  "capabilities": [],
+  "prerequisites": [],
+  "use_cases": [],
+  "limitations": [],
+  "architecture": [
+    "Databricks Platform",
+    "Platform"
+  ],
+  "steps": [],
+  "key_takeaway": "Lakewatch can now send alerts and system errors to Microsoft Teams and PagerDuty through a workspace notification destination.",
+  "note_id": "2026-12-22-send-lakewatch-alerts-to-microsoft-teams-and-pagerduty",
+  "category": "platform"
+}

@@ -1,0 +1,41 @@
+{
+  "product": "Upcoming change: The AI Functions Asynchronous API will no longer accept text…",
+  "tagline": "Starting January 31, 2027, the AI Functions Asynchronous API will no longer accept the text row key for ai classify and ai extract or the path row key for ai parse document.",
+  "updated": "Dec 22, 2026",
+  "status_label": "Update",
+  "status": "changed",
+  "docs_url": "https://docs.databricks.com/aws/en/agents/agent-bricks/classification#asynchronous-api",
+  "source_url": "https://docs.databricks.com/aws/en/release-notes/whats-coming#upcoming-change-the-ai-functions-asynchronous-api-will-no-longer-accept-text-and-path-row-keys",
+  "what_it_does": "Starting January 31, 2027, the AI Functions Asynchronous API will no longer accept the text row key for ai classify and ai extract or the path row key for ai parse document. To prepare, rename the text or path key in the body of each line of your JSONL input files to content, which matches the SQL argument name. For example, change {\"text\": \"...\"} to {\"content\": \"...\"}.",
+  "why_it_matters": "For workspaces with the Enhanced Security and Compliance add on, + See regional support for ai classify for the appropriate compliance standard.",
+  "plain_summary": "Starting January 31, 2027, the AI Functions Asynchronous API will no longer accept the text row key for ai classify and ai extract or the path row key for ai parse document. To prepare, rename the text or path key in the body of each line of your JSONL input…",
+  "capabilities": [
+    {
+      "title": "Serverless compute enabled. See Serverless",
+      "desc": "Serverless compute enabled. See Serverless compute requirements."
+    },
+    {
+      "title": "Unity Catalog enabled. See Enable",
+      "desc": "Unity Catalog enabled. See Enable a workspace for Unity Catalog."
+    },
+    {
+      "title": "Access to a serverless usage",
+      "desc": "Access to a serverless usage policy with a nonzero budget. This function is only available in some regions, see AI function…"
+    },
+    {
+      "title": "See regional support for aiclassify",
+      "desc": "See regional support for aiclassify for the appropriate compliance standard."
+    }
+  ],
+  "prerequisites": [],
+  "use_cases": [],
+  "limitations": [],
+  "architecture": [
+    "Databricks Platform",
+    "Platform"
+  ],
+  "steps": [],
+  "key_takeaway": "Starting January 31, 2027, the AI Functions Asynchronous API will no longer accept the text row key for ai classify and ai extract or the path row key for ai parse document.",
+  "note_id": "2026-12-22-e372e695",
+  "category": "platform"
+}
