@@ -1,0 +1,24 @@
+{
+  "product": "Control who receives email notifications from your account (Beta)",
+  "tagline": "Account admins can now control which email addresses outside the account receive Databricks email notifications, such as job, pipeline, and alert notifications.",
+  "updated": "Dec 21, 2026",
+  "status_label": "Beta",
+  "status": "beta",
+  "docs_url": "https://docs.databricks.com/aws/en/admin/account-settings/notification-recipients",
+  "source_url": "https://docs.databricks.com/aws/en/release-notes/product/2026/december#control-who-receives-email-notifications-from-your-account-beta",
+  "what_it_does": "Account admins can now control which email addresses outside the account receive Databricks email notifications, such as job, pipeline, and alert notifications. Approve email domains, and allow or block individual recipients, on the Notifications tab of the account console settings. Existing recipients keep receiving notifications.",
+  "why_it_matters": "Reduces operational overhead and unlocks new capabilities for data teams on Databricks.",
+  "plain_summary": "Account admins can now control which email addresses outside the account receive Databricks email notifications, such as job, pipeline, and alert notifications. Approve email domains, and allow or block individual recipients, on the Notifications tab of the…",
+  "capabilities": [],
+  "prerequisites": [],
+  "use_cases": [],
+  "limitations": [],
+  "architecture": [
+    "Databricks Platform",
+    "Platform"
+  ],
+  "steps": [],
+  "key_takeaway": "Account admins can now control which email addresses outside the account receive Databricks email notifications, such as job, pipeline, and alert notifications.",
+  "note_id": "2026-12-21-control-who-receives-email-notifications-from-your-account-beta",
+  "category": "platform"
+}

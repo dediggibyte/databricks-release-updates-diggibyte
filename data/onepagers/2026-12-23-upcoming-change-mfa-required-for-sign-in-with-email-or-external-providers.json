@@ -1,0 +1,24 @@
+{
+  "product": "Upcoming change: MFA required for sign-in with email or external providers",
+  "tagline": "Starting January 15, 2027, Databricks will require multifactor authentication (MFA) for new accounts that use Sign in with email or external providers.",
+  "updated": "Dec 23, 2026",
+  "status_label": "Update",
+  "status": "changed",
+  "docs_url": "https://docs.databricks.com/aws/en/security/auth/mfa#configure-an-mfa-requirement-for-your-account",
+  "source_url": "https://docs.databricks.com/aws/en/release-notes/whats-coming#upcoming-change-mfa-required-for-sign-in-with-email-or-external-providers",
+  "what_it_does": "Starting January 15, 2027, Databricks will require multifactor authentication (MFA) for new accounts that use Sign in with email or external providers. Starting April 15, 2027, the same requirement will apply to existing accounts. This change adds a second factor to sign ins that use a one time passcode or an external account.",
+  "why_it_matters": "For these accounts, the account MFA setting will be locked at Required, and users must register a passkey, security key, or authenticator app to sign in.",
+  "plain_summary": "Starting January 15, 2027, Databricks will require multifactor authentication (MFA) for new accounts that use Sign in with email or external providers. Starting April 15, 2027, the same requirement will apply to existing accounts.",
+  "capabilities": [],
+  "prerequisites": [],
+  "use_cases": [],
+  "limitations": [],
+  "architecture": [
+    "Databricks Platform",
+    "Platform"
+  ],
+  "steps": [],
+  "key_takeaway": "Starting January 15, 2027, Databricks will require multifactor authentication (MFA) for new accounts that use Sign in with email or external providers.",
+  "note_id": "2026-12-23-upcoming-change-mfa-required-for-sign-in-with-email-or-external-providers",
+  "category": "platform"
+}

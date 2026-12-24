@@ -1,0 +1,24 @@
+{
+  "product": "Notification recipient controls apply to every account starting February 1, 2027",
+  "tagline": "Notification recipient controls let account admins approve email domains and allow or block individual recipients of Databricks email notifications.",
+  "updated": "Dec 22, 2026",
+  "status_label": "Beta",
+  "status": "beta",
+  "docs_url": "https://docs.databricks.com/aws/en/admin/account-settings/notification-recipients",
+  "source_url": "https://docs.databricks.com/aws/en/release-notes/whats-coming#notification-recipient-controls-apply-to-every-account-starting-february-1-2027",
+  "what_it_does": "Notification recipient controls let account admins approve email domains and allow or block individual recipients of Databricks email notifications. The controls are in Beta and apply only to accounts that turn on the Notification Recipient Admin Controls preview. Starting January 4, 2027, the Allowed email domains and Email recipients sections appear on the Notifications tab of the account console even if the preview is off, so you can review your lists before the controls apply to your account.",
+  "why_it_matters": "Reduces operational overhead and unlocks new capabilities for data teams on Databricks.",
+  "plain_summary": "Notification recipient controls let account admins approve email domains and allow or block individual recipients of Databricks email notifications. The controls are in Beta and apply only to accounts that turn on the Notification Recipient Admin Controls…",
+  "capabilities": [],
+  "prerequisites": [],
+  "use_cases": [],
+  "limitations": [],
+  "architecture": [
+    "Databricks Platform",
+    "Platform"
+  ],
+  "steps": [],
+  "key_takeaway": "Notification recipient controls let account admins approve email domains and allow or block individual recipients of Databricks email notifications.",
+  "note_id": "2026-12-22-notification-recipient-controls-apply-to-every-account-starting-february-1-2027",
+  "category": "platform"
+}

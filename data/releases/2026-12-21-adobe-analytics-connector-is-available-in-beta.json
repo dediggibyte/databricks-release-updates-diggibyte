@@ -1,0 +1,21 @@
+{
+  "id": "2026-12-21-adobe-analytics-connector-is-available-in-beta",
+  "title": "Adobe Analytics connector is available in Beta",
+  "date": "2026-12-21",
+  "url": "https://docs.databricks.com/aws/en/release-notes/product/2026/december#adobe-analytics-connector-is-available-in-beta",
+  "cloud": "aws",
+  "category": "platform",
+  "body": "The managed [Adobe Analytics connector](/aws/en/ingestion/lakeflow-connect/adobe-analytics) is now available in Beta in Lakeflow Connect. Workspace admins can enable **Lakeflow Connect for Adobe Analytics** on the [**Previews** page](/aws/en/admin/workspace-settings/manage-previews).\n\nUse the connector to ingest custom reports from Adobe Analytics into Databricks. Define each report's report suites, metrics, calculated metrics, dimensions, and segments, and the connector fetches the data from the Adobe Analytics Reporting API 2.0 at an aggregation window you choose, such as hourly or daily.",
+  "ref_links": [
+    {
+      "text": "Adobe Analytics connector",
+      "url": "https://docs.databricks.com/aws/en/ingestion/lakeflow-connect/adobe-analytics"
+    },
+    {
+      "text": "Previews page",
+      "url": "https://docs.databricks.com/aws/en/admin/workspace-settings/manage-previews"
+    }
+  ],
+  "source": "rss",
+  "fetched_at": "2026-12-24T14:44:50.988402Z"
+}

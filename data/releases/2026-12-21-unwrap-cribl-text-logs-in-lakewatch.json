@@ -1,0 +1,17 @@
+{
+  "id": "2026-12-21-unwrap-cribl-text-logs-in-lakewatch",
+  "title": "Unwrap Cribl text logs in Lakewatch",
+  "date": "2026-12-21",
+  "url": "https://docs.databricks.com/aws/en/release-notes/lakewatch#unwrap-cribl-text-logs-in-lakewatch",
+  "cloud": "aws",
+  "category": "platform",
+  "body": "Lakewatch Cribl unwrapping now supports the **Text** input format, for Cribl records whose `_raw` value is a single line of text. Extract fields from each line with a text-extraction parser. You set the **Text** input format when you create a JSON or JSONL cloud storage datasource. See [Unwrap Cribl records](/aws/en/lakewatch/ingest-data/ingestion-methods/cloud-storage#unwrap-cribl-records).",
+  "ref_links": [
+    {
+      "text": "Unwrap Cribl records",
+      "url": "https://docs.databricks.com/aws/en/lakewatch/ingest-data/ingestion-methods/cloud-storage#unwrap-cribl-records"
+    }
+  ],
+  "source": "rss",
+  "fetched_at": "2026-12-24T14:44:50.987076Z"
+}

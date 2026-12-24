@@ -1,0 +1,41 @@
+{
+  "product": "Unwrap Cribl text logs in Lakewatch",
+  "tagline": "Lakewatch Cribl unwrapping now supports the Text input format, for Cribl records whose raw value is a single line of text.",
+  "updated": "Dec 21, 2026",
+  "status_label": "Update",
+  "status": "changed",
+  "docs_url": "https://docs.databricks.com/aws/en/lakewatch/ingest-data/ingestion-methods/cloud-storage#unwrap-cribl-records",
+  "source_url": "https://docs.databricks.com/aws/en/release-notes/lakewatch#unwrap-cribl-text-logs-in-lakewatch",
+  "what_it_does": "Lakewatch Cribl unwrapping now supports the Text input format, for Cribl records whose raw value is a single line of text. Extract fields from each line with a text extraction parser. You set the Text input format when you create a JSON or JSONL cloud storage datasource.",
+  "why_it_matters": "The following example shows a directory structure with one datasource for each top level directory: Text s3://my security bucket/ ├── cloudtrail/ ← Datasource 1 (JSON) │ ├── 2025/01/01/ │ │ ├── event1.json.gz │ │ └── event2.json.gz │ └── 2025/01/02/ │ └── event3.json.gz ├── vpc flow logs/ ← Datasource 2 (Parquet) │ ├── region=us east 1/ │ │ └── flowlogs.parquet │ └── region=us west 2/ │ └── flowlogs.parquet └── waf logs/ ← Datasource 3 (JSON) └── waf events.json Each top level directory becomes a separate Lakewatch datasource.",
+  "plain_summary": "Lakewatch Cribl unwrapping now supports the Text input format, for Cribl records whose raw value is a single line of text. Extract fields from each line with a text extraction parser.",
+  "capabilities": [
+    {
+      "title": "External location and Subfolder (optional)",
+      "desc": "External location and Subfolder (optional): Select a Unity Catalog external location, and then select Browse to choose its root…"
+    },
+    {
+      "title": "Unity Catalog Volume path: Enter",
+      "desc": "Unity Catalog Volume path: Enter the folder that contains your log files (for example, /Volumes/catalog/schema/volume/logs/), or…"
+    },
+    {
+      "title": "Schedule: How often the ingestion",
+      "desc": "Schedule: How often the ingestion job runs. Defaults to at least every 10 minutes. You can also change it later on the…"
+    },
+    {
+      "title": "Raw output table name: The",
+      "desc": "Raw output table name: The name of the raw table that Lakewatch writes source events to before parsers run. Lakewatch creates it…"
+    }
+  ],
+  "prerequisites": [],
+  "use_cases": [],
+  "limitations": [],
+  "architecture": [
+    "Databricks Platform",
+    "Platform"
+  ],
+  "steps": [],
+  "key_takeaway": "Lakewatch Cribl unwrapping now supports the Text input format, for Cribl records whose raw value is a single line of text.",
+  "note_id": "2026-12-21-unwrap-cribl-text-logs-in-lakewatch",
+  "category": "platform"
+}

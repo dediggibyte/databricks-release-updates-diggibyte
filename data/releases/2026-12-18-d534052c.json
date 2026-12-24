@@ -1,0 +1,25 @@
+{
+  "id": "2026-12-18-d534052c",
+  "title": "System managed jobs and pipelines in the Jobs & Pipelines list are generally available",
+  "date": "2026-12-18",
+  "url": "https://docs.databricks.com/aws/en/release-notes/product/2026/december#system-managed-jobs-and-pipelines-in-the-jobs--pipelines-list-are-generally-available",
+  "cloud": "aws",
+  "category": "platform",
+  "body": "The **System Managed** tab in **Jobs & Pipelines** is generally available. Standalone materialized view and streaming table pipelines now appear there instead of on the **Pipelines** tab. These workloads are read-only and use the owning asset's permissions. In some workspaces, a workspace admin must turn on the **System Managed workloads in the Jobs & Pipelines list** preview from the **Previews** page. See [View system managed jobs and pipelines in the Jobs & Pipelines list](/aws/en/sql/mv-st/schedule-refreshes#system-managed-list).\n\nLakeflow pipelines that you author, along with ingestion and Database Table Sync pipelines, stay on the **Pipelines** tab.\n\n[Notifications](/aws/en/sql/mv-st/schedule-refreshes#notifications) and [performance mode](/aws/en/sql/mv-st/schedule-refreshes#performance-mode) for scheduled refreshes are also generally available.",
+  "ref_links": [
+    {
+      "text": "View system managed jobs and pipelines in the Jobs & Pipelines list",
+      "url": "https://docs.databricks.com/aws/en/sql/mv-st/schedule-refreshes#system-managed-list"
+    },
+    {
+      "text": "Notifications",
+      "url": "https://docs.databricks.com/aws/en/sql/mv-st/schedule-refreshes#notifications"
+    },
+    {
+      "text": "performance mode",
+      "url": "https://docs.databricks.com/aws/en/sql/mv-st/schedule-refreshes#performance-mode"
+    }
+  ],
+  "source": "rss",
+  "fetched_at": "2026-12-24T14:44:51.008601Z"
+}

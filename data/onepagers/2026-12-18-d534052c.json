@@ -1,0 +1,24 @@
+{
+  "product": "System managed jobs and pipelines in the Jobs & Pipelines list are generally…",
+  "tagline": "The System Managed tab in Jobs & Pipelines is generally available.",
+  "updated": "Dec 18, 2026",
+  "status_label": "GA",
+  "status": "ga",
+  "docs_url": "https://docs.databricks.com/aws/en/sql/mv-st/schedule-refreshes#performance-mode",
+  "source_url": "https://docs.databricks.com/aws/en/release-notes/product/2026/december#system-managed-jobs-and-pipelines-in-the-jobs--pipelines-list-are-generally-available",
+  "what_it_does": "The System Managed tab in Jobs & Pipelines is generally available. Standalone materialized view and streaming table pipelines now appear there instead of on the Pipelines tab. These workloads are read only and use the owning asset's permissions.",
+  "why_it_matters": "Notifications and performance mode for scheduled refreshes are also generally available.",
+  "plain_summary": "The System Managed tab in Jobs & Pipelines is generally available. Standalone materialized view and streaming table pipelines now appear there instead of on the Pipelines tab.",
+  "capabilities": [],
+  "prerequisites": [],
+  "use_cases": [],
+  "limitations": [],
+  "architecture": [
+    "Databricks Platform",
+    "Platform"
+  ],
+  "steps": [],
+  "key_takeaway": "The System Managed tab in Jobs & Pipelines is generally available.",
+  "note_id": "2026-12-18-d534052c",
+  "category": "platform"
+}
