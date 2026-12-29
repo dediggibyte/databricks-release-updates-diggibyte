@@ -1,0 +1,17 @@
+{
+  "id": "2026-12-23-upcoming-upgrade-from-beta-cross-workspace-settings",
+  "title": "Upcoming upgrade from Beta cross-workspace settings",
+  "date": "2026-12-23",
+  "url": "https://docs.databricks.com/aws/en/release-notes/whats-coming#upcoming-upgrade-from-beta-cross-workspace-settings",
+  "cloud": "aws",
+  "category": "platform",
+  "body": "In an upcoming release, accounts that use the Beta cross-workspace settings move to the generally available version, which you configure on the **Cross-workspace** tab of a network policy. Existing Beta cross-workspace rules carry over automatically. See [Cross-workspace access](/aws/en/security/network/front-end/cross-workspace-access).",
+  "ref_links": [
+    {
+      "text": "Cross-workspace access",
+      "url": "https://docs.databricks.com/aws/en/security/network/front-end/cross-workspace-access"
+    }
+  ],
+  "source": "rss",
+  "fetched_at": "2026-12-29T15:42:39.555189Z"
+}

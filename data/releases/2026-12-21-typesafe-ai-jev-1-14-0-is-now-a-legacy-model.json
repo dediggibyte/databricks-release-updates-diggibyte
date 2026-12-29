@@ -1,0 +1,25 @@
+{
+  "id": "2026-12-21-typesafe-ai-jev-1-14-0-is-now-a-legacy-model",
+  "title": "TypeSafe AI Jev 1.14.0 is now a legacy model",
+  "date": "2026-12-21",
+  "url": "https://docs.databricks.com/aws/en/release-notes/product/2026/december#typesafe-ai-jev-1140-is-now-a-legacy-model",
+  "cloud": "aws",
+  "category": "platform",
+  "body": "TypeSafe AI [Jev 1.14.0](/aws/en/machine-learning/foundation-model-apis/supported-models#typesafe-ai-jev-1-14-0) is now a [legacy](/aws/en/machine-learning/retired-models-policy) model. It is no longer recommended for new workloads and is available only to workspaces that already use it. Databricks recommends migrating to [TypeSafe AI Jev 1.16.0](/aws/en/machine-learning/foundation-model-apis/supported-models#typesafe-ai-jev-1-16-0).",
+  "ref_links": [
+    {
+      "text": "Jev 1.14.0",
+      "url": "https://docs.databricks.com/aws/en/machine-learning/foundation-model-apis/supported-models#typesafe-ai-jev-1-14-0"
+    },
+    {
+      "text": "legacy",
+      "url": "https://docs.databricks.com/aws/en/machine-learning/retired-models-policy"
+    },
+    {
+      "text": "TypeSafe AI Jev 1.16.0",
+      "url": "https://docs.databricks.com/aws/en/machine-learning/foundation-model-apis/supported-models#typesafe-ai-jev-1-16-0"
+    }
+  ],
+  "source": "rss",
+  "fetched_at": "2026-12-29T15:42:39.569291Z"
+}

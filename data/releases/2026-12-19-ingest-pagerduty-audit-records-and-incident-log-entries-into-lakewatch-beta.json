@@ -1,0 +1,17 @@
+{
+  "id": "2026-12-19-ingest-pagerduty-audit-records-and-incident-log-entries-into-lakewatch-beta",
+  "title": "Ingest PagerDuty audit records and incident log entries into Lakewatch (Beta)",
+  "date": "2026-12-19",
+  "url": "https://docs.databricks.com/aws/en/release-notes/lakewatch#ingest-pagerduty-audit-records-and-incident-log-entries-into-lakewatch-beta",
+  "cloud": "aws",
+  "category": "platform",
+  "body": "You can now use an API connector to ingest PagerDuty audit records and incident log entries into Lakewatch. See [PagerDuty audit and incident logs](/aws/en/lakewatch/ingest-data/supported-logs/pagerduty).",
+  "ref_links": [
+    {
+      "text": "PagerDuty audit and incident logs",
+      "url": "https://docs.databricks.com/aws/en/lakewatch/ingest-data/supported-logs/pagerduty"
+    }
+  ],
+  "source": "rss",
+  "fetched_at": "2026-12-29T15:42:39.572670Z"
+}

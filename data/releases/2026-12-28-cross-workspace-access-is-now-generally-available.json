@@ -1,0 +1,21 @@
+{
+  "id": "2026-12-28-cross-workspace-access-is-now-generally-available",
+  "title": "Cross-workspace access is now generally available",
+  "date": "2026-12-28",
+  "url": "https://docs.databricks.com/aws/en/release-notes/product/2026/december#cross-workspace-access-is-now-generally-available",
+  "cloud": "aws",
+  "category": "platform",
+  "body": "Cross-workspace access for serverless workloads is now generally available. Account admins configure allow and deny rules between workspaces on the **Cross-workspace** tab of a network policy. Accounts that use the Beta cross-workspace settings keep them until an [upcoming upgrade](/aws/en/release-notes/whats-coming#cross-workspace-beta-upgrade). See [Cross-workspace access](/aws/en/security/network/front-end/cross-workspace-access).",
+  "ref_links": [
+    {
+      "text": "upcoming upgrade",
+      "url": "https://docs.databricks.com/aws/en/release-notes/whats-coming#cross-workspace-beta-upgrade"
+    },
+    {
+      "text": "Cross-workspace access",
+      "url": "https://docs.databricks.com/aws/en/security/network/front-end/cross-workspace-access"
+    }
+  ],
+  "source": "rss",
+  "fetched_at": "2026-12-29T15:42:39.552826Z"
+}

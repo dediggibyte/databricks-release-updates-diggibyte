@@ -1,0 +1,24 @@
+{
+  "product": "TypeSafe AI Jev 1.14.0 is now a legacy model",
+  "tagline": "TypeSafe AI Jev 1.14.0 is now a legacy model.",
+  "updated": "Dec 21, 2026",
+  "status_label": "Update",
+  "status": "changed",
+  "docs_url": "https://docs.databricks.com/aws/en/machine-learning/foundation-model-apis/supported-models#typesafe-ai-jev-1-16-0",
+  "source_url": "https://docs.databricks.com/aws/en/release-notes/product/2026/december#typesafe-ai-jev-1140-is-now-a-legacy-model",
+  "what_it_does": "TypeSafe AI Jev 1.14.0 is now a legacy model. It is no longer recommended for new workloads and is available only to workspaces that already use it. Databricks recommends migrating to TypeSafe AI Jev 1.16.0.",
+  "why_it_matters": "In addition to pay per token mode (including priority pay per token), Foundation Model APIs also offers provisioned throughput mode for production workloads that require dedicated capacity, performance guarantees, fine tuned models, or additional compliance requirements.",
+  "plain_summary": "TypeSafe AI Jev 1.14.0 is now a legacy model. It is no longer recommended for new workloads and is available only to workspaces that already use it.",
+  "capabilities": [],
+  "prerequisites": [],
+  "use_cases": [],
+  "limitations": [],
+  "architecture": [
+    "Databricks Platform",
+    "Platform"
+  ],
+  "steps": [],
+  "key_takeaway": "TypeSafe AI Jev 1.14.0 is now a legacy model.",
+  "note_id": "2026-12-21-typesafe-ai-jev-1-14-0-is-now-a-legacy-model",
+  "category": "platform"
+}

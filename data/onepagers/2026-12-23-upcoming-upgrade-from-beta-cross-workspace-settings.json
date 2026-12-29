@@ -1,0 +1,24 @@
+{
+  "product": "Upcoming upgrade from Beta cross-workspace settings",
+  "tagline": "In an upcoming release, accounts that use the Beta cross workspace settings move to the generally available version, which you configure on the Cross workspace tab of a network policy.",
+  "updated": "Dec 23, 2026",
+  "status_label": "Beta",
+  "status": "beta",
+  "docs_url": "https://docs.databricks.com/aws/en/security/network/front-end/cross-workspace-access",
+  "source_url": "https://docs.databricks.com/aws/en/release-notes/whats-coming#upcoming-upgrade-from-beta-cross-workspace-settings",
+  "what_it_does": "In an upcoming release, accounts that use the Beta cross workspace settings move to the generally available version, which you configure on the Cross workspace tab of a network policy. Existing Beta cross workspace rules carry over automatically. Cross workspace access controls serverless network traffic between Databricks workspaces.",
+  "why_it_matters": "It does not govern classic compute traffic.",
+  "plain_summary": "In an upcoming release, accounts that use the Beta cross workspace settings move to the generally available version, which you configure on the Cross workspace tab of a network policy. Existing Beta cross workspace rules carry over automatically.",
+  "capabilities": [],
+  "prerequisites": [],
+  "use_cases": [],
+  "limitations": [],
+  "architecture": [
+    "Databricks Platform",
+    "Platform"
+  ],
+  "steps": [],
+  "key_takeaway": "In an upcoming release, accounts that use the Beta cross workspace settings move to the generally available version, which you configure on the Cross workspace tab of a network policy.",
+  "note_id": "2026-12-23-upcoming-upgrade-from-beta-cross-workspace-settings",
+  "category": "platform"
+}

@@ -1,0 +1,24 @@
+{
+  "product": "Cross-workspace access is now generally available",
+  "tagline": "Cross workspace access for serverless workloads is now generally available.",
+  "updated": "Dec 28, 2026",
+  "status_label": "Beta",
+  "status": "beta",
+  "docs_url": "https://docs.databricks.com/aws/en/security/network/front-end/cross-workspace-access",
+  "source_url": "https://docs.databricks.com/aws/en/release-notes/product/2026/december#cross-workspace-access-is-now-generally-available",
+  "what_it_does": "Cross workspace access for serverless workloads is now generally available. Account admins configure allow and deny rules between workspaces on the Cross workspace tab of a network policy. Accounts that use the Beta cross workspace settings keep them until an upcoming upgrade.",
+  "why_it_matters": "It does not govern classic compute traffic.",
+  "plain_summary": "Cross workspace access for serverless workloads is now generally available. Account admins configure allow and deny rules between workspaces on the Cross workspace tab of a network policy.",
+  "capabilities": [],
+  "prerequisites": [],
+  "use_cases": [],
+  "limitations": [],
+  "architecture": [
+    "Databricks Platform",
+    "Platform"
+  ],
+  "steps": [],
+  "key_takeaway": "Cross workspace access for serverless workloads is now generally available.",
+  "note_id": "2026-12-28-cross-workspace-access-is-now-generally-available",
+  "category": "platform"
+}
