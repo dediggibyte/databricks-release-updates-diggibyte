@@ -1,0 +1,17 @@
+{
+  "id": "2026-12-19-run-openai-cursor-and-langchain-agents-in-databricks-sandbox-beta",
+  "title": "Run OpenAI, Cursor, and LangChain agents in Databricks Sandbox (Beta)",
+  "date": "2026-12-19",
+  "url": "https://docs.databricks.com/aws/en/release-notes/product/2026/december#run-openai-cursor-and-langchain-agents-in-databricks-sandbox-beta",
+  "cloud": "aws",
+  "category": "platform",
+  "body": "You can now run agents from the OpenAI Agents API and Agents SDK, Cursor Cloud Agents, and LangChain Deep Agents in Databricks Sandbox, so their tool calls run in isolated serverless compute in your workspace. See [Agent framework integrations for Databricks Sandbox](/aws/en/compute/serverless/sandbox-partner-integrations).",
+  "ref_links": [
+    {
+      "text": "Agent framework integrations for Databricks Sandbox",
+      "url": "https://docs.databricks.com/aws/en/compute/serverless/sandbox-partner-integrations"
+    }
+  ],
+  "source": "rss",
+  "fetched_at": "2026-12-30T14:57:43.633475Z"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "2026-12-29-lakeflow-designer-updates-for-december-29-2026",
+  "title": "Lakeflow Designer updates for December 29, 2026",
+  "date": "2026-12-29",
+  "url": "https://docs.databricks.com/aws/en/release-notes/product/2026/december#lakeflow-designer-updates-for-december-29-2026",
+  "cloud": "aws",
+  "category": "platform",
+  "body": "The following updates are now available in Lakeflow Designer:\n\n* **Sort by SQL expressions or all columns**: A Sort operator row can now be a SQL expression, such as `length(name)`, and **All N columns** sorts by every input column. Existing Sort operators show an upgrade banner. Row order can change after you upgrade. See [Sort](/aws/en/designer/built-in-operators#sort).\n* **Parameter changes apply right away**: The **Parameters** panel no longer has an **Apply** button. A changed value takes effect, and the preview refreshes, as soon as you make the change. See [Define parameters](/aws/en/designer/parameters#define).",
+  "ref_links": [
+    {
+      "text": "Sort",
+      "url": "https://docs.databricks.com/aws/en/designer/built-in-operators#sort"
+    },
+    {
+      "text": "Define parameters",
+      "url": "https://docs.databricks.com/aws/en/designer/parameters#define"
+    }
+  ],
+  "source": "rss",
+  "fetched_at": "2026-12-30T14:57:43.614141Z"
+}

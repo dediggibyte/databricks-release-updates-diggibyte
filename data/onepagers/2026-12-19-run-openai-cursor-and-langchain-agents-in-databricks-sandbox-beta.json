@@ -1,0 +1,24 @@
+{
+  "product": "Run OpenAI, Cursor, and LangChain agents in Databricks Sandbox (Beta)",
+  "tagline": "You can now run agents from the OpenAI Agents API and Agents SDK, Cursor Cloud Agents, and LangChain Deep Agents in Databricks Sandbox, so their tool calls run in isolated serverless compute in your…",
+  "updated": "Dec 19, 2026",
+  "status_label": "Beta",
+  "status": "beta",
+  "docs_url": "https://docs.databricks.com/aws/en/compute/serverless/sandbox-partner-integrations",
+  "source_url": "https://docs.databricks.com/aws/en/release-notes/product/2026/december#run-openai-cursor-and-langchain-agents-in-databricks-sandbox-beta",
+  "what_it_does": "You can now run agents from the OpenAI Agents API and Agents SDK, Cursor Cloud Agents, and LangChain Deep Agents in Databricks Sandbox, so their tool calls run in isolated serverless compute in your workspace. Beta This feature is in Beta. To enable this feature preview in the workspace, opt into the Databricks Sandbox setting in the workspace Previews page.",
+  "why_it_matters": "This keeps model written code isolated from your application and lets you govern it with workspace permissions, Unity Catalog, and serverless egress control.",
+  "plain_summary": "You can now run agents from the OpenAI Agents API and Agents SDK, Cursor Cloud Agents, and LangChain Deep Agents in Databricks Sandbox, so their tool calls run in isolated serverless compute in your workspace.",
+  "capabilities": [],
+  "prerequisites": [],
+  "use_cases": [],
+  "limitations": [],
+  "architecture": [
+    "Databricks Platform",
+    "Platform"
+  ],
+  "steps": [],
+  "key_takeaway": "You can now run agents from the OpenAI Agents API and Agents SDK, Cursor Cloud Agents, and LangChain Deep Agents in Databricks Sandbox, so their tool calls run in isolated serverless compute in your…",
+  "note_id": "2026-12-19-run-openai-cursor-and-langchain-agents-in-databricks-sandbox-beta",
+  "category": "platform"
+}
