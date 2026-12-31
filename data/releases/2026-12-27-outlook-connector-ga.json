@@ -1,0 +1,17 @@
+{
+  "id": "2026-12-27-outlook-connector-ga",
+  "title": "Outlook connector (GA)",
+  "date": "2026-12-27",
+  "url": "https://docs.databricks.com/aws/en/release-notes/product/2026/december#outlook-connector-ga",
+  "cloud": "aws",
+  "category": "platform",
+  "body": "The managed Outlook connector in Lakeflow Connect is now generally available. See [Outlook connector](/aws/en/ingestion/lakeflow-connect/outlook-overview).",
+  "ref_links": [
+    {
+      "text": "Outlook connector",
+      "url": "https://docs.databricks.com/aws/en/ingestion/lakeflow-connect/outlook-overview"
+    }
+  ],
+  "source": "rss",
+  "fetched_at": "2026-12-31T15:14:10.009966Z"
+}

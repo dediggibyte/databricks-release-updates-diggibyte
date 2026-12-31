@@ -1,0 +1,24 @@
+{
+  "product": "Lakebase system tables are now generally available",
+  "tagline": "You can query Postgres logs, query performance statistics, and compute metrics in system.lakebase.",
+  "updated": "Dec 23, 2026",
+  "status_label": "GA",
+  "status": "ga",
+  "docs_url": "https://docs.databricks.com/aws/en/admin/system-tables/lakebase",
+  "source_url": "https://docs.databricks.com/aws/en/release-notes/product/2026/december#lakebase-system-tables-are-now-generally-available",
+  "what_it_does": "You can query Postgres logs, query performance statistics, and compute metrics in system.lakebase. A workspace admin can enable Lakebase Observability in System Tables on the Previews page. Beta The Lakebase system tables are in Beta.",
+  "why_it_matters": "You can query Postgres logs, query performance statistics, and compute metrics in system.lakebase.",
+  "plain_summary": "You can query Postgres logs, query performance statistics, and compute metrics in system.lakebase. A workspace admin can enable Lakebase Observability in System Tables on the Previews page.",
+  "capabilities": [],
+  "prerequisites": [],
+  "use_cases": [],
+  "limitations": [],
+  "architecture": [
+    "Databricks Platform",
+    "Platform"
+  ],
+  "steps": [],
+  "key_takeaway": "You can query Postgres logs, query performance statistics, and compute metrics in system.lakebase.",
+  "note_id": "2026-12-23-lakebase-system-tables-are-now-generally-available",
+  "category": "platform"
+}

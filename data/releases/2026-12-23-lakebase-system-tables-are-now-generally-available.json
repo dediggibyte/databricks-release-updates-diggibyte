@@ -1,0 +1,17 @@
+{
+  "id": "2026-12-23-lakebase-system-tables-are-now-generally-available",
+  "title": "Lakebase system tables are now generally available",
+  "date": "2026-12-23",
+  "url": "https://docs.databricks.com/aws/en/release-notes/product/2026/december#lakebase-system-tables-are-now-generally-available",
+  "cloud": "aws",
+  "category": "platform",
+  "body": "You can query Postgres logs, query performance statistics, and compute metrics in `system.lakebase`. A workspace admin can enable **Lakebase Observability in System Tables** on the Previews page. See [Lakebase system table reference](/aws/en/admin/system-tables/lakebase).",
+  "ref_links": [
+    {
+      "text": "Lakebase system table reference",
+      "url": "https://docs.databricks.com/aws/en/admin/system-tables/lakebase"
+    }
+  ],
+  "source": "rss",
+  "fetched_at": "2026-12-31T15:14:10.010822Z"
+}
