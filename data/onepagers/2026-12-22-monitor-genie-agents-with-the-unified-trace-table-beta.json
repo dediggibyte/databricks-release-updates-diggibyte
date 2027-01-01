@@ -1,0 +1,24 @@
+{
+  "product": "Monitor Genie Agents with the unified trace table (Beta)",
+  "tagline": "You can now view Genie Agent conversations in the Unity Gateway unified trace table and query prompts, responses, SQL, tool calls, errors, and latency by agent.",
+  "updated": "Dec 22, 2026",
+  "status_label": "Beta",
+  "status": "beta",
+  "docs_url": "https://docs.databricks.com/aws/en/ai-gateway/genie-agent-traces",
+  "source_url": "https://docs.databricks.com/aws/en/release-notes/product/2026/december#monitor-genie-agents-with-the-unified-trace-table-beta",
+  "what_it_does": "You can now view Genie Agent conversations in the Unity Gateway unified trace table and query prompts, responses, SQL, tool calls, errors, and latency by agent. This feature is in Beta. Beta Genie Agent tracing is in Beta.",
+  "why_it_matters": "You can now view Genie Agent conversations in the Unity Gateway unified trace table and query prompts, responses, SQL, tool calls, errors, and latency by agent.",
+  "plain_summary": "You can now view Genie Agent conversations in the Unity Gateway unified trace table and query prompts, responses, SQL, tool calls, errors, and latency by agent. This feature is in Beta.",
+  "capabilities": [],
+  "prerequisites": [],
+  "use_cases": [],
+  "limitations": [],
+  "architecture": [
+    "Databricks Platform",
+    "Platform"
+  ],
+  "steps": [],
+  "key_takeaway": "You can now view Genie Agent conversations in the Unity Gateway unified trace table and query prompts, responses, SQL, tool calls, errors, and latency by agent.",
+  "note_id": "2026-12-22-monitor-genie-agents-with-the-unified-trace-table-beta",
+  "category": "platform"
+}

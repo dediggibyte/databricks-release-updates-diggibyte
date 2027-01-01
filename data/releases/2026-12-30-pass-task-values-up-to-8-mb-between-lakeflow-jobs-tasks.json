@@ -1,0 +1,17 @@
+{
+  "id": "2026-12-30-pass-task-values-up-to-8-mb-between-lakeflow-jobs-tasks",
+  "title": "Pass task values up to 8 MB between Lakeflow Jobs tasks",
+  "date": "2026-12-30",
+  "url": "https://docs.databricks.com/aws/en/release-notes/product/2026/december#pass-task-values-up-to-8-mb-between-lakeflow-jobs-tasks",
+  "cloud": "aws",
+  "category": "platform",
+  "body": "Task values in Lakeflow Jobs can now be up to 8 MB, up from 49,344 bytes, on Databricks Runtime 19 and above and on serverless environment version 6 and above.\n\nSee [Use task values to pass information between tasks](/aws/en/jobs/task-values).",
+  "ref_links": [
+    {
+      "text": "Use task values to pass information between tasks",
+      "url": "https://docs.databricks.com/aws/en/jobs/task-values"
+    }
+  ],
+  "source": "rss",
+  "fetched_at": "2027-01-01T15:42:00.678371Z"
+}
